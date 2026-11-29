@@ -1,100 +1,65 @@
-# News Digest — Friday, November 27, 2026
+# News Digest — Sunday, November 29, 2026
 
-Good morning. Here's what happened over the last 24 hours.
+Good morning. Here's what happened over the last 24 hours. It was a quiet Saturday for markets, so most of the news is politics, security and crypto.
 
 ## Top 10
 
-1. **ECB gets a new chief.** Reuters says EU leaders are set to name Spain's Pablo Hernández de Cos as the next president of the European Central Bank, taking over from Christine Lagarde. European stocks closed higher, partly because investors expect continuity at the bank.
+1. **Spain votes today.** Reuters says Spain holds a general election today, and the far right has a real chance of getting into power. The big question is whether Prime Minister Pedro Sánchez's left-wing camp can hold on.
 
-2. **Trump's new tariffs land.** Reuters reports that Washington has unveiled a new round of tariffs aimed at pulling global trade away from China. Singapore says it's "very disappointed", Mexico is urging Asian partners to crack down on tariff dodging, and China says it may respond.
+2. **Trump-linked crypto token loses half its value.** Reuters and CoinDesk report that World Liberty Financial's WLFI token fell about fifty percent overnight to a record low. Blockchain trackers spotted a large amount of ether moving out of a wallet linked to the project as the price collapsed.
 
-3. **Lithuania threatens to downgrade the Taiwanese office.** Bloomberg and LRT report that Vilnius says it could revoke the legal status of Taiwan's representative office as part of patching up ties with Beijing. President Nausėda, quoted by Delfi, says investment from Taiwan has been far lower than expected.
+3. **Lithuania buys a hundred new CV90 armoured vehicles.** Lithuania's Defence Ministry says the country has bought the next generation of CV90 infantry fighting vehicles. Defence Minister Robertas Kaunas announced it in Sweden, and 112.ua puts the deal at about 1.3 billion euros.
 
-4. **Nvidia shipment freeze hits AI stocks.** Reuters and CoinDesk report that US export controls have stopped Nvidia server shipments to four Southeast Asian countries. Fitch warns this will slow data-centre investment across Asia.
+4. **Belarus tests militias near the Lithuanian border.** UNITED24 Media and RBC-Ukraine report that Alexander Lukashenko ordered a combat readiness check of Belarus's volunteer "people's militia" units near the Lithuanian border.
 
-5. **Attack on a Saudi refinery.** Reuters says an attack on Saudi Aramco's Jazan refinery killed a worker and halted some operations. Brent crude is trading near its highest level this month on Middle East supply fears.
+5. **Houthis say they attacked Riyadh.** Reuters says Saudi Arabia intercepted missiles after Yemen's Houthis claimed strikes on Riyadh airport and Saudi energy sites. 15min says the two sides traded strikes aimed at each other's capitals.
 
-6. **Bitcoin steadies around sixty thousand dollars.** CoinDesk says bitcoin is holding near $60,800 after dipping to $57,500 on Wednesday, still about half its peak. Bitcoin ETFs keep losing money, and about $7 billion in options expire today with traders leaning bearish.
+6. **Black Friday online spending hits a record.** Reuters reports that Americans spent 13.1 billion dollars online on Black Friday, up eleven percent from last year.
 
-7. **Zodia Custody data breach.** Reuters and CoinDesk report that Standard Chartered's crypto custody arm was hacked and client and staff contact details were exposed. The firm says no money was moved.
+7. **Former Banco Master boss arrested.** Reuters sources say Brazilian police arrested the former chief executive of Banco Master, the bank at the centre of one of Brazil's biggest financial scandals.
 
-8. **Altria eyes Imperial Brands.** Reuters says the Marlboro maker is looking at a cash bid for Imperial Brands, which could include breaking it up. Imperial confirmed the interest and its shares jumped in London.
+8. **Iran's currency at a record low.** Reuters says the Iranian rial fell to nearly three million per dollar, as inflation and sanctions keep squeezing the economy.
 
-9. **Lithuania pushes to label Russia's GRU a terrorist group.** LRT and the Kyiv Post report that Foreign Minister Kęstutis Budrys wants the EU to designate Russian military intelligence a terrorist organisation over sabotage across Europe.
+9. **Lithuania's government trims its promises.** Delfi reports that the government is cutting back on some of its pledges because there isn't enough money to pay for everything.
 
-10. **SAP may cut ten thousand jobs.** Reuters, citing Bloomberg, says the German software giant is weighing at least ten thousand job cuts as it restructures around AI.
+10. **Netanyahu reaches out to a rival.** Reuters says Israeli Prime Minister Benjamin Netanyahu, who is at risk of losing power, has appealed to rival Gadi Eisenkot to form a unity government.
 
 ## Lithuania
 
-- **Windfall tax goes beyond Orlen.** 15min reports that the government's planned windfall tax will hit more energy companies than just Orlen Lietuva. LRT says President Nausėda wants the money to go into the defence fund and called the tax's exact design a secondary question.
-
-- **Budget draft revised.** 15min says the government has adjusted next year's draft budget. LRT quotes the prime minister as saying calls to cut the deficit and raise wages at the same time are an equation that can't be solved.
-
-- **Cities lost tax money.** 15min reports the prime minister saying municipalities got about 23 million euros less income tax this year than planned.
-
-- **Row with Poland over the Polish minority.** LRT and TVP World report that Polish Foreign Minister Radosław Sikorski accused Lithuania of treating its Polish minority unequally. The prime minister brushed it off, telling 15min that school issues are being handled through normal channels.
-
-- **Five held over work for Russian state TV.** LRT and The Insider report that five people have been detained on suspicion of working with Russia's VGTRK broadcaster. A court also jailed a separate suspect for two months for helping a foreign state against Lithuania.
-
-- **Border stays open.** LRT says Lithuania's new border guard chief sees no reason to close checkpoints with Russia, unlike Estonia, even as cigarette-smuggling drones from Belarus keep coming. Seventy-four have been intercepted this year.
-
-- **Lithuania opts out of EU migrant relocation.** LRT reports that Vilnius is choosing fines over taking in asylum seekers under the EU solidarity scheme, and Baltic News Network says politicians are split on the issue.
-
-- **Extra EU defence loans.** Report.az says Lithuania is asking for another 1.44 billion euros in EU defence loans. Separately, the economy minister told LRT he hopes about 200 million euros of borrowing for energy will be included.
-
-- **Baltic power plant talks stalled.** LRT quotes a minister as saying the joint Baltic nuclear or power plant idea hasn't been dropped despite Lithuania's "islands" project, but there are no talks right now.
-
-- **Tough job market for airBaltic crews.** Reuters reports exclusively that airBaltic is offering crew members a choice between leaving, demotion, or being seconded to Papua New Guinea.
-
-- **Business moves.** Invest Lithuania says consulting firm Guidehouse will open in Kaunas with 250 jobs. Upday reports that Rheinmetall, KNDS and Quantum Systems are building factories and hubs in Lithuania.
-
-- **Lithuania tops instant payments.** LRT says an ECB survey ranks Lithuania first in the euro zone for instant payments.
-
-- **Fuel and heating.** LRT says fuel prices rose again on Thursday. Vilnius mayor Benkunskas says heating bills remain "within reason" despite pricier fuel and higher VAT.
-
-- **Party switch in the Seimas.** 15min reports that MP Andrius Bagdonas is leaving the Liberal Movement group.
-
-- **Basketball.** Lithuania beat Serbia in World Cup qualifying, which revives its hopes of reaching the 2027 tournament.
+- **Kaliningrad worries on both sides.** 15min reports that, after Kremlin threats over Kaliningrad, one analyst warns that cities could become unlivable if things escalate. In another 15min piece, Russian commentators fret that they could be cut off from the exclave.
+- **Business pushes back on free school meals.** LRT says business owners are complaining about plans to extend free lunches to more schools.
+- **Banks may have to share fraud losses.** LRT reports on a proposal that would, in some cases, make banks take responsibility when their customers are scammed.
+- **Electoral commission can't remove some mandates.** Delfi says the Central Electoral Commission doesn't have the power to strip some misbehaving politicians of their seats, so for now it comes down to the politicians' own goodwill.
+- **No new noise rules for landlords.** 15min says the government rejected a proposal that would have required landlords to take extra steps against noise.
+- **A possible new embassy in Africa.** LRT says the Foreign Ministry is considering a new embassy in Africa but needs the money first.
+- **Border guard chief on corruption.** In an LRT interview, State Border Guard chief Škarnulis says he has zero tolerance for corruption and that low pay is no excuse for taking bribes.
+- **High-skilled jobs.** Delfi cites the Employment Service, which says more than thirty-six thousand people found high-skilled jobs this year.
+- **Grigeo appeals pollution verdict.** Delfi reports that Grigeo Klaipėda has appealed its conviction for polluting the Curonian Lagoon.
+- **Marytė keeps expanding.** Delfi and 15min say the Marytė retail chain opened two more stores in Lithuania.
+- **Vilnius rebuilds schools.** Delfi says three schools in the capital are being rebuilt in work worth more than forty million euros.
+- **Diplomatic car fire in Vilnius.** Delfi and 15min report that a diplomatic car caught fire near the Foreign Ministry in central Vilnius, and one person was hurt. A bus driver rushed in to help put out the flames.
+- **Vilnius district mayor runs again.** 15min reports that Social Democrat Robertas Duchnevičius will seek re-election as mayor of the Vilnius district.
+- **The EU budget fight explained.** LRT has an explainer on the two-trillion-euro EU budget talks and who is unhappy with what.
+- **Basketball today.** Lithuania plays Bosnia and Herzegovina in World Cup qualifying today, with Valančiūnas back in the squad. Delfi says the team's plane got there almost four hours late after circling over the Balkans.
+- **Christmas trees go up.** Delfi and 15min report that Vilnius, Klaipėda, Kaunas and other towns lit their Christmas trees. In Vilnius, the crowd was left confused when LRT didn't broadcast the lighting.
 
 ## Markets & Economy
 
-- **Stocks recover.** Reuters says global shares found their footing after a rough month and the dollar is on track for a third monthly gain. President Trump admitted Wednesday's sell-off briefly worried him.
-
-- **ECB hawks.** Minutes show there was already broad support for a rate hike at the ECB's October meeting, Reuters reports.
-
-- **Bank of England.** The BoE plans to lower capital requirements for UK-focused lenders, but it also warns that financial risks are growing as AI-related borrowing surges.
-
-- **Trump attacks GDP data.** Reuters says the president is demanding an investigation into GDP figures that came out before the midterm elections.
-
-- **Oil.** OPEC+ is likely to keep its output targets unchanged for the first quarter, sources told Reuters.
-
-- **UniCredit and Commerzbank.** UniCredit is pushing for a management shake-up at Commerzbank, with CEO Andrea Orcel as chair.
-
-- **Norse Atlantic in trouble.** The Norwegian budget airline has suspended its flights and warned it could go bankrupt.
-
-- **Spain heads to a snap election.** Reuters looks at what that could mean for markets. Spain has also given its anti-money-laundering unit the power to freeze crypto accounts without a court order.
-
-- **UK migration falls.** Net migration to the UK has dropped to almost a 30-year low, not counting the pandemic years.
-
-- **Black Friday.** Reuters says American shoppers are being careful heading into Black Friday because inflation is still squeezing budgets.
-
-- **Asia.** J.P. Morgan expects Indian stocks to rise further in 2027. Markets are also betting on a large rate hike from India's central bank next week.
+- **Google may rent more computing power from SpaceX.** Reuters says Elon Musk claims Google wants to rent more computing capacity from SpaceX.
+- **Saab wins a Ukrainian radar order.** Reuters reports that Sweden's Saab won a 492-million-dollar radar order from Ukraine.
+- **EU delays plug-in hybrid rules.** Reuters says the EU is set to push back the update to emissions ratings for plug-in hybrids until 2030, which is good news for carmakers.
+- **India: inflation risks and pre-IPO trading.** Reuters reports that weather and supply problems could push Indian inflation up faster. India's markets regulator is also looking at a platform for trading shares before companies go public.
+- **Samsung's first humanoid robot.** Reuters says Samsung Electronics is getting ready to unveil its first humanoid robot.
+- **Thailand targets rare earth mining in Myanmar.** Reuters reports that, starting Monday, Thailand will ban exports of chemicals used in rare earth mining in Myanmar.
+- **Cyberattacks hit UK pensions and the College Board.** Reuters says a cyberattack disrupted the UK pensions department's services, although payments weren't affected. A separate attack on the College Board, which runs the SAT, exposed user data.
 
 ## Crypto
 
-- **Bitcoin.** CoinDesk says bitcoin is flat around $60,800 over the US Thanksgiving holiday while DeFi tokens lead the bounce. More coins sitting untouched onchain looks like past bear-market bottoms.
-
-- **Auros shuts down.** Hong Kong trading firm Auros, which once handled about four percent of global crypto exchange volume, is winding down.
-
-- **NovaTech ruling.** New York's attorney general won a ruling of about $1.4 billion against the founders of NovaTech and AWS Mining for defrauding hundreds of thousands of investors.
-
-- **Bitcoin reserve bill moves forward.** A bill that would lock up US government-held bitcoin for 20 years has cleared committee and can now go to a full House vote, but time is short.
-
-- **Mining hijack.** An attacker used fake internet routes to send the work of more than a thousand bitcoin miners to an impostor pool for a short time.
-
-- **Privacy flaws.** A Bitcoin Core developer found that a tiny payment of under 35 cents can reveal the IP address behind a wallet. Separately, Zcash developers want to phase out an older privacy system as a precaution.
-
-- **Ripple valuations.** SEC filings show two funds valuing Ripple shares at $90 and $300, which is about 70 percent apart.
+- **Bitcoin gloom deepens.** CoinDesk says sentiment around bitcoin has hit rock bottom and kept falling, and even some crypto veterans are questioning what it's really worth.
+- **Latvia's central bank says no to a bitcoin reserve.** CoinDesk reports that Latvia's central bank pushed back on plans for a bitcoin reserve and is moving carefully on tokenization. The country's financial intelligence unit raised the risk rating for crypto firms to medium-high.
+- **Tether buys more Bitdeer.** CoinDesk says Tether bought another ten million dollars of Bitdeer stock, despite an eighty-seven percent drop in the shares, which raises its holding by about ten percent.
+- **Bybit keeps its hack report private.** CoinDesk says Bybit has finished its review of last year's 1.4-billion-dollar hack but won't publish it. The company's CTO says more detail could help attackers.
+- **Binance heads to Bhutan.** Reuters reports that Binance has preliminary approval to set up its Asia hub in Bhutan.
 
 ---
-*Note: the BBC Business feed had no items from the last 24 hours, so nothing from it is included.*
+*Note: the BBC Business feed hasn't been updated since November 15, so it had no stories from the last 24 hours.*
