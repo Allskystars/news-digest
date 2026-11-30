@@ -1,65 +1,65 @@
-# News Digest — Sunday, November 29, 2026
+# News Digest — Monday, November 30, 2026
 
-Good morning. Here's what happened over the last 24 hours. It was a quiet Saturday for markets, so most of the news is politics, security and crypto.
+Good morning. Here's what happened over the last 24 hours. The big story is Spain's election, where the right won. Markets head into the end of the month with a strong dollar and cheaper oil.
 
 ## Top 10
 
-1. **Spain votes today.** Reuters says Spain holds a general election today, and the far right has a real chance of getting into power. The big question is whether Prime Minister Pedro Sánchez's left-wing camp can hold on.
+1. **Spain's Sánchez loses the election.** Reuters says Prime Minister Pedro Sánchez has conceded defeat, and the right and far right look set to win a majority in parliament. Turnout was the highest in about forty years, and Europe loses its best-known left-wing leader.
 
-2. **Trump-linked crypto token loses half its value.** Reuters and CoinDesk report that World Liberty Financial's WLFI token fell about fifty percent overnight to a record low. Blockchain trackers spotted a large amount of ether moving out of a wallet linked to the project as the price collapsed.
+2. **Poland would send troops to the Baltics before NATO acts.** Delfi, LRT and 15min cite media reports that Poland is ready to send troops to the Baltic states if Russia attacks, without waiting for NATO's Article 5.
 
-3. **Lithuania buys a hundred new CV90 armoured vehicles.** Lithuania's Defence Ministry says the country has bought the next generation of CV90 infantry fighting vehicles. Defence Minister Robertas Kaunas announced it in Sweden, and 112.ua puts the deal at about 1.3 billion euros.
+3. **The dollar nears a twenty-month high.** Reuters says the dollar is hovering near its highest level in twenty months, pushed up by the AI rally and bets that the Fed will stay tough on rates. Asian shares extended their rally, but Nvidia is still seen as a risk.
 
-4. **Belarus tests militias near the Lithuanian border.** UNITED24 Media and RBC-Ukraine report that Alexander Lukashenko ordered a combat readiness check of Belarus's volunteer "people's militia" units near the Lithuanian border.
+4. **Oil heads for its first monthly loss in five months.** Reuters reports that oil prices are on track for a monthly fall as more exports leave the Middle East. OPEC+ also failed to make progress on its key decisions for 2027 because of disagreements inside the group.
 
-5. **Houthis say they attacked Riyadh.** Reuters says Saudi Arabia intercepted missiles after Yemen's Houthis claimed strikes on Riyadh airport and Saudi energy sites. 15min says the two sides traded strikes aimed at each other's capitals.
+5. **Japan may raise rates in December.** Reuters says Bank of Japan board member Maeda thinks a rate hike next month is likely, and that rates could reach 2.25 percent next year.
 
-6. **Black Friday online spending hits a record.** Reuters reports that Americans spent 13.1 billion dollars online on Black Friday, up eleven percent from last year.
+6. **China's factories shrink again.** Reuters reports that China's factory sector contracted for the fourth time in five months.
 
-7. **Former Banco Master boss arrested.** Reuters sources say Brazilian police arrested the former chief executive of Banco Master, the bank at the centre of one of Brazil's biggest financial scandals.
+7. **Houthis say they hit Jeddah port.** Reuters says Yemen's Houthis claim they attacked Saudi Arabia's Jeddah port, and Pakistan says it has sent troops to Saudi Arabia.
 
-8. **Iran's currency at a record low.** Reuters says the Iranian rial fell to nearly three million per dollar, as inflation and sanctions keep squeezing the economy.
+8. **Investigation says criminal money flows through Revolut.** LRT reports on an international investigation that claims criminal money is moving through Revolut, which holds a Lithuanian banking licence.
 
-9. **Lithuania's government trims its promises.** Delfi reports that the government is cutting back on some of its pledges because there isn't enough money to pay for everything.
+9. **Lithuania beats Bosnia in basketball.** LRT and FIBA report that Lithuania won away in Sarajevo, so World Cup qualification is still in their own hands. Coach Butkevičius warns there's no room left for mistakes.
 
-10. **Netanyahu reaches out to a rival.** Reuters says Israeli Prime Minister Benjamin Netanyahu, who is at risk of losing power, has appealed to rival Gadi Eisenkot to form a unity government.
+10. **Cryptographers look into AI and encryption.** CoinDesk says twenty-one top cryptographers from places like Stanford and MIT have formed a review group, after rumours that AI has made breakthroughs in breaking encryption. Coinbase says it has seen no sign of an immediate threat to crypto.
 
 ## Lithuania
 
-- **Kaliningrad worries on both sides.** 15min reports that, after Kremlin threats over Kaliningrad, one analyst warns that cities could become unlivable if things escalate. In another 15min piece, Russian commentators fret that they could be cut off from the exclave.
-- **Business pushes back on free school meals.** LRT says business owners are complaining about plans to extend free lunches to more schools.
-- **Banks may have to share fraud losses.** LRT reports on a proposal that would, in some cases, make banks take responsibility when their customers are scammed.
-- **Electoral commission can't remove some mandates.** Delfi says the Central Electoral Commission doesn't have the power to strip some misbehaving politicians of their seats, so for now it comes down to the politicians' own goodwill.
-- **No new noise rules for landlords.** 15min says the government rejected a proposal that would have required landlords to take extra steps against noise.
-- **A possible new embassy in Africa.** LRT says the Foreign Ministry is considering a new embassy in Africa but needs the money first.
-- **Border guard chief on corruption.** In an LRT interview, State Border Guard chief Škarnulis says he has zero tolerance for corruption and that low pay is no excuse for taking bribes.
-- **High-skilled jobs.** Delfi cites the Employment Service, which says more than thirty-six thousand people found high-skilled jobs this year.
-- **Grigeo appeals pollution verdict.** Delfi reports that Grigeo Klaipėda has appealed its conviction for polluting the Curonian Lagoon.
-- **Marytė keeps expanding.** Delfi and 15min say the Marytė retail chain opened two more stores in Lithuania.
-- **Vilnius rebuilds schools.** Delfi says three schools in the capital are being rebuilt in work worth more than forty million euros.
-- **Diplomatic car fire in Vilnius.** Delfi and 15min report that a diplomatic car caught fire near the Foreign Ministry in central Vilnius, and one person was hurt. A bus driver rushed in to help put out the flames.
-- **Vilnius district mayor runs again.** 15min reports that Social Democrat Robertas Duchnevičius will seek re-election as mayor of the Vilnius district.
-- **The EU budget fight explained.** LRT has an explainer on the two-trillion-euro EU budget talks and who is unhappy with what.
-- **Basketball today.** Lithuania plays Bosnia and Herzegovina in World Cup qualifying today, with Valančiūnas back in the squad. Delfi says the team's plane got there almost four hours late after circling over the Balkans.
-- **Christmas trees go up.** Delfi and 15min report that Vilnius, Klaipėda, Kaunas and other towns lit their Christmas trees. In Vilnius, the crowd was left confused when LRT didn't broadcast the lighting.
+- **Lithuania prepares for its EU presidency.** 15min says the European Parliament's leadership is in Vilnius to discuss the priorities of Lithuania's upcoming EU Council presidency.
+- **Hydrogen law moves forward.** LRT and Delfi report that a Seimas committee backed the draft Hydrogen Law, but it's still waiting for comments from the State Security Department.
+- **Offshore wind gets a break on the pollution fee.** LRT says developers of offshore wind farms would only pay the pollution fee once construction actually starts.
+- **Higher fees for foreign salmon anglers.** 15min reports that the Seimas is considering higher taxes for foreigners who fish for salmon in Lithuania.
+- **Thirty MPs want to be mayors.** LRT says about thirty current members of the Seimas are running for mayor in next year's local elections.
+- **Šiauliai may have to cut spending.** LRT reports that Šiauliai could cut funding to city institutions because it collected less income tax than expected.
+- **Electricity bills could be a shock.** Delfi warns that thousands of electricity customers may get much bigger bills for November. The head of the energy agency also says a cold winter could push energy prices in Europe even higher.
+- **Marytė wants to be the cheapest.** Delfi says the Marytė chain aims to be the cheapest grocery store in Lithuania, and promises prices thirty to forty percent lower.
+- **More money goes into buy-to-let flats.** Delfi cites the Registry Centre, which says the money spent on buying investment homes has gone up four times in ten years.
+- **Lidl sells a plot.** Delfi reports that Lidl Lithuania is selling a plot of land where it had planned a project worth millions.
+- **Molėtai road delays.** Delfi says one stretch of the Molėtai highway has been stuck for a long time, while the contractor Fegda got millions more in extra funding.
+- **New Vilnius bus station in four years.** LRT says the city believes the new bus station, which will cost tens of millions of euros, could be built in about four years.
+- **Debates over teachers and kindergartens.** LRT looks at the argument over teachers' pay, and Delfi says a planned overhaul of kindergartens has caused a big backlash.
+- **Lithuania takes in asylum seekers.** Delfi reports that Lithuania has accepted twenty-eight asylum seekers so far, and they've settled in Vilnius.
+- **Lithuanian sentenced in Ireland.** Delfi and 15min say a Lithuanian man who planned a terror attack in Ireland has been sentenced.
+- **Ukraine's demining coalition meets in Vilnius.** 15min says the coalition agreed its purchasing priorities for next year. Ukrinform adds that Lithuania and Ukraine are expanding defence cooperation, including sharing combat experience and technology.
+- **Quiet on the Belarus border.** The State Border Guard Service told LRT it recorded no migrants on the Belarus border.
+- **Vilnius Christmas tree goes dark.** LRT, Delfi and 15min report that the Christmas tree in Cathedral Square suddenly went out. Meanwhile, the Town Hall Square ice rink has opened.
 
 ## Markets & Economy
 
-- **Google may rent more computing power from SpaceX.** Reuters says Elon Musk claims Google wants to rent more computing capacity from SpaceX.
-- **Saab wins a Ukrainian radar order.** Reuters reports that Sweden's Saab won a 492-million-dollar radar order from Ukraine.
-- **EU delays plug-in hybrid rules.** Reuters says the EU is set to push back the update to emissions ratings for plug-in hybrids until 2030, which is good news for carmakers.
-- **India: inflation risks and pre-IPO trading.** Reuters reports that weather and supply problems could push Indian inflation up faster. India's markets regulator is also looking at a platform for trading shares before companies go public.
-- **Samsung's first humanoid robot.** Reuters says Samsung Electronics is getting ready to unveil its first humanoid robot.
-- **Thailand targets rare earth mining in Myanmar.** Reuters reports that, starting Monday, Thailand will ban exports of chemicals used in rare earth mining in Myanmar.
-- **Cyberattacks hit UK pensions and the College Board.** Reuters says a cyberattack disrupted the UK pensions department's services, although payments weren't affected. A separate attack on the College Board, which runs the SAT, exposed user data.
+- **Emerging markets to overtake rich economies.** Reuters cites a report saying emerging markets will be bigger than developed economies by 2034.
+- **Gulf stocks rise.** Reuters says most Gulf markets gained on the global rally and the rebound in gold, although Houthi threats keep investors careful.
+- **Switzerland eases arms export rules.** Reuters reports that Swiss voters narrowly approved looser rules on weapons exports. In a separate vote, they backed a ban on noisy fireworks.
+- **Gigabyte traces servers found in China.** Reuters says Taiwan's Gigabyte traced AI servers reportedly found in China back to a customer in Malaysia.
+- **India rejects VW's claim.** Reuters reports that India called Volkswagen's claim that rivals import car parts the same way "misleading".
+- **Tata Steel weighs an offer.** Reuters says Tata Steel's board will look at feedback on an offer from APL Apollo.
+- **Eurostar disruption.** Reuters reports widespread Eurostar cancellations after an incident on the Lille to Brussels line.
 
 ## Crypto
 
-- **Bitcoin gloom deepens.** CoinDesk says sentiment around bitcoin has hit rock bottom and kept falling, and even some crypto veterans are questioning what it's really worth.
-- **Latvia's central bank says no to a bitcoin reserve.** CoinDesk reports that Latvia's central bank pushed back on plans for a bitcoin reserve and is moving carefully on tokenization. The country's financial intelligence unit raised the risk rating for crypto firms to medium-high.
-- **Tether buys more Bitdeer.** CoinDesk says Tether bought another ten million dollars of Bitdeer stock, despite an eighty-seven percent drop in the shares, which raises its holding by about ten percent.
-- **Bybit keeps its hack report private.** CoinDesk says Bybit has finished its review of last year's 1.4-billion-dollar hack but won't publish it. The company's CTO says more detail could help attackers.
-- **Binance heads to Bhutan.** Reuters reports that Binance has preliminary approval to set up its Asia hub in Bhutan.
+- **Russia turns to crypto to dodge sanctions.** CoinDesk reports that Latvia's financial intelligence unit says Russia's shift to crypto shows sanctions are working, but evasion networks keep changing. It says the A7 network hasn't slowed down since the US sanctioned it.
+- **Prediction market court fights will take time.** CoinDesk says two US states tried to block Kalshi, and one of them succeeded last week.
+- **CZ slams Netflix's FTX show.** CoinDesk reports that Binance founder Changpeng Zhao called the Netflix FTX drama "The Altruists" outrageously false.
 
 ---
-*Note: the BBC Business feed hasn't been updated since November 15, so it had no stories from the last 24 hours.*
+*Note: the BBC Business feed hasn't been updated since November 13, so it had no stories from the last 24 hours. A web search turned up no extra Lithuania stories dated today.*
