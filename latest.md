@@ -1,95 +1,105 @@
-# News Digest — Tuesday, December 1, 2026
+# News Digest — Wednesday, December 2, 2026
 
-Good morning. Here's what happened over the last 24 hours. AI stocks bounced back on Wall Street, but bitcoin ended November with its worst month in more than four years. At home, NATO has sent radar planes to Lithuania, and the Seimas takes up the 2027 budget again today.
+Good morning. Here's what happened over the last 24 hours. The big news overnight is that Warren Buffett has died at 96. Markets steadied as AI stocks bounced back, and bitcoin is back around 61,000 dollars. Here at home, Germany is getting its brigade in Lithuania ready, Lithuania is sending more troops to the Kaliningrad border, and the health company Kilo is now facing an investigation.
 
 ## Top 10
 
-1. **Wall Street ends higher as AI stocks rebound.** Reuters says US stocks closed up on Monday, led by a rebound in Alphabet and other AI names. It was still a wild November for the AI trade, and the Nasdaq took a beating over the month.
+1. **Warren Buffett has died at 96.** Reuters reports that the legendary investor, who ran Berkshire Hathaway for decades and became a hero to ordinary shareholders, has died. Tributes are pouring in from business leaders around the world.
 
-2. **Bitcoin has its worst month since mid-2022.** CoinDesk reports bitcoin closed out November near its lows, down almost 25 percent, and it slipped to around 59,000 dollars. Strategy, the biggest corporate holder of bitcoin, is also leaving an MSCI index, and that could add more selling pressure.
+2. **Wall Street closes higher as AI stocks steady.** Reuters says US stocks ended higher as the bruised AI trade found its footing, though bond yields also rose. Cerebras shares surged on a tie-up with Nvidia, and Bloom Energy jumped on a report that SpaceX will use its fuel cells at a Texas AI data centre.
 
-3. **NATO sends AWACS radar planes to Lithuania.** Several outlets, including IntelliNews and Delfi, report that NATO has forward-deployed its AWACS early-warning aircraft to Lithuania. The move follows Russian missiles that violated Polish airspace, and it adds to the stand-off with Russia in the Baltic region.
+3. **Germany prepares almost 5,000 troops for Lithuania.** AP and LRT report that Defence Minister Boris Pistorius visited the German brigade in Lithuania, which is now 83 percent staffed and should be fully combat-ready in 2027. He warned about Russian hybrid attacks, and Germany also plans to send air defence systems to Lithuania next year.
 
-4. **Estonia shuts its border with Russia.** Reuters and LRT report that Estonia is closing all its crossing points with Russia for at least six months. The Kremlin warned that people on both sides will suffer, and families are already being split up.
+4. **Lithuania reinforces its border with Kaliningrad.** The Kyiv Independent and others report that Lithuania is sending military units to strengthen the border with Russia's Kaliningrad region, because officials expect provocations there. Separately, NATO has sent its AWACS radar planes to Lithuania after Russian missiles crossed into Polish airspace.
 
-5. **Spain's Sánchez quits as Socialist leader.** Reuters says Pedro Sánchez stepped down as head of the Socialist Party after Sunday's election defeat. The far-right Vox party is now central to coalition talks with the winning People's Party, and it is calling for deportations.
+5. **Bitcoin bounces back above 61,000 dollars.** CoinDesk says bitcoin recovered from an overnight low near 57,800 dollars after its worst month since 2022. Bitcoin ETFs have now seen money flow out for nine trading days in a row, so the rebound still looks shaky.
 
-6. **Sarkozy loses his appeal and gets five years.** Reuters reports that a Paris appeals court found former French president Nicolas Sarkozy guilty of criminal conspiracy in the Libya financing case and sentenced him to five years. He plans to take the case to France's top court.
+6. **Lithuanian authorities open probes into Kilo.** After a 15min investigation found fake doctors and misleading ads behind the health company Kilo, prosecutors and the financial crimes service are now looking into it, Delfi and LRT report. TV3 has also paused its show "Rykliai. Lietuva", which features Kilo's co-founder Tadas Burgaila.
 
-7. **The Seimas debates the 2027 budget again.** 15min reports that lawmakers hold the second reading of next year's budget today, after an emergency meeting of the ruling coalition. The head of the National Audit Office told LRT that the government's revised draft still widens the deficit.
+7. **US job openings near a two-and-a-half-year high.** Reuters reports US job openings rose in October and layoffs fell further. That backs up a growing view on Wall Street that the Fed may have to raise rates in 2027 because inflation isn't going away.
 
-8. **Lithuanian energy bills are going up.** Delfi reports that electricity and gas prices for households will rise by up to 47 percent. Separately, LRT and 15min say grid connection fees go up from January, and people with home solar panels will pay more to store their power in the grid.
+8. **Lithuania has the highest inflation in the EU.** Delfi reports that, according to Eurostat, Lithuania had the highest annual inflation rate in the European Union in November. Across the euro zone as a whole, Reuters says inflation eased, but a December rate hike from the ECB still looks likely.
 
-9. **Anthropic's AI finds a new attack on a type of encryption.** CoinDesk reports that a paper produced with Anthropic's Claude found a new way to attack lattice-based cryptography, which is designed to resist quantum computers. Researchers say it can't break systems in use today, and that Bitcoin and Ethereum are safe.
+9. **OpenAI struggles to close a 20 billion dollar round.** CoinDesk and Reuters, citing the Financial Times, say OpenAI has cut its valuation to 1.25 trillion dollars and is still finding it hard to raise the money. It has pushed its planned stock market listing to the first half of 2027, and The Information reports its cash burn could reach 45 billion dollars this year.
 
-10. **South Korea's exports double on the chip boom.** Reuters says South Korea's exports in November doubled to a record, driven by soaring demand for memory chips used in AI.
+10. **Lithuania holds rare talks with Belarus.** LRT reports Lithuanian and Belarusian officials met for the first senior talks since 2020, discussing border problems, smuggling and the cigarette balloons. Foreign Minister Kęstutis Budrys said EU sanctions relief was not on the table.
 
 ## Lithuania
 
-- **Ruling parties weigh a windfall tax on oil companies.** 15min reports the coalition is considering a 33 percent tax on oil companies' excess profits for two years, as it hunts for money for the budget.
+- **2027 budget vote postponed.** LRT reports the Seimas has put off its final vote on next year's state budget. Lawmakers have also started debating the Sodra social insurance budget.
 
-- **Teachers plan a protest outside the Seimas.** 15min says teachers' unions, who have not reached a pay deal with the education ministry, are planning a rally at parliament.
+- **Teachers and doctors protest.** Teachers rallied outside the Seimas and threatened to keep striking, LRT reports, while doctors protested under the slogan "Fines don't heal". Health Minister Kukuraitis says he'll discuss their proposals on Thursday.
 
-- **Lithuania pushes the EU to label Russia's GRU a terrorist group.** LRT reports Foreign Minister Budrys says Lithuania has already sent its arguments to Brussels for designating Russian military intelligence as a terrorist organisation.
+- **Prime Minister wants to invest Sodra reserves more aggressively.** Delfi reports Prime Minister Inga Ruginienė says the government is looking at investing part of the Sodra and other state reserves more aggressively.
 
-- **Spy chief warns defence firms remain Russian targets.** LRT says the head of the State Security Department warned that Lithuanian defence companies are still being targeted, and called for higher penalties for anyone who helps hostile states. Delfi also reports five pro-Russian activists have been arrested.
+- **Sugary drinks tax.** 15min says the Seimas will decide whether to raise the excise tax on sweetened drinks twice, starting in July.
 
-- **Lithuanian and Belarusian diplomats met quietly.** 15min and LRT report that diplomats from Lithuania and Belarus held talks at foreign ministry level in November, a rare contact between the two countries.
+- **New rules for platform workers.** LRT reports Lithuania has passed stricter rules for digital platform work, which come into force in January.
 
-- **Belaruskali's lawsuit against Lithuania drags into 2027.** LRT says final submissions in the fertiliser giant's arbitration case are due by mid-February 2027. Belaruskali is reportedly seeking about twelve billion dollars over the blocked transit of its potash.
+- **Taiwan office name could change.** LRT says Foreign Minister Budrys told reporters Lithuania has several options in talks with Taiwan over its representative office in Vilnius. Vice Minister Skaisgirytė said changing the office's name would be easy if Taiwan wants to stay.
 
-- **Ukraine may ship grain through Belarus to Baltic ports.** Reuters reports exclusively that Ukraine is considering moving grain by rail through Belarus to ports on the Baltic Sea, which could include Klaipėda.
+- **Russian FSB officer sentenced.** LRT reports that a Lithuanian court sentenced a Russian FSB officer to seven years in prison, in absentia, for espionage. Separately, Lithuania summoned Russia's chargé d'affaires over the latest attack on Ukraine.
 
-- **Lithuanian Post wins the right to run Estonia's postal service.** FreightWaves reports Lithuanian Post won the auction for Estonia's postal operator Omniva. An economist quoted by LRT called the purchase questionable.
+- **S&P reviews Lithuania's economy.** The government reports that S&P Global Ratings has published a new assessment of Lithuania's economic outlook. Delfi also ran an analysis warning that growth is slowing while red tape keeps growing.
 
-- **European Parliament leaders visit Vilnius.** LRT says Parliament President Roberta Metsola and other leaders are in Vilnius to discuss Lithuania's priorities ahead of its EU Council presidency, with defence, growth and Ukraine at the top.
+- **EU money for critical infrastructure.** 15min reports Lithuania is getting 22 million euros in EU funding to protect critical infrastructure.
 
-- **Germany's defence minister visits the new brigade base.** 15min reports Germany's defence minister will visit the Rūdninkai military town for the first time, where the German brigade is being based.
+- **Nausėda takes EU presidency plans to Estonia.** Delfi reports President Gitanas Nausėda is presenting the priorities of Lithuania's upcoming EU Council presidency to Estonia's president and prime minister. European Parliament President Roberta Metsola also visited the Lithuania-Belarus border ahead of the presidency.
 
-- **Vilnius housing supply hits a record.** 15min cites developer EIKA saying the number of flats for sale in Vilnius reached a new high in November. Belsat adds that prices are holding steady even though thousands of Belarusians have left Lithuania.
+- **Big defence deal for CV90 vehicles.** Lithuania is one of five countries that signed a 6 billion dollar deal with BAE Systems Hägglunds for more than 400 new CV90 infantry fighting vehicles, Future Warfare Magazine reports.
 
-- **Industry mood dips slightly.** LRT reports that business expectations in Lithuanian manufacturing weakened a little in November. Fuel prices fell on Monday, Delfi says, and the ministry reports biofuel prices are easing too.
+- **National Stadium deal.** LRT reports agreement has been reached on who will run the new National Stadium in Vilnius, with the Žalgiris club involved. All of the stadium's steel structures are now in place.
 
-- **Fresh startup funding.** Tech Funding News says Lithuanian company Ace Waves raised ten million dollars to turn customer support into a sales channel.
+- **Kūčios on the UNESCO list.** LRT reports UNESCO has added the Christmas Eve tradition, shared by Lithuania, Poland and Ukraine, and the Vilnius palm-weaving tradition to its cultural heritage list.
+
+- **Ambassador under scrutiny.** Delfi says the Chief Official Ethics Commission will decide whether to investigate the conduct of Lithuania's ambassador to the US, Gediminas Varvuolis.
 
 ## Markets & Economy
 
-- **Asia pauses, dollar stays firm.** Reuters says Asian shares paused on Tuesday and the dollar held up, as investors focus on AI and the Federal Reserve's next moves.
+- **Gulf markets slip on naval attacks.** Reuters reports most Gulf markets fell on naval attacks and the Saudi-Houthi conflict, while Iran says three tankers hit naval mines near the Strait of Hormuz.
 
-- **Nvidia's CEO will testify under oath.** Reuters reports Jensen Huang's interview with Congress will be under oath, and his company is under fire for putting its new compliance chief under his direct control.
+- **Euro zone factories at a four-and-a-half-year high.** Reuters says euro zone manufacturing grew at its fastest pace since mid-2022 in November, but supply strains are pushing prices up. UK factories also reported their strongest growth since May.
 
-- **Giant AI listings weigh on US stocks.** Reuters says a wave of huge AI share sales is soaking up money that would normally help hold up the stock market.
+- **ECB warns about the oil shock.** Reuters reports the ECB says euro zone banks may not yet have seen the worst of this year's oil shock.
 
-- **German inflation eases.** Reuters reports German inflation slowed slightly in November, helped by smaller rises in energy prices. ECB chief Lagarde says euro zone growth will probably beat forecasts this year.
+- **Brokerages see more S&P 500 gains in 2027.** Reuters says major brokerages expect the S&P 500 to keep climbing next year, and BlackRock has upgraded US stocks after the recent selloff. At the same time, investors are buying more protection against a market fall as tech risks build up.
 
-- **Strong growth in India and Canada.** Reuters says India's economy grew 7.9 percent in the July to September quarter, and Canada's third-quarter GDP grew 2.2 percent on government and business spending.
+- **FTSE at a two-week high.** Reuters says London's FTSE 100 closed at a two-week high, helped by commodity and bank shares. UK house prices, meanwhile, were flat over the past year, according to Nationwide.
 
-- **Europe takes aim at Big Tech's cloud units.** Reuters sources say Amazon's and Microsoft's cloud businesses will fall under the EU's strict new gatekeeper rules.
+- **Amazon raises 13 billion dollars.** Reuters reports Amazon aims to raise about 13 billion dollars through a convertible bond sale.
 
-- **China adds export controls on robots.** Reuters reports Beijing has put export controls on certain robots and related technology, and that China's leaders are growing worried about sliding stocks.
+- **Dangote refinery soars in IPO.** Reuters says shares in Nigeria's Dangote oil refinery jumped 30 percent in their debut, the biggest stock listing in Africa's history.
 
-- **Big deals.** Nigeria's Dangote refinery raised two billion dollars in Africa's biggest IPO, and cruise operator Lindblad agreed to a 3.2 billion dollar sale to Condé Nast owner Advance, Reuters reports.
+- **Nvidia faces Congress.** Reuters reports Nvidia CEO Jensen Huang told Congress members he never thought Alice Huang was a Chinese spy, and a separate Reuters investigation found 13 billion dollars in Nvidia deals tied to an Alibaba unit.
 
-- **Norse Atlantic goes bankrupt.** Reuters says the Norwegian long-haul airline group has filed for bankruptcy.
+- **US energy permitting bill goes to Trump.** Reuters says the House passed a bipartisan bill to speed up energy permits, sending it to the president to sign.
 
-- **LVMH changes the boss at Louis Vuitton.** Reuters reports LVMH replaced the CEO of its biggest brand as sales slide.
+- **Germany trims early retirement.** Reuters reports Germany's ruling coalition has agreed to scale back an early retirement option.
 
-- **Quake hits Mexico's refineries.** Reuters says a powerful earthquake in southern Mexico forced state oil company Pemex to halt some refinery units.
+- **Russia faces a debt trap.** Reuters says very high borrowing costs are pushing Russia toward a debt trap. Meanwhile, Western allies are weighing more ship boardings to disrupt Russia's shadow oil fleet.
+
+- **Tesla sales pick up in Europe.** Reuters reports Tesla registrations rose across Europe in November, including a 43 percent jump in Italy. China's BYD, on the other hand, saw its sales growth slow as exports weakened.
+
+- **Norway raids airlines.** Reuters reports Norway's competition watchdog raided SAS and Norwegian Air.
 
 ## Crypto
 
-- **Binance's emergency fund is out of bitcoin.** CoinDesk reports the exchange moved the last 7,500 bitcoin out of its user protection fund, months after buying 15,000.
+- **Ripple's stablecoin overtakes Trump-linked rival.** CoinDesk says Ripple's RLUSD now has about 280 million dollars more in circulation than World Liberty Financial's USD1. The USD1 token lost roughly 258 million in a single day.
 
-- **Trump-linked token losses hit 1.8 billion dollars.** Reuters says investors in a crypto token linked to Trump have lost about 1.8 billion dollars as it plunged. CoinDesk adds that World Liberty paid down 112 million dollars of debt while other crypto lenders struggled.
+- **WLFI jumps as World Liberty cuts lending ties.** CoinDesk reports the WLFI token surged after the Trump-backed company repaid its debts and pulled all of its WLFI collateral out of the Dolomite lending pool.
 
-- **CFTC nominees move ahead.** CoinDesk says a US Senate committee advanced two nominees for the Commodity Futures Trading Commission, which has had just one commissioner.
+- **Trump Media borrows against its bitcoin.** CoinDesk says the Truth Social owner borrowed 450 million dollars using its bitcoin as collateral to pay off debt, and may turn more of its bitcoin into cash.
 
-- **Galaxy leads rescue of a frozen lending pool.** CoinDesk reports Galaxy Digital is leading a 103 million dollar deal to help unfreeze Sky's stUSDS pool.
+- **Anthropic quantum scare calms down.** CoinDesk reports that researchers said the cryptography finding from Anthropic's Claude would need a quantum computer that doesn't exist yet, which helped Zcash jump 10 percent.
 
-- **Malaysia gets its first spot bitcoin ETF.** CoinDesk says the new fund is Shariah-compliant and open to retail investors.
+- **Senate committee backs Trump's SEC picks.** CoinDesk says the Senate Banking Committee approved one Democrat and one Republican nominee for the SEC, sending them to a final confirmation vote.
 
-- **XRP Ledger gets lending.** CoinDesk reports Ripple's lending system won enough validator votes to bring interest-paying loans to the XRP Ledger.
+- **Binance under fresh scrutiny.** The New York Times, via CoinDesk, reports a Binance executive handled funds linked to drug traffickers even after the exchange's 4.3 billion dollar US settlement.
 
-- **AI shopping agents still a sliver of sales.** CoinDesk says AI agents reached half of Black Friday merchants but handled under one percent of orders.
+- **Russia blocks foreign crypto buyers.** CoinDesk says Russia has barred investors from "unfriendly" countries from buying crypto for six months, just as it opens regulated crypto trading at home.
 
-That's the digest. Have a good day.
+- **American Bitcoin buys mining sites.** Reuters reports American Bitcoin shares jumped on a 460 million dollar deal for Hut 8 mining sites.
+
+- **Uphold expands in Europe.** CoinDesk says Uphold is buying DLT Finance to offer regulated tokenised securities in Europe, and WisdomTree won UK approval as a registered crypto provider.
+
+That's your digest for today. Have a good Wednesday.
