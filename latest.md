@@ -28,9 +28,9 @@ Good morning. Here's what happened over the last 24 hours. The big news overnigh
 
 - **2027 budget vote postponed.** LRT reports the Seimas has put off its final vote on next year's state budget. Lawmakers have also started debating the Sodra social insurance budget.
 
-- **Teachers and doctors protest.** Teachers rallied outside the Seimas and threatened to keep striking, LRT reports, while doctors protested under the slogan "Fines don't heal". Health Minister Kukuraitis says he'll discuss their proposals on Thursday.
+- **Teachers and doctors protest.** Teachers rallied outside the Seimas and threatened to keep striking, LRT reports, while doctors protested under the slogan "Fines don't heal". Minister Linas Kukuraitis says he'll discuss their proposals on Thursday.
 
-- **Prime Minister wants to invest Sodra reserves more aggressively.** Delfi reports Prime Minister Inga Ruginienė says the government is looking at investing part of the Sodra and other state reserves more aggressively.
+- **Sodra reserves could be invested more aggressively.** Delfi reports Inga Ruginienė says the government is looking at investing part of the Sodra and other state reserves more aggressively.
 
 - **Sugary drinks tax.** 15min says the Seimas will decide whether to raise the excise tax on sweetened drinks twice, starting in July.
 
