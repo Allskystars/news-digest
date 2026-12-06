@@ -1,105 +1,93 @@
-# News Digest — Saturday, December 5, 2026
+# News Digest — Sunday, December 6, 2026
 
-Good morning. Here's what happened over the last 24 hours. The big story is a rough Friday for markets: a surprise drop in US jobs, an AI stock selloff, and bitcoin crashing below 42,000 dollars as the quantum encryption scare keeps spreading. In Lithuania, the army is standing down its extra troops on the Kaliningrad border, investigators have cracked a 58-million-euro diesel fraud, and motorway speed limits are going up to 140.
+Good morning. Here's what happened over the last 24 hours. Bitcoin's crash went further, with the price briefly cut in half in a month on fears that AI could break encryption, before a partial bounce. In Lithuania, populist leader Remigijus Žemaitaitis says he'll run for mayor of Vilnius, and Lithuania signed up for more Polish Piorun air-defence missiles. It's the weekend, so stock markets were closed and today is mostly about crypto, energy and politics.
 
 ## Top 10
 
-1. **Bitcoin crashes below 42,000 dollars.** CoinDesk says bitcoin fell under 50,000, then 46,000, and then 42,000 dollars overnight, its lowest level in nearly three years. The crypto Fear and Greed index sank to 8, which is extreme fear, and margin calls are going out across the industry.
+1. **Bitcoin briefly drops to about 41,000 dollars.** Reuters had bitcoin down nearly 14 percent at around 41,400 dollars on Saturday, and CNBC says that's half of where it was a month ago, driven by fears that AI could crack the encryption crypto depends on. CoinDesk says it later bounced to about 44,600 dollars after OpenAI and Anthropic played down the threat, and Investing.com had it about 5 percent down late in the day.
 
-2. **The US unexpectedly lost jobs in November.** Reuters and CoinDesk report the US economy shed about 6,000 jobs last month, with big downward revisions to earlier months, even though unemployment dipped to 4 percent. Markets still expect the Fed to raise rates by a quarter point next week.
+2. **Big Tech moves fast on new encryption.** Reuters reports that Google and Mozilla plan to drop a widely used cryptographic standard after a warning from the NSA. Reuters also says OpenAI and Anthropic are speeding up work to protect against AI-driven attacks on cryptography.
 
-3. **AI worries drag Wall Street lower.** Reuters says stocks fell sharply on Friday after Nvidia delayed a filing, and CoinDesk says a report that OpenAI's revenue ended November about 20 percent below its internal target sparked a global AI selloff.
+3. **CIA chief says Russia won't consider a deal before spring.** Reuters says the CIA director believes Moscow is unlikely to consider ending the war in Ukraine before spring. Meanwhile, Reuters reports Russian attacks killed twelve people in Ukraine and hit a key dam.
 
-4. **Lithuania stands down extra troops on the Kaliningrad border.** LRT and the Kyiv Independent report Lithuania has paused its nearly two-month border reinforcement after intelligence found no sign of a threat, though troops can return if needed. President Nausėda called Moscow's talk of a Kaliningrad "blockade" Russian paranoia, and the US ambassador to NATO called it complete nonsense.
+4. **Tanker hit off the UAE, and the Hormuz trouble keeps spreading.** Reuters says a tanker was struck by an unidentified projectile off Fujairah, and 15min reports two tankers caught fire after attacks off the Emirates. Qatar's energy minister told Reuters the Hormuz disruption will delay the expansion of its giant North Field gas project.
 
-5. **A 58-million-euro diesel fraud uncovered.** LRT, 15min and the Baltic Times report that Lithuania's financial crime service and the European Public Prosecutor's Office exposed an international scheme passing off cheaper fuel as diesel to dodge taxes, in four countries including Lithuania and Latvia. Delfi says the fuel sold at some stations could even damage cars.
+5. **Žemaitaitis wants to be mayor of Vilnius.** Delfi and 15min report that Remigijus Žemaitaitis, leader of the Dawn of Nemunas party, will run for Vilnius mayor in the spring 2027 local elections.
 
-6. **Trump Media hit by a bitcoin margin call.** CoinDesk, citing Reuters, says the plunge triggered a 25-million-dollar margin call on Trump Media's 200-million-dollar bitcoin-backed loan. Separately, custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite the company's filings saying so.
+6. **Lithuania and the Netherlands buy Polish Piorun air defences.** The Defense Post reports both countries signed deals to buy Piorun shoulder-fired air-defence missiles, and Envanter Medya says the Poland-led NATO pool for them now tops 1.9 billion dollars.
 
-7. **London's FTSE 100 hits a record.** Reuters says Britain's blue-chip index reached an all-time high as defensive stocks shielded it from the tech rout, and it's on track for its best year against the Nasdaq in two decades.
+7. **France and the Baltics team up against hybrid threats.** LRT says France, Lithuania, Latvia and Estonia agreed to work together against Russian hybrid attacks. Separately, 15min reports Lithuania's foreign minister Kęstutis Budrys will meet his French counterpart.
 
-8. **Electricity prices in Lithuania more than doubled in November.** Delfi reports the sharp jump, and Baltic power prices also spiked even as wind output hit a record.
+8. **Old bitcoin wallets wake up.** Bloomberg says wallets that had sat untouched for years moved about 1.2 billion dollars of bitcoin, and The Block says 414 million dollars' worth of some of the earliest bitcoin ever mined moved for the first time this week. That rattled a market already on edge.
 
-9. **India surprises with a jumbo rate hike.** Reuters says India's central bank raised rates by half a percentage point to fight inflation, a bigger move than expected.
+9. **World Bank aims for a record 100 billion dollars for the poorest countries.** Reuters says the World Bank wants to match its record funding round for its fund that lends to the world's poorest nations.
 
-10. **Lithuania signs for Polish Piorun air defence missiles.** Lithuania's defence ministry and TVP World report Lithuania and the Netherlands signed deals to buy Polish Piorun shoulder-fired air defence systems under the EU's SAFE programme, with deliveries starting early in 2027.
+10. **Mercedes strikes a deal with workers.** Reuters reports Mercedes-Benz reached a labour agreement that takes German plant closures off the table.
 
 ## Lithuania
 
-- **Motorway speed limit to rise to 140.** LRT and 15min report the government approved road rule changes letting drivers go up to 140 kilometres an hour on some motorway stretches, along with new rules for scooters and snow chains. Some experts worry about safety.
+- **Lithuania's EU presidency.** Delfi quotes an official saying Lithuania's upcoming presidency of the EU Council will open new chances in the talks on the EU's long-term budget, and the European Policy Centre has looked at the presidency's priorities.
 
-- **Orlen and the windfall tax.** Delfi says President Nausėda thinks Orlen could end up as the only company hit by the new tax, and he'll consult constitutional law experts before deciding what to do.
+- **Kubilius gives advice on China.** Delfi reports EU Commissioner Andrius Kubilius gave Lithuania advice on how to handle its relations with China.
 
-- **Budget squeeze.** LRT reports ministries are hunting for savings and functions to cut as the 2027 budget gets reworked. Prime Minister Sinkevičius says a temporary freeze of the CO2 part of the fuel excise is being considered, and 15min says the Farmers and Greens party will back the budget if that happens and police get more money.
+- **Cutting MPs' expenses.** LRT and Delfi report Liberal politician Simonas Gentvilas wants to cut the money MPs get for parliamentary expenses.
 
-- **Fuel prices in real time.** LRT says from January, Lithuanian petrol stations will have to publish price changes in real time.
+- **A ban on deepfakes without consent.** LRT says the Seimas is considering a ban on imitating someone's voice or image without consent, with no exception even for parody.
 
-- **More state-backed home loans.** LRT reports the government wants to raise the amount of state-supported loans for buying housing.
+- **Tougher on smugglers.** LRT reports the Interior Ministry wants to ban foreigners punished for smuggling from entering Lithuania for up to five years.
 
-- **Freedom24 operator accused of fraud in the US.** 15min reports a US authority has accused the Lithuania-based company behind the Freedom24 investment platform of fraud.
+- **Pro-Russian activists caught.** Delfi reports five pro-Russian activists have been caught, and officials say it's only the tip of the iceberg.
 
-- **Tech Zity opens in Vilnius.** TechCrunch and EU-Startups report a former textile factory has become a 125-million-euro tech campus that bills itself as Europe's largest, aiming to rival Paris's Station F. Separately, Inbox.lv says NestAI is opening a defence AI research centre in Lithuania, targeting 10 million euros of investment.
+- **Experts on Kaliningrad.** LRT reports experts say Russia uses its Kaliningrad exclave for actions against Europe, but that there is no real military threat from it.
 
-- **Seven billionaires.** An economist told LRT that seven billionaires is a lot for a country of Lithuania's size.
+- **Defence ministry warns about quantum threats.** Delfi says the defence ministry is urging state bodies and businesses to prepare for the risks quantum computers pose to encryption.
 
-- **Teachers' strike fallout.** Delfi says Ričardas Malinauskas issued a firm statement on teachers' demands after their strike.
+- **Tech Zity campus opens.** LRT reports the first phase of Vilnius's Tech Zity tech campus has opened, a project worth 122.7 million euros.
 
-- **Žemaitaitis picks his mayoral race.** 15min reports it's now clear where Remigijus Žemaitaitis will run for mayor.
+- **Kraken buys a Lithuanian bank.** CoinMarketCap reports Kraken's parent company, Payward, has agreed to buy Saldo Bank, which holds an EU banking licence.
 
-- **Grain through Belarus.** Belsat reports Lithuania joined Latvia in backing Ukrainian grain transit through Belarus, though the Belarusian outlet Pozirk says President Nausėda later said Zelensky has ruled that out.
+- **Freedom24 operator accused of fraud.** Delfi reports that the company running the Freedom24 investment platform in Lithuania is facing fraud accusations.
 
-- **Moldova's prime minister to visit.** Moldovan PM Vasile Tofan will visit Lithuania and Latvia on December 8th and 9th to strengthen political and economic ties.
+- **Telia plans job cuts.** LRT says the Employment Service was told Telia's companies plan to lay off 107 workers between January and March.
 
-- **Atea Baltic eyes an acquisition.** 15min reports Atea Baltic has asked competition authorities for permission to buy the company Smartprova.
+- **Surprise electricity bills.** Delfi looks at why some electricity customers got unusually large bills.
 
-- **Salmonella outbreak.** Delfi and 15min report another salmonella outbreak in Lithuania, with a possible link to cases in Poland.
+- **Shake-up at the media ethics commission.** Delfi and 15min report political scientist Vladimiras Laučius has left the Public Information Ethics Commission.
+
+- **The Jessica Shy effect.** LRT looks at how much Jessica Shy's concerts boosted the Vilnius economy, and she says there won't be a stadium show.
 
 ## Markets & Economy
 
-- **Fed rate outlook in focus.** Reuters says the Fed's next move will test US stocks' fragile rebound, and US money market funds saw their biggest inflows in six and a half years on rate-hike expectations.
+- **Weekend calm for stocks.** Markets were closed on Saturday, but AI stocks are still under pressure after CoinDesk reported that OpenAI's revenue had disappointed. Reuters says many questions were left unanswered when lawmakers questioned Nvidia's CEO Jensen Huang.
 
-- **Dollar dips but holds a weekly gain.** Reuters says the dollar fell after the jobs report but is still set for a weekly rise, while sterling is heading for its steepest weekly loss since May. Gold is on track for a second weekly gain.
+- **India sticks to its deficit goal.** Reuters says India's finance minister is confident the country will hit its fiscal deficit target for next year.
 
-- **OECD lifts global growth forecasts.** Reuters says the OECD raised its outlook, saying the world economy is weathering the energy shock, and it also upgraded the UK.
+- **TSMC denies a bigger Arizona push.** Reuters reports TSMC says it has not increased its investment in its Arizona factory.
 
-- **Oracle's credit stress deepens.** Reuters says the cost of insuring Oracle's debt hit a new peak and its bond yield reached a record high.
+- **Pentagon wants much more money.** Reuters says the US defence secretary is pushing for a huge increase in Pentagon spending.
 
-- **SK Hynix drops a 45-billion-dollar New York chip plant.** Reuters reports the South Korean chipmaker has abandoned its plans for the factory.
+- **Europe's car rules.** Reuters says Ireland has made new proposals on EU car CO2 emissions and "Made in Europe" rules.
 
-- **Anthropic joins the Nasdaq 100.** Reuters says the AI company secured a spot in the index after a volatile ride since its IPO.
+- **Tesla avoids a recall.** Reuters reports US regulators rejected a petition to recall 2.2 million Teslas over sudden acceleration claims.
 
-- **Wall Street prepares for near round-the-clock trading.** Reuters looks at the coming 23-hours-a-day, five-days-a-week trading, which brings both headaches and opportunities.
+- **Tighter bank supervision in the EU.** Delfi explains how stricter EU bank supervision could affect ordinary customers.
 
-- **Couche-Tard in talks for Cumberland Farms.** Reuters says the Canadian convenience store giant is in exclusive talks to buy the US chain.
+- **Italy asks firms to check their encryption.** Reuters says Italy is urging companies to map their encryption systems as AI and quantum threats grow.
 
-- **Chinese AI firms pause IPOs.** Reuters reports, exclusively, that some Chinese AI companies have halted IPO plans after the downfall of Shanghai's Communist Party chief.
-
-- **Carl Icahn's firm hits a record low.** Reuters says the shares slumped after a report that bondholders have hired advisers amid a debt selloff.
-
-- **Woolworths data breach.** Reuters reports 14 million Australian customers' data was exposed in a cyber attack.
-
-- **Volkswagen strikes loom.** Reuters says the union calls a deal this year unrealistic as strikes draw near.
-
-- **Lagarde gets a new job.** 15min reports outgoing ECB president Christine Lagarde has been chosen to chair the World Economic Forum.
+- **New White House press secretary.** Reuters reports President Trump has named Michael Waltz as White House press secretary.
 
 ## Crypto
 
-- **Margin calls everywhere.** CoinDesk says lender Maple Finance is seeing margin calls go out across the industry, though its institutional borrowers have all responded so far.
+- **Binance puts 10 million dollars into encryption defence.** Reuters says Binance launched a 10-million-dollar programme to help the crypto industry prepare for AI-driven encryption threats.
 
-- **The quantum scare spreads.** CoinDesk reports Ethereum developers shelved a major feature of their 2027 upgrade to focus on quantum security, Ripple made quantum defences a 2027 priority for the XRP Ledger, and Hyperliquid says it's well placed to move to post-quantum cryptography. Early bitcoin miners moved 183 million dollars of BTC to new addresses in what looks like a defensive shift.
+- **Iran limits crypto withdrawals.** CoinDesk reports Iran has restricted bank withdrawals at eight crypto exchanges as the rial weakens against the dollar.
 
-- **Metaplanet may sell bitcoin.** CoinDesk says Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC, worth around 400 million dollars, and has dropped its 100,000 BTC target.
+- **FinCEN delays a ban on MEXC.** CoinDesk says the US Treasury's financial crimes unit has delayed its US transfer ban on the exchange MEXC, which it accuses of money-laundering risks.
 
-- **Kraken moves closer to a US trust bank.** CoinDesk says Kraken's parent Payward cleared a key hurdle to offer federally regulated crypto custody.
+- **Quantum-safe bitcoin from a laptop.** TradingView reports cryptographers from Yale and NYU sent a quantum-resistant bitcoin transaction from a laptop.
 
-- **New US rules for prediction markets.** Reuters and CoinDesk report the CFTC issued a final rule on when bets on things like war, terrorism or sports can be banned, while affirming support for the industry.
+- **How low could it go?** Yahoo Finance says bitcoin's four-year cycle still looks intact and asks how much further it could fall, while FXEmpire says panic selling is at extreme levels, which sometimes signals a bottom is near.
 
-- **Ark buys the dip.** CoinDesk says Cathie Wood's Ark made its biggest purchases of Coinbase and Circle shares in months.
+- **Binance says payments, not trading.** CoinDesk quotes Binance's marketing chief saying payments, not trading, are now the exchange's biggest use case.
 
-- **Stablecoins' Treasury holdings seen safe.** Reuters says the crypto rout is unlikely to force stablecoin issuers to dump their US Treasury holdings.
-
-- **MakerDAO co-founder leaves Sky board.** CoinDesk says Rune Christensen quit the board just three days after saying he'd stay, following a 103-million-dollar SKY token sale.
-
----
-
-*Note: the BBC Business feed returned no stories from the last 24 hours today (it hasn't updated since mid-November), so nothing from it is included.*
+That's your digest for Sunday. Have a good day.
