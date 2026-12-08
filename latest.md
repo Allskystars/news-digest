@@ -1,81 +1,64 @@
-# News Digest — Monday, December 7, 2026
+# News Digest — Tuesday, December 8, 2026
 
-Good morning. Here's what happened over the last 24 hours. Wall Street starts trading almost around the clock this week, the Bank of Japan looks set to raise rates again, and bitcoin is still close to a three-year low over fears that AI could break encryption. In Lithuania, the Kilo health-products scandal is shaking the business world, and France says Europe has no plan to blockade Kaliningrad.
+Good morning. Here's what happened over the last 24 hours. Bitcoin has had its wildest weekend since 2021, Tesla and SpaceX have called off their merger, and markets are bracing for a US rate hike on Wednesday. In Lithuania, new figures show the economy shrank faster than any other in the EU, and Vilnius wants to make Russian drivers going to Kaliningrad stick to just two routes.
 
 ## Top 10
 
-1. **Wall Street goes to 23-hour trading.** Reuters reports that US stocks are starting to trade 23 hours a day, which it calls a new era for Wall Street.
+1. **Bitcoin's weekend crash.** Bitcoin fell to about 40,800 dollars over the weekend, its lowest in roughly two years, because people feared AI could break its encryption. About 5.6 billion dollars in futures bets were wiped out on both Saturday and Sunday, the most since 2021. It has bounced back a few percent since AI companies played down the threat. (CoinDesk, Reuters)
 
-2. **Bitcoin is stuck near a three-year low.** Reuters says bitcoin is hovering at its lowest level in almost three years, still weighed down by fears that AI could crack the encryption crypto relies on. CoinDesk says a fear gauge for bitcoin, its version of the VIX, just hit a record high, above where it was during the FTX collapse.
+2. **Tesla and SpaceX call off their merger.** The two Elon Musk companies ended their merger talks because they couldn't agree on a price. Tesla shares fell sharply, and investors now want proof that its robotaxi and humanoid robot plans can stand on their own. (Reuters)
 
-3. **The US spy agency may limit AI code-breaking work.** In an exclusive, Reuters reports that the NSA is weighing restrictions on AI-powered cryptography work. This comes after AI companies told the government they had found new ways to attack encryption.
+3. **Wall Street slips ahead of the Fed.** US stocks fell on Monday, led by Tesla and Nvidia, as worries grew about how fast AI can keep growing. Markets widely expect the Federal Reserve to *raise* interest rates on Wednesday, and the dollar and Treasury yields eased ahead of the decision. (Reuters)
 
-4. **The Bank of Japan looks set to raise rates.** Reuters, citing Kyodo, says the Bank of Japan has told the government it plans to raise its key rate to 1.5 percent next week.
+4. **Lithuania's economy shrinks the most in the EU.** LRT reports that Lithuania had the biggest GDP drop in the European Union, with the economy shrinking about one percent in the third quarter compared with the quarter before. The government says its deficit forecast now matches the OECD's and still calls the economy resilient. (LRT, Government of Lithuania)
 
-5. **The dollar holds firm and oil keeps slipping.** Reuters says the dollar is standing tall as traders look ahead to this week's Federal Reserve decision. Oil fell for a third session on worries about rising supply and the US economy.
+5. **Lithuania tightens transit to Kaliningrad.** Vilnius wants Russian drivers crossing from Belarus to Kaliningrad to use just two fixed routes and to get through within a set time, after violations went up about four times. Moscow says it will demand an answer from Lithuania. (Kyiv Post, Belsat, Meduza, EADaily)
 
-6. **Gulf tensions rise again.** Reuters reports a Houthi drone hit Riyadh's famous Faisaliah Tower, and Saudi-Houthi fighting dragged down most Gulf stock markets. An Indian supertanker was among ships attacked off the UAE over the weekend.
+6. **Kilo scandal: chairman steps back.** Tadas Burgaila, the biggest shareholder of Kilo Group, is stepping down from the boards of the group's companies after an investigation into ads with fake doctors. He said he has to take moral responsibility, and the company says he will look for a way to sell his stake too. The tax office is checking the group's tax risks, but the Competition Council won't open an investigation. (LRT, 15min, Delfi)
 
-7. **A wave of cyberattacks hits business.** Reuters says battery maker LG Energy Solution has stopped production worldwide after a cyberattack, and South Africa's port and rail operator Transnet declared force majeure after a security incident. A cyberattack has also disrupted plans for a stock market listing by the Bain-backed software firm WHI.
+7. **AI labs paused code-breaking research for the NSA.** Google, OpenAI and Anthropic reportedly froze some AI encryption research because the National Security Agency asked them to. The agency is thinking about wide limits on AI code-breaking work. (Reuters, via CoinDesk)
 
-8. **The Kilo scandal shakes Lithuanian business.** 15min says its investigation into the Kilo group, which found health claims backed by questionable research and made-up experts, is causing a stir among the country's business elite. LRT quotes Malinauskas, who says Kilo's main shareholder, Tadas Burgaila, will use all his influence to come out of it clean.
+8. **Pentagon warns it may stop Ukraine aid.** A Pentagon memo says it is getting ready to halt aid to Ukraine and pull some troops out of Europe if Congress doesn't pass a budget deal. Meanwhile, NATO chief Mark Rutte said the alliance's eastern positions are not up for discussion in any peace talks. (Reuters)
 
-9. **France says no blockade of Kaliningrad.** France 24 and Euronews report that France's foreign minister, visiting the Baltics, said Europe has no intention of blockading Russia's Kaliningrad region. France, Lithuania, Latvia and Estonia also called on Russia to agree to an immediate ceasefire in Ukraine, TVP World reports.
+9. **Oil keeps falling.** Oil dropped almost two percent on Monday and slid again overnight, because worries about too much supply outweigh the shipping risks around the Strait of Hormuz. Gold is holding steady as traders wait for the Fed. (Reuters)
 
-10. **Israel may get a new government.** Reuters reports that Gadi Eisenkot has announced a new government that is set to unseat Benjamin Netanyahu.
+10. **Big Bitcoin holders move coins.** Binance moved about 248,600 bitcoin, worth around 11 billion dollars, into new wallets after the AI encryption warnings. Bitcoin developers have also proposed a security upgrade to protect against future code-breaking. (CoinDesk)
 
 ## Lithuania
 
-- **Warning signs for the economy.** Delfi reports that economists see worrying signals for the Lithuanian economy, with one saying the country has entered a very different period.
-
-- **Vilnius housing: more supply but fewer sales.** Delfi says the number of new homes for sale in Vilnius is at its highest this year, but sales have fallen. In a separate report, Delfi says house prices have shot up, and experts give their forecast.
-
-- **A billion euros for AI.** Delfi reports that putting Lithuania's national AI guidelines into practice will cost about one billion euros by 2035.
-
-- **Pensions to rise in the new year.** Delfi says pensions will be indexed again from January and looks at how much they will go up.
-
-- **Solar owners angry about grid fees.** Delfi reports that people with home solar plants are upset because grid fees are raising new questions for them.
-
-- **Two set routes for Russian drivers in transit.** 15min says a minister plans to make Russians who drive through Lithuania use one of two required routes.
-
-- **Mayoral candidates with a past.** LRT reports that some of the people running for mayor next year were caught up in the scandal over misused expense receipts.
-
-- **Cutting MPs' allowances.** 15min says Eugenijus Gentvilas wants to cut the money MPs get for parliamentary work. It also reports that the Seimas spent 576 thousand euros on work trips, and some delegations went over budget.
-
-- **The STT looks at state property by the sea.** Delfi reports that the anti-corruption agency, the STT, has flagged a state institution's seaside property, with prices it says you just won't find on the market.
-
-- **Troops pulled back from the Kaliningrad border.** The Defense Post reports that Lithuania has suspended its extra troop deployment along the Kaliningrad border. Foreign Minister Kęstutis Budrys, quoted by LRT and 15min, says Russia is preparing provocations but there's no direct threat to the Baltic states right now.
-
-- **French and German troops to train near Belarus.** LRT says French and German soldiers will hold joint exercises with Lithuanian border guards near the border with Belarus.
-
-- **Lithuania's EU presidency.** LRT quotes Valys saying most of the hard work for Lithuania's turn chairing the EU Council will need to happen in the first quarter.
-
-- **Speaker Olekas goes to London.** 15min says Seimas speaker Juozas Olekas will join the Crimea Platform meeting in London to discuss support for Ukraine.
-
-- **A defence AI centre opens.** Wisevoter reports that NestAI has opened a defence AI research centre in Lithuania.
+- **No talks with Belarus yet.** Foreign Minister Kęstutis Budrys says there is no chance of political dialogue with Belarus for now. The opposition has also called him to the Seimas to answer questions about foreign policy. (REFORM.news, Mezha.net)
+- **More allied troops on the border.** Around 150 soldiers from the Franco-German Brigade will train with Lithuanian border guards near Belarus. Germany's army chief is also coming to Lithuania to visit troops and talk about where the German brigade will be based. The German military is testing drone warfare here as well. (The Defense Post, 15min, DW)
+- **Central bank probes an online bank.** The Bank of Lithuania is looking into possible breaches of sanctions at an online bank. (Legal 500)
+- **New fee for home solar owners.** The new storage fee for households that produce their own electricity has been set, and it should be approved this week. (15min)
+- **Moscow House to be torn down.** More than 40 Lithuanian companies have raised over 300,000 euros to demolish the Moscow House in Vilnius. (UNITED24 Media, Hromadske)
+- **MPs criticise the Taiwan office.** Some Lithuanian lawmakers have attacked the Taiwanese office in Vilnius and called it interference in internal affairs. (LRT)
+- **Big energy and tech investments.** Energix has secured 240 million euros in financing for a wind and solar project in Lithuania. NestAI plans to open a 10-million-euro centre here, and the government is reportedly thinking about buying a Palantir system. (Renewables Now, Dealroom, Table.Briefings)
+- **Getting ready for the EU presidency.** Officials met in Brussels to talk about Lithuania's priorities for its turn leading the Council of the EU. The interior minister wants tighter migration controls and stricter visa rules. (Delfi, Interior Ministry)
+- **Local elections.** The Central Electoral Commission says 17 parties will run in the municipal elections. (15min)
+- **Moldova's PM is visiting.** Prime Minister Vasile Tofan is in Lithuania and Latvia today and tomorrow. (Logos Press)
+- **Cold homes.** A new survey puts Lithuania and Bulgaria at the top of the EU for people who can't keep their homes warm enough. (Yahoo, Wisevoter)
 
 ## Markets & Economy
 
-- **India's rupee and bonds.** Reuters says India's rupee should get some support from weak US jobs data after a big rate hike from India's central bank. Rupee and bond markets will now take their lead from the Fed's decision.
-
-- **Standard Chartered back online.** Reuters reports Standard Chartered has restored digital banking in some countries after an outage.
-
-- **SpiceJet's future in doubt.** Reuters says auditors for the Indian airline SpiceJet have flagged significant doubt about whether it can survive.
-
-- **IPO news.** Reuters, citing Sky News, says Authentic Brands has lined up banks for a New York stock market listing.
-
-- **Nvidia under pressure in Washington.** Reuters reports that US lawmakers are questioning Commerce Secretary Lutnick's oversight amid the Nvidia scandal. Taiwan says it's working with the US to investigate AI servers that were shipped on to China.
-
-- **Ford leaves Germany.** 15min reports that Ford will stop making cars in Germany after more than a hundred years.
+- **Rate hikes everywhere.** Besides the Fed, sources say the Bank of Japan will raise rates in December. UBS expects the Bank of England to hike too. The ECB's next president, Pablo Hernández de Cos, backs "measured" tightening. India's central bank raised rates by half a point, and economists expect another hike in February. (Reuters)
+- **Wall Street trades longer.** US exchanges are stretching out the trading day, and the big question is whether there will be enough buyers and sellers overnight. Exchange operator ICE will now let traders use the stablecoin USDC as collateral for futures. (Reuters, CoinDesk)
+- **Tech bubble warnings.** Italy says the tech bubble looks a bit like the run-up to the 2008 crisis. Meanwhile, the Bank for International Settlements called the AI selloff a "healthy development." Healthcare stocks have been holding up while tech falls. (Reuters)
+- **Germany's factories are weak.** German industrial orders unexpectedly fell in October, and machinery makers say they're investing abroad because reforms are too slow. Shares in Europe also fell, led by RENK and Vestas. (Reuters)
+- **Deals.** Verizon is buying the fiber broadband company Fidium for 6.5 billion dollars. The New York Times is buying Letterboxd for 330 million dollars. Australia's Northern Star turned down a higher 25.9-billion-dollar takeover offer from Gold Fields. (Reuters)
+- **Brazil's budget package.** Brazil announced a new 17.7-billion-dollar budget package, which will test how much investors trust the government. (Reuters)
+- **Gold and China.** China is about to become the third-biggest holder of official gold reserves among countries. (Reuters)
+- **Airbus's year-end rush.** Airbus delivered 88 planes in November and now faces a record push before the year ends. (Reuters)
+- **AI agents team up.** Nvidia, OpenAI and Microsoft are forming a group to make AI agents work with each other. (Reuters)
+- **Estonian inflation.** Prices in Estonia rose 4.6 percent over the year to November. (15min)
 
 ## Crypto
 
-- **Bitcoin near the lows.** Reuters says bitcoin is hovering at its lowest in almost three years, hurt by the AI threat to encryption.
-
-- **Record fear.** CoinDesk says bitcoin's volatility index has hit a record, going well past its peak during the FTX collapse.
-
-- **How the AI threat was revealed.** CoinDesk's State of Crypto newsletter looks at how the AI threats to cryptography were disclosed, and why that matters for the industry.
-
----
-
-_A note on sources: the BBC Business feed had no new items in the last 24 hours, and its latest entries date from mid-November. CoinDesk's own feed blocked automated access, so its stories came through another route. No CoinDesk opinion pieces were included._
+- **Biggest liquidations since 2021.** The weekend selloff wiped out a record number of leveraged bets, and a record 12.5 million bitcoin are now held at a loss. Analysts say the crash may be close to bottoming out. (CoinDesk)
+- **Quantum fears drive upgrades.** Bitcoin developers proposed a new security upgrade, and quantum-safe bitcoin payments now cost about a dollar instead of up to 200. The XRP Ledger also tested quantum-safe signatures without stopping its network. (CoinDesk)
+- **Tornado Cash warning.** The Ethereum Foundation told Tornado Cash users to take out their funds because the math protecting it may no longer be safe. About 400 million dollars is still in there. (CoinDesk)
+- **Binance under review after a hack.** Binance's main regulator says it is looking at the exchange's governance and outsourcing after a hack. (Reuters)
+- **New US regulators.** The Senate moved new SEC and CFTC commissioners to a final confirmation vote, as part of a mass vote on 103 nominees. (CoinDesk)
+- **Chainalysis buys Gen Labs.** The blockchain analytics firm is buying Gen Labs, a startup that handles crypto payments for AI agents, for 100 million dollars. (CoinDesk)
+- **Coinbase moves to Luxembourg.** Coinbase will move its European cash accounts to Luxembourg, after an Irish fine over how it kept customer funds safe. (CoinDesk)
+- **Tokenization moves ahead.** UK regulators aim to have rules for tokenized securities by mid-2028. DTCC and Broadridge plan to let holders of tokenized shares vote at company meetings starting in 2027. (Reuters, CoinDesk)
+- **Prediction markets.** Kalshi told the Supreme Court it's too early to step in on whether prediction markets break state gambling laws, because the CFTC is writing new rules. (CoinDesk)
