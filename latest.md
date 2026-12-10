@@ -1,70 +1,119 @@
-# News Digest — Wednesday, December 9, 2026
+# News Digest — Thursday, December 10, 2026
 
-Good morning. Here's what happened over the last 24 hours. It's Fed day: markets are bracing for the year's last US rate decision, with many expecting a hike. Bitcoin's slide is now the longest on record, and the US has opened the door to crypto in retirement plans. In Lithuania, Vilnius has backed the idea of shooting down Russian missiles over Ukraine, and investigators have opened a fraud probe into the Kilo group.
+Good morning. Here's what happened over the last 24 hours. The Fed raised rates and says more hikes are coming next year, and Canada and New Zealand hiked too. Bitcoin slipped back under 50,000 dollars. In Lithuania, the Kilo scandal has reached parliament, and the ruling Social Democrats have dropped to third place in a new poll.
 
 ## Top 10
 
-1. **Markets brace for the Fed.** The Federal Reserve announces its final rate decision of the year later today, and the dollar is sitting near a 21-month high as traders brace for a possible hike. Gold is subdued and Asian shares dipped overnight on tech losses. (Reuters)
+1. **The Fed hikes and signals more to come.** The Federal Reserve raised its key rate by a quarter point to a range of 4 to 4.25 percent, and its forecasts point to two more hikes in 2027. Chair Kevin Warsh said inflation is still too high and hinted that the "dot plot" forecasts may soon be scrapped. (Reuters, CoinDesk)
 
-2. **Bitcoin's longest slide ever.** Bloomberg says bitcoin's decline is now the longest on record, with the coin hovering around 47,000 dollars near a three-year low. A fresh NSA warning about encryption and quantum computing knocked it again late Tuesday. (Bloomberg, Reuters, WSJ, Motley Fool)
+2. **Markets take the hike in stride.** The S&P 500 finished about flat, Treasury yields fell, and the dollar jumped against the yen. Asian markets staged a relief rally overnight. (Reuters)
 
-3. **Crypto and private assets allowed in US 401(k)s.** The US Labor Department finalized a rule letting retirement plans include private equity and crypto, even as the crypto market slumps. (Reuters, CoinDesk, The Washington Post)
+3. **Bitcoin back below 50,000 dollars.** Bitcoin slipped under 50,000 after the Fed decision, then fell to about 48,900 when UK firm Nscale paused construction of a 45-billion-dollar AI data center for Anthropic in West Virginia over financing delays. (CoinDesk, Reuters)
 
-4. **Lithuania backs shooting down Russian missiles over Ukraine.** Presidential adviser Matulionis said Lithuania supports NATO intercepting Russian missiles over Ukraine if they head toward allied territory, siding with Poland, while the alliance stays split. (Delfi, Ukrinform, Kyiv Post)
+4. **Nvidia files its delayed report and cuts its CEO's salary.** Nvidia finally filed its overdue quarterly report, which details mounting legal problems and cuts Jensen Huang's salary to one dollar. The shares rose after hours. (Reuters)
 
-5. **Fraud probe into Lithuania's Kilo group.** The Financial Crime Investigation Service opened a pre-trial investigation into how Kilo-linked products were marketed, after a week-long scandal. Reports also show Kilo's shareholders and staff had donated to politicians. (LRT, Delfi, 15min)
+5. **Central banks are hiking around the world.** The Bank of Canada and New Zealand's central bank both raised rates on Wednesday. Economists expect the European Central Bank to hike on December 17, and the Bank of Japan to raise rates this month. (Reuters)
 
-6. **Global debt hits a record.** Global debt has reached a record 372 trillion dollars, as AI companies and governments compete for cash. (Reuters)
+6. **The Kilo scandal reaches the Seimas.** A Seimas commission will work with the State Security Department to look into how Kilo-linked businesses may have influenced politics. President Nausėda called for a stop to state investment in dubious products and for cutting those firms' ties to politicians. (LRT, 15min)
 
-7. **Volkswagen speeds up its overhaul.** VW flagged about 3.8 billion dollars in job cut costs and plans to merge its European financing arms, while its board is reportedly split over using Chinese software in European cars. (Reuters)
+7. **Social Democrats slip to third place.** Lithuania's ruling Social Democratic Party has fallen to third place in the latest party popularity poll. (LRT, 15min)
 
-8. **Germany's economy keeps struggling.** Industrial output fell more than expected in October and corporate insolvencies hit their highest since 2012. Politically, the far-right AfD has taken power in the state of Saxony-Anhalt for the first time. (Reuters)
+8. **Taiwan says Lithuania changed its position on the office name.** Taiwan's foreign minister says Vilnius has changed its stance on the name of Taiwan's office there, but Taipei rules out renaming it. The prime minister says there's no deadline yet for restoring full diplomatic ties with China. (LRT, Focus Taiwan, Taipei Times)
 
-9. **US shutdown vote on Wednesday.** The House will vote today on extending government funding to avoid a shutdown. A Pentagon memo says aid to Ukraine and troops in Europe could be cut if no budget deal is reached. (Reuters)
+9. **120 migrants found in one truck.** Lithuanian border guards stopped a truck from Latvia in the Pasvalys district carrying 120 migrants, a record single interception. The Serbian driver faces up to eight years in prison, and President Nausėda said he'd rather not tighten controls on the Latvian border. (LRT, 15min, Euronews)
 
-10. **Lithuania shrugs off US troop threats.** Lithuania's defence minister played down the Trump administration's threats to pull troops out of Europe, calling them part of US budget politics. Poland's Donald Tusk also doubts the troops will actually leave. (LRT, The New Voice of Ukraine, Delfi)
+10. **Houthis strike a Riyadh landmark.** A Houthi attack set a 99-storey skyscraper in the Saudi capital on fire, and most Gulf stock markets fell. (Reuters, Delfi, 15min)
 
 ## Lithuania
 
-- **Missiles over Ukraine.** Vilnius openly backs NATO shooting down Russian missiles and drones over Ukraine that threaten allied territory. (Delfi, Ukrinform)
-- **Kilo scandal widens.** Besides the fraud investigation, TV3 has made a decision about its show "Rykliai", and journalist Andrius Tapinas says this is only "the beginning of the end". (Delfi, 15min)
-- **Troop withdrawal threats.** The defence minister says Lithuania isn't worried by US talk of pulling troops, and political analyst Tomas Janeliūnas called the threats laughable because they wouldn't save Washington any money. (LRT, 15min)
-- **National security strategy.** The Seimas adopted an update to Lithuania's National Security Strategy. (Ministry of National Defence)
-- **Kaliningrad border.** The army is ending its help to border guards along the Kaliningrad frontier, and a presidential adviser says he sees no conventional military threat from there, though provocations can't be ruled out. (LRT, Mezha.net)
-- **Belarus.** Lithuania is rejecting political talks with Minsk but keeping diplomatic channels open, and it's asking Belarus to free four jailed Lithuanians as a goodwill gesture. (LRT, Belsat)
-- **EU presidency agenda.** Ahead of its EU Council presidency, Lithuania says its priorities are security, competitiveness and Ukraine, and it promises to help speed up Moldova's EU accession talks. (Euronews, Foreign Ministry, Delfi)
-- **French and German troops.** About 150 troops from the French-German brigade will join NATO exercises in Lithuania, but won't patrol the border. (LRT)
-- **Gambling taxes.** The Seimas looks ready to raise gambling taxes by less than the government proposed, while MPs call gambling harm a public health issue. (15min, iGaming Business)
-- **Sugar tax may grow.** The Seimas is considering expanding the sugar tax from soft drinks to sweets and cakes. (15min)
-- **ScaleWolf probe.** A Seimas commission will look into whether investing state money through ScaleWolf funds was justified. (Delfi)
-- **Competition watchdog checks Pigu.** The Competition Council is investigating whether the Pigu online marketplace's pricing limits sellers' freedom. (15min)
-- **Energy storage in Klaipėda.** Construction has started on a 40-million-euro battery storage park in Klaipėda, and a planned CO2 terminal in the port finished its design stage. (Delfi, World Pipelines)
-- **Electricity prices.** Electricity prices in Lithuania rose 7 percent last week, according to Elektrum Lietuva. (15min)
-- **Railway electrification.** The Vilnius–Klaipėda main line is now electrified, lifting the electrified share of the network to about 28 percent. (Railway Gazette)
-- **New investment.** NestAI plans a 10-million-euro centre in Lithuania, and Energix signed financing for a wind and solar project. (Dealroom, Energy Global)
-- **Bank branches return.** The Bank of Lithuania says banks are reopening branches in several municipalities, with Trakai now having two. (15min, Delfi)
-- **Shelters for Ukraine.** Lithuania will build 60 mobile shelters for Kyiv and Zaporizhzhia. (Ukrainska Pravda)
+- **Pulsetto money going back to the state.** Kerza is leaving the board of start-up Pulsetto, and a 2-million-euro state investment in the company will be returned. MPs had asked sharp questions about the deal. Economy Minister Grikšas said one bad start-up case shouldn't hurt the many good ones. (Delfi, LRT, 15min)
+
+- **Kilo fallout continues.** The Kilo group's main shareholder, Tadas Burgaila, has apologized and stepped down from the group's boards. Groups that took Kilo-linked donations are handing the money back. (LRT)
+
+- **Foreign minister under fire.** MP Žygimantas Pavilionis accused Foreign Minister Kęstutis Budrys of threatening him. Budrys's spokesperson called that a lie. (Delfi, LRT)
+
+- **Talks with Belarus.** Budrys says getting jailed Lithuanians released is the main issue in talks with Minsk, and there will be more meetings. Lithuania is also planning to send more diplomats to Belarus. (LRT, UA.NEWS)
+
+- **EU Council presidency.** The prime minister is presenting the programme for Lithuania's EU Council presidency to the Seimas, under the slogan "A united, functioning European Union". The health minister told EU colleagues that mental health and biotech are priorities. (15min, Delfi, Euronews)
+
+- **1.06 billion euros for defence.** The European Commission approved a 1.06-billion-euro payment to Lithuania under the EU's defence loan scheme. Rheinmetall also won a contract to build a military camp in Lithuania, and rail freight company LTG Cargo is moving into defence production. (LRT, ad-hoc-news, RailFreight.com)
+
+- **Orlen Lietuva warns about the windfall tax.** The refinery's chief, Michał Zonenberg, said a planned windfall tax could make the company temporarily insolvent and lead to mass layoffs. (LRT)
+
+- **New taxes going to a vote.** The Seimas is set to vote on higher taxes on sugar, lotteries and gambling. (15min)
+
+- **Power prices double.** Elektrum says its electricity price rose 103 percent in November. Lithuania's own power generation jumped 55 percent, mostly from wind. People in Vilnius were also surprised by high November heating bills. (LRT)
+
+- **Defence bonds made more attractive.** The Finance Ministry is proposing better terms for defence bonds. (LRT)
+
+- **Hauliers ask for leniency on Via Toll.** Businesses are asking the state not to fine haulers in the first weeks of the new Via Toll road-charging system. (LRT)
+
+- **Most firms are investing.** A European Investment Bank survey found that four out of five Lithuanian companies are investing. (LRT)
+
+- **Betting operator fined.** The gambling regulator fined the operator of Twinsbet about 328,000 euros for anti-money-laundering failures. (iGamingToday)
+
+- **Suspect sausages recalled.** The food authority says possibly falsified sausages were supplied to kindergartens and hospitals, and another 20 tonnes of fresh pork has been pulled from shops. (LRT, Delfi)
+
+- **Oil leaking to Belarus.** 15min reports on fake transit schemes that let European oil products pass through Lithuania into Belarus. (15min)
+
+- **Airports near a record.** Lithuanian Airports handled more than 7 million passengers in the first 11 months, close to last year's record. (Lithuanian Airports)
+
+- **Corruption index.** The Special Investigation Service puts this year's corruption index at 66.1 points. (Delfi)
+
+- **Snow on the way.** Forecasters warn of blizzards in some cities, with heavy snow expected into the weekend. (Delfi, 15min)
 
 ## Markets & Economy
 
-- **Wall Street rebounds.** US stocks rose on Tuesday as tech bounced back, though Nvidia didn't join the rally. (Reuters)
-- **Nvidia troubles.** Nvidia's directors are considering a further delay to its earnings report, and an investor is suing the board over the rehiring of Jensen Huang. (Reuters)
-- **Oil.** Oil prices rose on Middle East supply worries, then edged lower overnight as US inventories grew. Airlines face an extended profit slide because of record jet fuel costs, IATA says. (Reuters)
-- **China.** China's trade surplus hit 1.16 trillion dollars, raising the stakes for a Xi–Trump summit, while car sales fell and producer price inflation eased in November. (Reuters)
-- **Japan.** Japan's economy shrank more than first thought in the third quarter, because of weak exports. (Reuters)
-- **US trade and productivity.** An AI-driven surge in imports keeps pressure on the US trade deficit, while third-quarter productivity was revised sharply higher. (Reuters)
-- **Stellantis hits a low.** Stellantis shares fell below 3 euros, their lowest since the company was formed in 2021. (Reuters)
-- **EU tech rules.** Amazon and Microsoft were ordered to comply with the EU's rules for Big Tech gatekeepers, and competition chief Teresa Ribera says AI and cloud are a priority. (Reuters)
-- **Russia sanctions.** The European Commission proposed a 22nd sanctions package against Russia, and Putin approved the sale of ING's Russian business. (Reuters, Delfi)
-- **Critical minerals.** The EU plans to cut its reliance on China for critical supplies and named 19 strategic mineral projects outside the bloc. China approved its first gallium shipment to the US since 2023. (Reuters)
-- **Cyberattacks.** Australian supermarket giant Woolworths still has online services down after a cyberattack. (Reuters)
-- **Lululemon.** Lululemon's new boss is cutting footwear and expects weak holiday sales. (Reuters)
+- **More hikes in 2027.** Fed officials expect two more increases next year. Wall Street sees the Fed walking a tightrope, and the central bank is edging toward a debate over its balance sheet. (Reuters)
+
+- **Gold hits a three-week high.** Gold climbed after Warsh's more dovish comments pulled yields lower. (Reuters)
+
+- **Oil slips.** Crude settled about a dollar lower after a big build in US stockpiles. Separately, the EIA expects record US crude output for a fourth straight year. (Reuters)
+
+- **US housing slumps.** Existing home sales fell to their lowest level in almost sixteen and a half years in November. (Reuters)
+
+- **Consumers still spending.** Wells Fargo's CEO says US consumers remain strong, with spending picking up among lower-income households. (Reuters)
+
+- **Digital euro moves ahead.** EU institutions agreed on the legal framework for a digital euro, and Lagarde said digital euro accounts will be capped at 3,000 euros. (Reuters)
+
+- **Europe's economy.** German exports fell more than expected in October, and France expects growth of just 0.2 percent this year. European shares closed higher, helped by defence stocks. (Reuters)
+
+- **Volkswagen gains.** VW shares rose after what analysts called a step forward in its turnaround plan. (Reuters)
+
+- **Spotify cuts jobs.** Spotify is cutting 5 percent of its staff as it reorganizes for AI. (Reuters)
+
+- **Meta loses in Europe and faces UK probe.** Meta lost a court fight against an EU ban on targeted ads, and Britain opened a probe into whether rival AI agents get fair access to WhatsApp. (Reuters)
+
+- **AI tremors.** Apollo's CEO warned of risks to the AI ecosystem if Nvidia pulls back, and ASML warned that a US bill could limit its China sales. (Reuters)
+
+- **Cyberattacks hit Australia.** National Australia Bank said a cyberattack disrupted its services, and Megaport said 5 of its 20 servers were compromised. (Reuters)
+
+- **US House votes.** The House passed a ban on government officials buying stocks, and a bill banning Chinese cars, though its fate in the Senate is unclear. (Reuters)
+
+- **China's prices.** Factory-gate deflation eased in November because of lower oil prices and weak demand. (Reuters)
+
+- **Big deals.** Nexans is buying Mexico's ViaKable for 4.4 billion dollars, and its shares slumped. Nigeria's Dangote group plans a 68-billion-dollar expansion across Africa. (Reuters)
 
 ## Crypto
 
-- **Bitcoin near three-year low.** Bitcoin is around 47,000 dollars, and traders are buying protection against a drop to 35,000. Deutsche Bank says the slump is testing the "belief" that holds up its value. (Bloomberg, Motley Fool, CNBC)
-- **Quantum fears.** Bitcoin dropped on an NSA warning about encryption, and Strategy says a quantum-safe upgrade could take until mid-2027. (WSJ, The Block)
-- **GameStop sells out.** GameStop sold all its bitcoin, about 329 million dollars' worth, after buying at much higher prices. Strategy is now more than 20 billion dollars underwater on its holdings. (CoinDesk, Yahoo Finance)
-- **SEC broker rules.** The SEC proposed letting broker-dealers hold crypto alongside securities. (Reuters, InvestmentNews)
-- **KuCoin ban proposed.** The EU wants to ban the crypto exchange KuCoin as part of its new Russia sanctions package. (Reuters)
-- **Robinhood futures.** Robinhood is launching crypto perpetual futures for US users, with leverage of up to 10 times on bitcoin and ether. (Yahoo Finance)
+- **Bitcoin steadies after a rough week.** Bitcoin is holding in the high 40,000s after its steepest weekly drop since June 2022, driven by quantum-encryption fears. Implied volatility has cooled from a panic spike of 170 percent. (CoinDesk)
+
+- **The quantum race.** The Ethereum Foundation says it's in "war mode" to protect wallets and validators by March 2027, and Solana is planning quantum-safe upgrades with Mastercard, Stripe and Coinbase on board. Zcash's quantum-safe signatures are live on testnet. (CoinDesk)
+
+- **A 21-second attack, in theory.** Google researchers modeled a quantum computer cracking a Bitcoin key in 21 seconds, but the hardware for it doesn't exist yet. (CoinDesk)
+
+- **Old coins on the move.** A miner from 2009 has moved 19,300 bitcoin since December 3, and none of it has gone to exchanges. (CoinDesk)
+
+- **Prediction markets.** Polymarket's 1-billion-dollar raise has stalled, while Kalshi's November volume was nearly six times Polymarket's. A Senate defence bill would bar troops and spies from trading on classified information in prediction markets. (CoinDesk, Reuters)
+
+- **Stablecoin rules nearly done.** The OCC and Treasury say they'll finish the GENIUS Act's anti-money-laundering rules ahead of the January 18 deadline. (CoinDesk)
+
+- **Clarity Act still alive.** Some House Democrats think a revised version of the crypto market-structure bill could still pass. (CoinDesk)
+
+- **Amber Group for sale.** The crypto trading firm Amber Group is looking for a buyer at well below its previous valuation of over 1 billion dollars. (CoinDesk)
+
+- **Blockchain stocks get pushback.** Corporate resistance is testing the SEC's plans for blockchain-based stock trading. (Reuters)
+
+- **XRP Ledger bug caught.** Developers found a flaw that could have charged borrowers interest twice, and are fixing it before the lending feature launches. (CoinDesk)
+
+That's your digest for Thursday. Have a good day.
