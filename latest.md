@@ -1,62 +1,71 @@
-# News Digest — Friday, December 11, 2026
+# News Digest — Saturday, December 12, 2026
 
-Good morning. Here's what happened over the last 24 hours. Wall Street had a rough day: stocks fell about 3 percent on worries about how AI is being paid for, and because traders now expect more rate hikes. Bitcoin is stuck below 50,000 dollars. In Lithuania, the Seimas passed bigger pensions and child benefits, and the government set out its plans for its turn running the EU next year.
+Good morning. Here's what happened over the last 24 hours. Putin has agreed to a holiday ceasefire in Ukraine, but the day before it brought one of the deadliest days in Kyiv and Zaporizhzhia in a while. Markets steadied a little after a bruising week, but central bankers on both sides of the Atlantic are still talking about raising rates. In Lithuania, the row over Kilo and Pulsetto keeps growing, snow is causing chaos on the roads and at airports, and the fight over Taiwan ties is getting louder.
 
 ## Top 10
 
-1. **Wall Street tumbles on AI fears.** US stocks dropped around 3 percent, with tech shares leading the way down, as investors worried about how the AI boom is being financed and priced in more rate hikes. Money moved into bonds and the dollar. (Reuters)
+1. **Putin agrees to a holiday ceasefire.** After a call with Donald Trump, Vladimir Putin agreed to a ceasefire in Ukraine over the holidays, and Zelensky says Ukraine supports a year-end truce. Jared Kushner says there is still a lot of negotiating left to do. (Reuters, 15min, LRT)
 
-2. **AI money troubles spread.** Nscale, a UK firm backed by Nvidia, has stopped work on a data center it was building for Anthropic because it can't raise the money. And Blue Owl dropped plans to sell a group of data centers in Asia. (Reuters)
+2. **Deadly day in Ukraine.** A car bomb in Kyiv killed a Ukrainian brigadier general and two other officers, and Russian strikes on buses in Zaporizhzhia killed about 25 people. Zelensky called the bus attack insane and cruel. (Reuters, 15min)
 
-3. **DeepSeek may go public at 250 billion dollars.** Chinese AI company DeepSeek is thinking about listing its shares at a value of about 250 billion dollars, and could file as soon as early February, sources say. (Reuters)
+3. **Bank of England expected to hike next week.** Most economists polled now expect the Bank of England to raise rates to 4.25 percent on December 17, a sharp switch from expecting a hold. This comes even though the UK economy stalled in October. (Reuters)
 
-4. **More rate hikes expected.** After this week's Fed hike, big banks now expect more increases next year. US inflation is still high, though cheaper petrol is helping a little, and the dollar got stronger. (Reuters)
+4. **Fed officials signal more hikes.** Fed governor Lisa Cook said there are more rate hikes ahead, and Chicago Fed chief Austan Goolsbee said the Fed may need to get more aggressive if inflation worsens. The New York Fed also said it will restart reserve management purchases. (Reuters)
 
-5. **Israel's parliament replaces Netanyahu.** Israel's Knesset approved Gadi Eisenkot as prime minister, pushing Benjamin Netanyahu out. Oil prices fell after the news and after the US House voted to limit the war with Iran. (Reuters, 15min)
+5. **Oil falls, Wall Street steadies.** Oil prices dropped after the US House voted to curb the war with Iran and after Netanyahu's exit as Israeli prime minister. That helped the S&P 500 and Nasdaq close higher, pausing the tech sell-off. (Reuters)
 
-6. **Bigger pensions and child benefits in Lithuania.** The Seimas approved bigger payouts for next year: pensions will go up by about 78 euros in 2027, and a family package with bigger child benefits passed a key vote. (Delfi, 15min, LRT)
+6. **The AI debt question.** Reuters reports that heavy borrowing to fund AI is starting to rattle credit markets, and investors pulled money out of global and US stock funds this week on AI and rate worries. (Reuters)
 
-7. **Lithuania sets its EU presidency plans.** Lithuania takes over the EU Council presidency in 2027 and says its top goals are European security, support for Ukraine and moving Ukraine closer to EU membership. It also formally took over the chair of EU finance ministers from Ireland. (LRT, Kyiv Independent, Delfi)
+7. **Kilo scandal: PM wants answers.** Prime Minister Mindaugas Sinkevičius says he will look into why the state invested in Pulsetto, a Kilo Group company now under investigation, and in other startups. Pulsetto is laying off 15 people, mostly in marketing. (LRT, Delfi)
 
-8. **Putin promises more forces in Kaliningrad.** At his yearly press conference, Putin said Russia will strengthen Kaliningrad's military and economy, and Zelensky warned that Russia is building up forces near Poland and Lithuania. Lithuanian experts called it blackmail. (Reuters, PBS, LRT)
+8. **Taiwan row heats up.** Opposition leader Viktorija Čmilytė-Nielsen said the government is starting to sound like China's mouthpiece on Taiwan, and 28 Lithuanian MPs said restoring ties with China shouldn't hurt relations with Taiwan. Taiwan defended its investment record in Lithuania. (Delfi, LRT, Taipei Times, Focus Taiwan)
 
-9. **Trouble with Taiwan's office in Vilnius.** Lithuania's economy minister said "serious" mistakes were made when Taiwan's office was set up and that Taiwan didn't deliver on its economic promises. Taiwan's representative answered that the office could close if relations turn "toxic". (Delfi, LRT)
+9. **Lithuania's EU presidency plans.** Lithuania unveiled its programme for the EU Council presidency starting in January, with security, Ukraine and EU enlargement at the core. It also wants more measures to protect airspace. (EUalive, LRT, TVP World)
 
-10. **EU agrees on the digital euro.** EU institutions reached a deal on the legal framework for a digital euro, a big step toward a central bank digital currency. (Reuters, LRT)
+10. **US avoids a shutdown.** The US Senate passed a stopgap funding bill to avoid a weekend government shutdown, and the House passed a five-year farm bill. (Reuters)
 
 ## Lithuania
 
-- **New taxes in the Seimas.** Lawmakers approved a progressive tax on gambling, but a plan to double the sugar tax on sweet drinks is stuck for now. The Seimas is also starting to debate freezing the carbon part of the excise duty on diesel. (15min, LRT)
-- **Opposition hits back on taxes.** Liberal politician Simonas Gentvilas said ordinary people can no longer understand what the ruling coalition is planning on taxes. Meanwhile the Prime Minister said municipal income tax collection is only slightly behind plan. (LRT)
-- **PM backs the energy regulator.** Prime Minister Sinkevičius said the energy regulator, VERT, made a significant mistake, but that he still trusts it. (LRT)
-- **Strong exports.** Lithuania's exports grew by nearly a quarter compared with a year ago. (Delfi)
-- **More foreign workers allowed.** The government raised next year's quota for foreign workers to 25,500. (LRT)
-- **Defence money arrives.** Lithuania got 150 million euros in Nordic Investment Bank loans for defence. Vilnius is also buying mobile anti-drone systems for 4.6 million euros, and a navy minehunter will be rebuilt for over 33 million euros. (Government of Lithuania, Delfi, 15min)
-- **Migrants sent back to Latvia.** Border guards stopped a truck carrying 120 migrants from Latvia and sent them back. President Nausėda said he doesn't want tighter border checks with Latvia. (LRT, 15min)
-- **Talks with Belarus continue.** Vilnius says Lithuanians held in Belarusian prisons are the main issue, and it will keep talking to Minsk. (Belsat)
-- **Factory destroyed in Ukraine.** A Russian attack destroyed a cardboard factory in Ukraine owned by Lithuania's Grigeo Group, and work there has stopped. (LRT)
-- **Armenia's foreign minister visits.** Foreign Minister Budrys hosted his Armenian counterpart to talk about Armenia's ties with the EU. (Armenpress, 15min)
-- **Cyber trouble.** The State Registry Centre has paused some online services because of Microsoft security flaws. The State Security Department also warned that people are trying to recruit foreigners living in Lithuania through Telegram. (Delfi, 15min)
-- **Hate case on a trolleybus.** Prosecutors opened an investigation after an 11-year-old girl was racially insulted on a Vilnius trolleybus while other passengers did nothing. (LRT, Delfi)
-- **Higher heating bills.** People in Vilnius are getting November heating bills that are higher than a year ago. (Delfi)
-- **Snow on the way.** Forecasters warn of heavy snow and strong winds, and road crews suggest working from home if you can. (LRT, 15min)
+- **No rush at the border after Estonia closes its own.** PM Sinkevičius says Lithuania sees no significant change in border crossings after Estonia shut its border with Russia. Latvia reports the same. (LRT, Lrytas)
+- **Baltic leaders meet in Tallinn.** The Baltic prime ministers met for security talks and backed finishing Rail Baltica, saying they will seek EU money for it. (LRT, ERR)
+- **Putin warns over Kaliningrad.** The Kremlin says Putin threatened a tough response if Kaliningrad is threatened. Lithuanian analyst Tomas Jermalavičius says it will take Russia time to build real offensive power there. (Delfi, LRT)
+- **Ruling parties plan a new tax.** Delfi reports the ruling coalition is preparing a new tax for residents, and the Seimas is also considering extending the sugar tax to sweets and cakes. (Delfi, LRT)
+- **Budget doubts.** Political analyst Rima Urbonaitė says if the 2027 budget does pass, it'll be mostly so politicians can go home for the holidays in peace. (LRT)
+- **Diesel costliest in the region.** Economist Aleksandras Izgorodinas says diesel in Lithuania is now the most expensive in the Baltic region. (LRT)
+- **Layoffs.** A bankrupt construction company is letting go all 275 workers, and Švenčionys workwear maker Alviva is cutting 80 percent of its staff. (Delfi, LRT)
+- **Tax evasion case in Klaipėda.** The Financial Crime Investigation Service suspects a Romanian man working at Klaipėda port of dodging 4.8 million euros in taxes. (LRT, Delfi)
+- **Tax authority targets the shadow economy.** The head of the State Tax Inspectorate named the sectors where about 20 percent of the shadow economy sits and said they will be checked. (Delfi)
+- **Limits on Russian and Belarusian property buyers.** The Conservatives propose tightening the rules for Russian and Belarusian citizens buying real estate in Lithuania. (LRT)
+- **Spy warning.** The National Cyber Security Centre says Russian and Belarusian intelligence are using Telegram to recruit people to gather information about Lithuania's army. Separately, the army announced its 2027 conscription plans. (LRT, Delfi, 15min)
+- **E-services paused.** The Registry Centre temporarily suspended some online services because of Microsoft security flaws, and Regitra also reported outages. (LRT, 15min)
+- **Concert hall construction halted.** Building work on the M. K. Čiurlionis concert centre in Kaunas was halted by a special services operation. (15min)
+- **Lukashenko on talks.** Belarus' Alexander Lukashenko says he is ready to continue dialogue with Lithuania, after contacts between the two countries' diplomats. (15min, REFORM.news)
+- **Business news.** Trina Storage finished a 168-megawatt-hour battery storage project in Lithuania, Northway Biotech got US FDA approval for a biosimilar made in Vilnius, and Bankera-linked payment firm Pervesk was fined. Food chain Marytė opened its first shop in Vilnius. (Renewables Now, Manufacturing Chemist, 15min, Delfi)
+- **Help for Kyiv.** Lithuania is giving Kyiv 22 mobile shelters, and the first one is already being installed. (Ukrinform)
+- **Snow chaos.** The first heavy snow of winter caused crashes and slippery roads, and 17 flights were delayed at Vilnius and Kaunas airports. More snow is expected all weekend. (LRT, Delfi, 15min)
+- **Žalgiris coach quits.** Tomas Masiulis has stepped down as coach of Žalgiris Kaunas, and owner Tomas Okmanas thanked him for everything. (15min, LRT)
 
 ## Markets & Economy
 
-- **US deficit grows.** The US ran up a 587 billion dollar deficit in the first two months of its new budget year. (Reuters)
-- **Banks win on capital rules.** The Fed finished its overhaul of bank capital rules, a win for big Wall Street banks, though the split vote could make it a political target. (Reuters)
-- **Trade truce with China extended.** President Trump said the US will extend its trade truce with China. (Reuters)
-- **Gold and oil.** Gold had its biggest one-day drop in over a month as the Fed outlook weighed on it. Oil rose earlier on tanker attacks, then slipped after the Iran war vote in Washington. (Reuters)
-- **Europe.** London's FTSE 100 closed lower, dragged by banks and mining stocks. German inflation was confirmed at 2.7 percent, and economists expect the Bank of England to hold rates at 4 percent next week. (Reuters)
-- **France goes nuclear.** France's EDF approved a 100 billion euro plan to build six new nuclear reactors. (Reuters)
-- **Costco beats forecasts.** Costco's quarterly results came in better than expected, helped by strong holiday demand. (Reuters)
-- **TSMC sales jump.** Taiwan chipmaker TSMC's November revenue rose 63.5 percent from a year ago, thanks to AI demand. (Reuters)
-- **Tata may list.** India's Tata Sons has formally told the central bank it plans to list its shares, a source says. (Reuters)
-- **Stock ban for officials.** The US House passed a bill banning government officials from buying stocks. (Reuters)
+- **Stocks.** Europe's STOXX 600 ended at a two-week low, and London's FTSE 100 snapped a two-week winning run, as energy and bank shares fell. Wall Street investors are now looking to tech earnings for relief after a tough week. (Reuters)
+- **Dollar and gold.** The dollar is heading for its eighth straight weekly gain against the euro, while gold bounced back as Treasury yields eased, though it's still on track for a weekly loss. (Reuters)
+- **More Fed tightening seen.** UBS expects the Fed to keep raising rates in 2027 as inflation pressures stick around. Fed governor Christopher Waller said he read an email from Trump demanding lower rates, and deleted it. (Reuters)
+- **UK and France.** The UK economy stalled in October, though AI-related sectors grew fast, and French inflation slowed to 3.1 percent in November. (Reuters)
+- **Oil outlook.** The International Energy Agency now expects a smaller oil surplus in 2027, and says diesel supply will stay tight. (Reuters)
+- **US housing stuck.** With mortgage rates above 7 percent, the US housing market is expected to stay depressed. (Reuters)
+- **Volvo Cars in trouble.** Volvo Cars shares fell after its CEO said the company faces a critical situation. (Reuters)
+- **Nvidia changes tack.** Nvidia is swapping some chip sales for rentals, taking on the risk of aging hardware. (Reuters)
+- **Europe's fiscal and defence news.** EU ministers backed a censure of Bulgaria over its deficit, clearing the way for the first-ever EU fine. And missile maker MBDA raised output by 40 percent this year. (Reuters)
+- **Ukraine's finances.** Ukraine's central bank governor is resigning after disagreements with Zelensky, and sources say Ukraine can't issue new debt without breaking IMF sustainability rules. (LRT, Reuters)
+- **Data breaches.** Ryanair says a data leak affected about half a million passengers, and Deloitte says US employee payroll data was hit in a cyber incident. (Delfi, 15min, Reuters)
 
 ## Crypto
 
-- **Bitcoin stays under 50,000.** Bitcoin is trading around 47,000 to 48,000 dollars after the Fed hike. Sentiment is very gloomy, even though US bitcoin funds took in about 800 million dollars over three days. (Bitcoin.com, Finwire)
-- **Digital euro gets a green light.** The EU deal on a digital euro sets the legal rules for a central bank version of the euro. (Reuters)
+- **Bitcoin is hovering around 50,000 dollars.** After a steep drop earlier in December, Bitcoin has been moving between roughly 47,000 and 51,000 dollars. That's more than 50 percent below its record from October 2025. (FXStreet, CNBC)
+- **Quantum worries.** Crypto exchanges are speeding up plans for post-quantum security, with some moving Bitcoin to new cold-wallet addresses, after a US warning about quantum risks. (FXStreet)
+- **ETF flows flip again.** US spot Bitcoin ETFs saw about 41 million dollars of outflows on December 10, ending a three-day streak that brought in around 800 million dollars. (Crypto Economy)
+- **Digital euro security.** The European Central Bank is looking at "cryptographic agility" to protect the digital euro against future threats. (Reuters)
+- **Lithuania licence.** Law firm Walless advised DriveWealth Europe on getting authorisation in Lithuania to provide crypto-asset services. (CEE Legal Matters)
 
-_Note: the BBC business feed had no new stories in the last 24 hours, and the CoinDesk feed couldn't be reached today, so crypto news comes from other outlets._
+---
+*Source note: the BBC Business feed had no items from the last 24 hours, and the CoinDesk feed was blocked by a bot check, so crypto news comes from a web search.*
