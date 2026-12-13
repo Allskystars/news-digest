@@ -1,71 +1,72 @@
-# News Digest — Saturday, December 12, 2026
+# News Digest — Sunday, December 13, 2026
 
-Good morning. Here's what happened over the last 24 hours. Putin has agreed to a holiday ceasefire in Ukraine, but the day before it brought one of the deadliest days in Kyiv and Zaporizhzhia in a while. Markets steadied a little after a bruising week, but central bankers on both sides of the Atlantic are still talking about raising rates. In Lithuania, the row over Kilo and Pulsetto keeps growing, snow is causing chaos on the roads and at airports, and the fight over Taiwan ties is getting louder.
+Good morning. Here's what happened over the last 24 hours. A huge explosion at an explosives plant near Belgrade has killed at least 11 people and injured more than 1,700, and Lithuania says it's ready to help if Serbia asks. World leaders are gathering for the G20, with Trump pressing Zelensky on a peace deal and lining up trade deals and a dinner with Xi. At home, heavy snow is still knocking out power and delaying flights, and Bitcoin is bouncing back toward 48,000 dollars.
 
 ## Top 10
 
-1. **Putin agrees to a holiday ceasefire.** After a call with Donald Trump, Vladimir Putin agreed to a ceasefire in Ukraine over the holidays, and Zelensky says Ukraine supports a year-end truce. Jared Kushner says there is still a lot of negotiating left to do. (Reuters, 15min, LRT)
+1. **Deadly blasts at Serbian explosives plant.** Explosions at the Baric explosives complex near Belgrade killed 11 people and injured more than 1,700, and one suburb has been described as "reduced to zero." More than 20 Chinese workers were among the injured. (Reuters, Delfi, 15min)
 
-2. **Deadly day in Ukraine.** A car bomb in Kyiv killed a Ukrainian brigadier general and two other officers, and Russian strikes on buses in Zaporizhzhia killed about 25 people. Zelensky called the bus attack insane and cruel. (Reuters, 15min)
+2. **Trump urges Zelensky to take a peace deal.** On the eve of the G20 summit, Trump pushed Zelensky to agree to a peace deal, after reports that he raised his voice during a recent call with him. Separately, LRT carried Trump saying he's convinced Putin will stop escalating the war. (Reuters, 15min, LRT)
 
-3. **Bank of England expected to hike next week.** Most economists polled now expect the Bank of England to raise rates to 4.25 percent on December 17, a sharp switch from expecting a hold. This comes even though the UK economy stalled in October. (Reuters)
+3. **Trade deals around the G20.** Trump is set to sign a trade deal with Vietnam at the summit, and Canada has clinched a trade deal with India that includes farm tariff concessions. But a US–Mexico deal looks unlikely as Washington turns up tariff pressure. (Reuters)
 
-4. **Fed officials signal more hikes.** Fed governor Lisa Cook said there are more rate hikes ahead, and Chicago Fed chief Austan Goolsbee said the Fed may need to get more aggressive if inflation worsens. The New York Fed also said it will restart reserve management purchases. (Reuters)
+4. **Trump to host Xi for dinner.** Trump will host Chinese leader Xi Jinping for dinner at the end of the G20, though US officials aren't expecting any big agreements. (Reuters, Delfi)
 
-5. **Oil falls, Wall Street steadies.** Oil prices dropped after the US House voted to curb the war with Iran and after Netanyahu's exit as Israeli prime minister. That helped the S&P 500 and Nasdaq close higher, pausing the tech sell-off. (Reuters)
+5. **Vance: the era of globalism is over.** Vice President JD Vance told business leaders that globalism is finished and warned them about rising discontent among workers. (Reuters)
 
-6. **The AI debt question.** Reuters reports that heavy borrowing to fund AI is starting to rattle credit markets, and investors pulled money out of global and US stock funds this week on AI and rate worries. (Reuters)
+6. **US shutdown averted.** Trump signed a bill that keeps the US government open. (Reuters)
 
-7. **Kilo scandal: PM wants answers.** Prime Minister Mindaugas Sinkevičius says he will look into why the state invested in Pulsetto, a Kilo Group company now under investigation, and in other startups. Pulsetto is laying off 15 people, mostly in marketing. (LRT, Delfi)
+7. **Belgium's government collapses.** The Belgian government has fallen after a months-long fight over the budget. (Reuters, Delfi)
 
-8. **Taiwan row heats up.** Opposition leader Viktorija Čmilytė-Nielsen said the government is starting to sound like China's mouthpiece on Taiwan, and 28 Lithuanian MPs said restoring ties with China shouldn't hurt relations with Taiwan. Taiwan defended its investment record in Lithuania. (Delfi, LRT, Taipei Times, Focus Taiwan)
+8. **Lithuania will consider helping Serbia.** Prime Minister Mindaugas Sinkevičius says Lithuania would consider sending help to Serbia after the blasts, if Belgrade asks. (LRT, 15min)
 
-9. **Lithuania's EU presidency plans.** Lithuania unveiled its programme for the EU Council presidency starting in January, with security, Ukraine and EU enlargement at the core. It also wants more measures to protect airspace. (EUalive, LRT, TVP World)
+9. **Snow knocks out power across Lithuania.** Thousands of homes were left without electricity as heavy snow kept falling, firefighters cleared dozens of fallen trees from roads, and flights into Vilnius and Kaunas were delayed. (15min, LRT, Delfi)
 
-10. **US avoids a shutdown.** The US Senate passed a stopgap funding bill to avoid a weekend government shutdown, and the House passed a five-year farm bill. (Reuters)
+10. **Bitcoin bounces toward 48,000 dollars.** Bitcoin climbed back toward 48,000 dollars and is close to snapping a nine-week losing streak. (CoinDesk)
 
 ## Lithuania
 
-- **No rush at the border after Estonia closes its own.** PM Sinkevičius says Lithuania sees no significant change in border crossings after Estonia shut its border with Russia. Latvia reports the same. (LRT, Lrytas)
-- **Baltic leaders meet in Tallinn.** The Baltic prime ministers met for security talks and backed finishing Rail Baltica, saying they will seek EU money for it. (LRT, ERR)
-- **Putin warns over Kaliningrad.** The Kremlin says Putin threatened a tough response if Kaliningrad is threatened. Lithuanian analyst Tomas Jermalavičius says it will take Russia time to build real offensive power there. (Delfi, LRT)
-- **Ruling parties plan a new tax.** Delfi reports the ruling coalition is preparing a new tax for residents, and the Seimas is also considering extending the sugar tax to sweets and cakes. (Delfi, LRT)
-- **Budget doubts.** Political analyst Rima Urbonaitė says if the 2027 budget does pass, it'll be mostly so politicians can go home for the holidays in peace. (LRT)
-- **Diesel costliest in the region.** Economist Aleksandras Izgorodinas says diesel in Lithuania is now the most expensive in the Baltic region. (LRT)
-- **Layoffs.** A bankrupt construction company is letting go all 275 workers, and Švenčionys workwear maker Alviva is cutting 80 percent of its staff. (Delfi, LRT)
-- **Tax evasion case in Klaipėda.** The Financial Crime Investigation Service suspects a Romanian man working at Klaipėda port of dodging 4.8 million euros in taxes. (LRT, Delfi)
-- **Tax authority targets the shadow economy.** The head of the State Tax Inspectorate named the sectors where about 20 percent of the shadow economy sits and said they will be checked. (Delfi)
-- **Limits on Russian and Belarusian property buyers.** The Conservatives propose tightening the rules for Russian and Belarusian citizens buying real estate in Lithuania. (LRT)
-- **Spy warning.** The National Cyber Security Centre says Russian and Belarusian intelligence are using Telegram to recruit people to gather information about Lithuania's army. Separately, the army announced its 2027 conscription plans. (LRT, Delfi, 15min)
-- **E-services paused.** The Registry Centre temporarily suspended some online services because of Microsoft security flaws, and Regitra also reported outages. (LRT, 15min)
-- **Concert hall construction halted.** Building work on the M. K. Čiurlionis concert centre in Kaunas was halted by a special services operation. (15min)
-- **Lukashenko on talks.** Belarus' Alexander Lukashenko says he is ready to continue dialogue with Lithuania, after contacts between the two countries' diplomats. (15min, REFORM.news)
-- **Business news.** Trina Storage finished a 168-megawatt-hour battery storage project in Lithuania, Northway Biotech got US FDA approval for a biosimilar made in Vilnius, and Bankera-linked payment firm Pervesk was fined. Food chain Marytė opened its first shop in Vilnius. (Renewables Now, Manufacturing Chemist, 15min, Delfi)
-- **Help for Kyiv.** Lithuania is giving Kyiv 22 mobile shelters, and the first one is already being installed. (Ukrinform)
-- **Snow chaos.** The first heavy snow of winter caused crashes and slippery roads, and 17 flights were delayed at Vilnius and Kaunas airports. More snow is expected all weekend. (LRT, Delfi, 15min)
-- **Žalgiris coach quits.** Tomas Masiulis has stepped down as coach of Žalgiris Kaunas, and owner Tomas Okmanas thanked him for everything. (15min, LRT)
+- **Ukraine's EU path.** Lithuania has pledged to push Ukraine's EU membership bid forward when it holds the EU presidency in 2027. (Kyiv Post)
+- **Help for Serbia.** The prime minister says Lithuania would consider aid to Serbia after the explosives plant disaster, if asked. (LRT, 15min)
+- **Snow chaos.** Heavy snow left thousands of ESO customers without power, the number rose again during the day, and road crews warned of tricky conditions, especially in eastern and southern Lithuania. Forecasters say the cyclone should finally move away, with rain on the way. (15min, LRT, Delfi)
+- **Flight delays.** Several flights into Vilnius and Kaunas were delayed on Saturday. (Delfi, 15min)
+- **Registry Centre back online.** The state Registry Centre has restored its services after a disruption. (LRT, Delfi, 15min)
+- **"Moscow House" to come down.** Lithuanian businesses have raised 400,000 euros to demolish the unfinished Russian-built "Moscow House" in Vilnius. (Kyiv Post)
+- **Grain transit via Belarus.** Lithuanian commentator Rimkus says talk of moving Ukrainian grain through Belarus is mainly Minsk's attempt to look important. (Delfi)
+- **Young doctors.** The health minister wants to soften the rules that require young doctors to work in the regions. (LRT)
+- **Bank branches.** By spring, every municipality in Lithuania should have at least one bank branch. (LRT)
+- **Palanga airport.** The Klaipėda region plans to keep investing in attracting more flights to Palanga airport. (LRT)
+- **Intelligence warning.** Lithuania's intelligence ombudsman has warned that a new initiative under discussion is "very dangerous." (Delfi)
+- **Grid storage.** The Raseiniai battery storage project, 168 megawatt-hours, has passed its site acceptance tests. (Microgrid Media)
+- **Klaipėda college.** Klaipėda State College has stopped admitting students from two countries, prompting questions about what other universities will do. (Delfi)
+- **Wartime bomb in Kaunas.** A 250-kilogram aviation bomb was found in Kaunas. (LRT)
+- **New trolleybuses in Vilnius.** Vilnius has said goodbye to its old Škoda trolleybuses as newer models take over. (LRT, Delfi)
+- **Fluxus collection.** Lithuania is looking for help to bring a major Fluxus art collection home. (LRT)
+- **Sailing success.** Lithuania's sailing team made the final of the SSL Gold Cup in Rio. (Delfi, LRT)
 
 ## Markets & Economy
 
-- **Stocks.** Europe's STOXX 600 ended at a two-week low, and London's FTSE 100 snapped a two-week winning run, as energy and bank shares fell. Wall Street investors are now looking to tech earnings for relief after a tough week. (Reuters)
-- **Dollar and gold.** The dollar is heading for its eighth straight weekly gain against the euro, while gold bounced back as Treasury yields eased, though it's still on track for a weekly loss. (Reuters)
-- **More Fed tightening seen.** UBS expects the Fed to keep raising rates in 2027 as inflation pressures stick around. Fed governor Christopher Waller said he read an email from Trump demanding lower rates, and deleted it. (Reuters)
-- **UK and France.** The UK economy stalled in October, though AI-related sectors grew fast, and French inflation slowed to 3.1 percent in November. (Reuters)
-- **Oil outlook.** The International Energy Agency now expects a smaller oil surplus in 2027, and says diesel supply will stay tight. (Reuters)
-- **US housing stuck.** With mortgage rates above 7 percent, the US housing market is expected to stay depressed. (Reuters)
-- **Volvo Cars in trouble.** Volvo Cars shares fell after its CEO said the company faces a critical situation. (Reuters)
-- **Nvidia changes tack.** Nvidia is swapping some chip sales for rentals, taking on the risk of aging hardware. (Reuters)
-- **Europe's fiscal and defence news.** EU ministers backed a censure of Bulgaria over its deficit, clearing the way for the first-ever EU fine. And missile maker MBDA raised output by 40 percent this year. (Reuters)
-- **Ukraine's finances.** Ukraine's central bank governor is resigning after disagreements with Zelensky, and sources say Ukraine can't issue new debt without breaking IMF sustainability rules. (LRT, Reuters)
-- **Data breaches.** Ryanair says a data leak affected about half a million passengers, and Deloitte says US employee payroll data was hit in a cyber incident. (Delfi, 15min, Reuters)
+- **Nvidia shifts to renting chips.** Nvidia is renting out chips instead of only selling them, which means it takes on the risk of hardware that ages fast. (Reuters)
+- **The AI debt question.** A Reuters podcast looks at how much debt is piling up to fund the AI boom. (Reuters)
+- **China summons US carmakers.** China called in GM and other US automakers over a US bill on connected-vehicle security. (Reuters)
+- **Egypt gets IMF cash.** Egypt now has access to 2.3 billion dollars after the IMF completed its final reviews. (Reuters)
+- **Melrose unit up for grabs.** Apollo and CVC are weighing bids for a Melrose business, according to the FT. (Reuters)
+- **PepsiCo CEO search.** PepsiCo's board will consider candidates to replace CEO Ramon Laguarta, the Wall Street Journal reports. (Reuters)
+- **SoftBank and SkyVault.** SoftBank sold data center startup SkyVault over a possible link to Alice Huang, who Reuters reports kept running a Megaspeed-linked Chinese firm for months after officially leaving. (Reuters)
+- **Kroger probe.** The US Labor Department suspended Kroger's green card applications and is investigating its foreign hiring. (Reuters)
+- **Cyber incidents.** Virgin Atlantic says about 100 customers were hit by a payment data breach, the UK Atomic Energy Authority reported a cyber incident, and data on 1.7 million passengers was stolen at one of the world's busiest airports. (Reuters, LRT, Delfi)
+- **India tightens messaging rules.** India brought in stricter SIM-binding rules for apps like WhatsApp. (Reuters)
+- **Serbian oil waiver extended.** The US extended a sanctions waiver for Serbia's Russian-controlled oil company. (15min)
+- **Russian gas exit.** As Europe drops Russian gas, analysts expect prices to rise and warn of possible retaliation from the Kremlin. (LRT)
 
 ## Crypto
 
-- **Bitcoin is hovering around 50,000 dollars.** After a steep drop earlier in December, Bitcoin has been moving between roughly 47,000 and 51,000 dollars. That's more than 50 percent below its record from October 2025. (FXStreet, CNBC)
-- **Quantum worries.** Crypto exchanges are speeding up plans for post-quantum security, with some moving Bitcoin to new cold-wallet addresses, after a US warning about quantum risks. (FXStreet)
-- **ETF flows flip again.** US spot Bitcoin ETFs saw about 41 million dollars of outflows on December 10, ending a three-day streak that brought in around 800 million dollars. (Crypto Economy)
-- **Digital euro security.** The European Central Bank is looking at "cryptographic agility" to protect the digital euro against future threats. (Reuters)
-- **Lithuania licence.** Law firm Walless advised DriveWealth Europe on getting authorisation in Lithuania to provide crypto-asset services. (CEE Legal Matters)
+- **Bitcoin rebounds.** Bitcoin is heading back toward 48,000 dollars and is on track to end a nine-week slide. (CoinDesk)
+- **Babylon deposits plunge.** Deposits at Bitcoin staking pioneer Babylon have dropped 92 percent in 17 days after Kraken pulled out. (CoinDesk)
+- **Bamboo freezes withdrawals.** Australian crypto app Bamboo has frozen withdrawals, leaving 18.5 million dollars of customer money stuck. (CoinDesk)
+- **DeFi hack.** A DeFi protocol lost 9.9 million dollars in deposits to a hack, even though it had collected 2.68 million in fees. (CoinDesk)
+- **Lucky miner.** A Bitcoin miner picked up 1.1 million dollars in BTC that seems to have been sent by mistake. (CoinDesk)
 
 ---
-*Source note: the BBC Business feed had no items from the last 24 hours, and the CoinDesk feed was blocked by a bot check, so crypto news comes from a web search.*
+
+*Note: the BBC Business feed had no new stories in the last 24 hours (it hasn't updated since mid-November), and CoinDesk's own feed was blocked, so CoinDesk stories came via Google News.*
