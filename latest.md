@@ -1,72 +1,79 @@
-# News Digest — Sunday, December 13, 2026
+# News Digest — Monday, December 14, 2026
 
-Good morning. Here's what happened over the last 24 hours. A huge explosion at an explosives plant near Belgrade has killed at least 11 people and injured more than 1,700, and Lithuania says it's ready to help if Serbia asks. World leaders are gathering for the G20, with Trump pressing Zelensky on a peace deal and lining up trade deals and a dinner with Xi. At home, heavy snow is still knocking out power and delaying flights, and Bitcoin is bouncing back toward 48,000 dollars.
+Good morning. Here's what happened over the last 24 hours. Iran says mines hit five tankers in the Strait of Hormuz, the US denies it, and oil has bounced off four-month lows. World leaders are in Florida for the G20, with Putin joining by video. It's a big week for central banks, and Japanese business confidence just hit a 35-year high. At home, Lithuania's defence council meets to talk about the new army division, and Bitcoin has finally ended its long losing streak, though it's still sitting under 50,000 dollars.
 
 ## Top 10
 
-1. **Deadly blasts at Serbian explosives plant.** Explosions at the Baric explosives complex near Belgrade killed 11 people and injured more than 1,700, and one suburb has been described as "reduced to zero." More than 20 Chinese workers were among the injured. (Reuters, Delfi, 15min)
+1. **Tanker scare in the Strait of Hormuz.** Iran says mines have hit five tankers in the Strait of Hormuz, but the US denies that any ships were hit. (Reuters)
 
-2. **Trump urges Zelensky to take a peace deal.** On the eve of the G20 summit, Trump pushed Zelensky to agree to a peace deal, after reports that he raised his voice during a recent call with him. Separately, LRT carried Trump saying he's convinced Putin will stop escalating the war. (Reuters, 15min, LRT)
+2. **Oil bounces back.** Oil prices have bounced back from four-month lows on fears of more Houthi attacks on shipping. (Reuters)
 
-3. **Trade deals around the G20.** Trump is set to sign a trade deal with Vietnam at the summit, and Canada has clinched a trade deal with India that includes farm tariff concessions. But a US–Mexico deal looks unlikely as Washington turns up tariff pressure. (Reuters)
+3. **G20 gets under way in Florida.** Leaders are meeting in Florida, and Reuters says Trump arrives politically weakened and looking for a win. Putin will join by video, Xi has arrived, and Germany's Merz plans to raise Russia's aggression. (Reuters, LRT, 15min, Delfi)
 
-4. **Trump to host Xi for dinner.** Trump will host Chinese leader Xi Jinping for dinner at the end of the G20, though US officials aren't expecting any big agreements. (Reuters, Delfi)
+4. **Central bank week.** The dollar is firmer as traders wait for a run of central bank decisions, gold is steady ahead of inflation data, and Asian stocks have bounced, with investors also watching Nvidia. (Reuters)
 
-5. **Vance: the era of globalism is over.** Vice President JD Vance told business leaders that globalism is finished and warned them about rising discontent among workers. (Reuters)
+5. **Japanese business mood at a 35-year high.** Business confidence among big Japanese companies is at its highest in 35 years, which makes a Bank of Japan rate hike more likely. (Reuters)
 
-6. **US shutdown averted.** Trump signed a bill that keeps the US government open. (Reuters)
+6. **Bitcoin snaps its losing streak.** Bitcoin ended the week up almost three percent, breaking a nine-week losing run, but it's still stuck around 47,000 to 48,000 dollars and fears that quantum computing could break its security haven't gone away. (TradingView, The Motley Fool, Investing.com)
 
-7. **Belgium's government collapses.** The Belgian government has fallen after a months-long fight over the budget. (Reuters, Delfi)
+7. **Lithuania's defence council meets on the new division.** The State Defence Council will review how work on Lithuania's national army division is going. Separately, a general from the UK-led Joint Expeditionary Force says the alliance would defend the Baltic states even before NATO's Article 5 kicked in. (15min, LRT)
 
-8. **Lithuania will consider helping Serbia.** Prime Minister Mindaugas Sinkevičius says Lithuania would consider sending help to Serbia after the blasts, if Belgrade asks. (LRT, 15min)
+8. **Tension around Kaliningrad.** Russia has flown a record number of military transport flights into Kaliningrad after Putin's warnings, and Putin says the nuclear-capable Sarmat missile is now on combat duty. Lithuania wants more EU measures to protect Baltic airspace. (15min, Delfi, REFORM.news)
 
-9. **Snow knocks out power across Lithuania.** Thousands of homes were left without electricity as heavy snow kept falling, firefighters cleared dozens of fallen trees from roads, and flights into Vilnius and Kaunas were delayed. (15min, LRT, Delfi)
+9. **Big energy deals.** BP is selling its North Sea business to Serica Energy in a deal worth up to 3.6 billion dollars, and Baker Hughes is selling its subsea unit to Expro for 3.5 billion. (Reuters)
 
-10. **Bitcoin bounces toward 48,000 dollars.** Bitcoin climbed back toward 48,000 dollars and is close to snapping a nine-week losing streak. (CoinDesk)
+10. **Deadly earthquake in China.** An earthquake in Gansu province in northwest China has killed 14 people, state media say. In Serbia, the death toll from the explosives plant blasts has also risen to 14. (Reuters)
 
 ## Lithuania
 
-- **Ukraine's EU path.** Lithuania has pledged to push Ukraine's EU membership bid forward when it holds the EU presidency in 2027. (Kyiv Post)
-- **Help for Serbia.** The prime minister says Lithuania would consider aid to Serbia after the explosives plant disaster, if asked. (LRT, 15min)
-- **Snow chaos.** Heavy snow left thousands of ESO customers without power, the number rose again during the day, and road crews warned of tricky conditions, especially in eastern and southern Lithuania. Forecasters say the cyclone should finally move away, with rain on the way. (15min, LRT, Delfi)
-- **Flight delays.** Several flights into Vilnius and Kaunas were delayed on Saturday. (Delfi, 15min)
-- **Registry Centre back online.** The state Registry Centre has restored its services after a disruption. (LRT, Delfi, 15min)
-- **"Moscow House" to come down.** Lithuanian businesses have raised 400,000 euros to demolish the unfinished Russian-built "Moscow House" in Vilnius. (Kyiv Post)
-- **Grain transit via Belarus.** Lithuanian commentator Rimkus says talk of moving Ukrainian grain through Belarus is mainly Minsk's attempt to look important. (Delfi)
-- **Young doctors.** The health minister wants to soften the rules that require young doctors to work in the regions. (LRT)
-- **Bank branches.** By spring, every municipality in Lithuania should have at least one bank branch. (LRT)
-- **Palanga airport.** The Klaipėda region plans to keep investing in attracting more flights to Palanga airport. (LRT)
-- **Intelligence warning.** Lithuania's intelligence ombudsman has warned that a new initiative under discussion is "very dangerous." (Delfi)
-- **Grid storage.** The Raseiniai battery storage project, 168 megawatt-hours, has passed its site acceptance tests. (Microgrid Media)
-- **Klaipėda college.** Klaipėda State College has stopped admitting students from two countries, prompting questions about what other universities will do. (Delfi)
-- **Wartime bomb in Kaunas.** A 250-kilogram aviation bomb was found in Kaunas. (LRT)
-- **New trolleybuses in Vilnius.** Vilnius has said goodbye to its old Škoda trolleybuses as newer models take over. (LRT, Delfi)
-- **Fluxus collection.** Lithuania is looking for help to bring a major Fluxus art collection home. (LRT)
-- **Sailing success.** Lithuania's sailing team made the final of the SSL Gold Cup in Rio. (Delfi, LRT)
+- **Defence division.** The State Defence Council meets to review progress on building Lithuania's national army division. (15min)
+- **Defending the Baltics.** A general from the UK-led Joint Expeditionary Force says it would defend the Baltic states even before NATO's Article 5 is triggered. (LRT)
+- **Baltic airspace.** Lithuania will push for more EU measures to protect the airspace over the Baltic states. (REFORM.news)
+- **Kaliningrad.** A record number of Russian military transport planes have flown into Kaliningrad, and a retired British colonel told LRT that NATO has no plans to take the region, saying it will fall apart on its own. (15min, LRT)
+- **Power still out after the snow.** About 11,000 customers were still without power on Sunday morning, and ESO's chief says the damage should be fixed by Monday evening. Firefighters dealt with nearly a hundred fallen trees in one day. (LRT, Delfi, 15min)
+- **Weather turns.** Forecasters say the wintry weather is moving out, with snow turning to rain, and road crews are warning that the biggest danger on Monday is not ice but slush and salt. (Delfi, 15min)
+- **New train to Riga.** LTG Link has started regular trains from Vilnius to Daugavpils and Riga, and more trains now run between Vilnius and Kaunas. (Delfi, LRT, The Baltic Review)
+- **Passports for seniors.** The government has come out against making passports and ID cards valid indefinitely for older people. (LRT)
+- **Sugar tax.** Dundulis mocked the planned sugar tax increase, saying it will raise next to nothing, not millions. (Delfi)
+- **Sodra payments.** Delfi looks at who will get more money from Sodra, the social insurance fund, next year. (Delfi)
+- **Ministers' advisers.** A proposal would have the state pay for business trips by the prime minister's and ministers' unpaid advisers. (15min)
+- **EEA and Norway grants.** Lithuania is signing agreements for programmes funded by the EEA and Norway grants. (Delfi)
+- **Mikutienė case.** Prosecutors have appealed a court decision to send the case against former MP Mikutienė back for further investigation. (Delfi)
+- **Cigarette factory probe.** 15min looks at what links Druskininkai mayor Ričardas Malinauskas to an illegal cigarette factory. (15min)
+- **Civil defence.** Councils are getting shelters ready and building up supplies as part of a wider push on civil protection. (LRT)
+- **New hospital building.** Kaunas Clinics will open a new building for infectious diseases. (15min)
+- **Fatal bus crash.** Two people died when a bus that had left Vilnius overturned in Germany. (15min)
+- **Restaurant pay.** Workers at several restaurants say they're working but not being paid. (Delfi)
+- **Christmas markets.** Christmas market traders say business is good, and foreign visitors are buying up gifts. (LRT)
+- **Basketball.** National team coach Dainius Adomaitis has turned down an offer to coach Žalgiris. (Delfi, BasketNews.com)
 
 ## Markets & Economy
 
-- **Nvidia shifts to renting chips.** Nvidia is renting out chips instead of only selling them, which means it takes on the risk of hardware that ages fast. (Reuters)
-- **The AI debt question.** A Reuters podcast looks at how much debt is piling up to fund the AI boom. (Reuters)
-- **China summons US carmakers.** China called in GM and other US automakers over a US bill on connected-vehicle security. (Reuters)
-- **Egypt gets IMF cash.** Egypt now has access to 2.3 billion dollars after the IMF completed its final reviews. (Reuters)
-- **Melrose unit up for grabs.** Apollo and CVC are weighing bids for a Melrose business, according to the FT. (Reuters)
-- **PepsiCo CEO search.** PepsiCo's board will consider candidates to replace CEO Ramon Laguarta, the Wall Street Journal reports. (Reuters)
-- **SoftBank and SkyVault.** SoftBank sold data center startup SkyVault over a possible link to Alice Huang, who Reuters reports kept running a Megaspeed-linked Chinese firm for months after officially leaving. (Reuters)
-- **Kroger probe.** The US Labor Department suspended Kroger's green card applications and is investigating its foreign hiring. (Reuters)
-- **Cyber incidents.** Virgin Atlantic says about 100 customers were hit by a payment data breach, the UK Atomic Energy Authority reported a cyber incident, and data on 1.7 million passengers was stolen at one of the world's busiest airports. (Reuters, LRT, Delfi)
-- **India tightens messaging rules.** India brought in stricter SIM-binding rules for apps like WhatsApp. (Reuters)
-- **Serbian oil waiver extended.** The US extended a sanctions waiver for Serbia's Russian-controlled oil company. (15min)
-- **Russian gas exit.** As Europe drops Russian gas, analysts expect prices to rise and warn of possible retaliation from the Kremlin. (LRT)
+- **Dollar, gold and stocks.** The dollar firmed and gold held steady ahead of central bank decisions and inflation data, while Asian stocks rebounded. (Reuters)
+- **Asia's AI trade cools.** Investors are less sure about Asia's once-hot AI stocks as governments step in. (Reuters)
+- **Fed's Kashkari on AI.** Minneapolis Fed President Neel Kashkari says he doesn't see signs that the AI industry is a bubble. (Reuters)
+- **AstraZeneca deal.** AstraZeneca is close to buying obesity drug maker Rhythm for about 10 billion dollars, the Financial Times reports. (Reuters)
+- **Exxon LNG.** Exxon is set to approve big LNG plants in Mozambique and Papua New Guinea, according to the FT. (Reuters)
+- **BP gas assets.** BP's US shale unit has reached a deal with Azerbaijan's SOCAR over natural gas assets. (Reuters)
+- **Vietnam tariffs.** Vietnam will cut tariffs on US industrial goods to zero, the US trade chief says. (Reuters)
+- **Xi on EU trade.** China's Xi Jinping says the EU's push to diversify trade shouldn't mean shutting China out. (Reuters)
+- **Boeing order.** Vietnam's Sun PhuQuoc Airways has ordered up to 20 Boeing 777-9 jets. (Reuters)
+- **Microsoft outage.** India's IndiGo says its systems are back up after a Microsoft outage disrupted flights. (Reuters)
+- **Armani stake.** Armani could close a deal to sell an initial 15 percent stake by the end of the year, sources say. (Reuters)
+- **Dubai budget.** Dubai's ruler has approved a record 110 billion dollar budget for 2027 to 2029. (Reuters)
+- **Crypto in 401(k)s.** A new US Labor Department rule could let crypto and private equity into Americans' 401(k) retirement plans. (NPR)
 
 ## Crypto
 
-- **Bitcoin rebounds.** Bitcoin is heading back toward 48,000 dollars and is on track to end a nine-week slide. (CoinDesk)
-- **Babylon deposits plunge.** Deposits at Bitcoin staking pioneer Babylon have dropped 92 percent in 17 days after Kraken pulled out. (CoinDesk)
-- **Bamboo freezes withdrawals.** Australian crypto app Bamboo has frozen withdrawals, leaving 18.5 million dollars of customer money stuck. (CoinDesk)
-- **DeFi hack.** A DeFi protocol lost 9.9 million dollars in deposits to a hack, even though it had collected 2.68 million in fees. (CoinDesk)
-- **Lucky miner.** A Bitcoin miner picked up 1.1 million dollars in BTC that seems to have been sent by mistake. (CoinDesk)
+- **Bitcoin ends its slide.** Bitcoin ended the week up close to three percent, breaking a nine-week losing streak, but it's still below 48,000 dollars and the market mood is "extreme fear." (TradingView, Benzinga)
+- **Quantum fears.** Holders moved about 30 billion dollars of Bitcoin out of addresses seen as vulnerable to quantum computers in just one week. (TradingView)
+- **Saylor hints at buying.** Michael Saylor has hinted that Strategy will buy more Bitcoin, even though it's sitting on a paper loss of about 23 billion dollars. (The Block, Bitcoin News)
+- **Trump Media under pressure.** Trump Media faces a 25 million dollar margin call after Bitcoin's fall, according to a report. (Mashable)
+- **GameStop dumps its Bitcoin.** GameStop shares fell 17.6 percent after it quietly sold all its Bitcoin and announced a big share sale. (Latin Times)
+- **Scaramucci's warning.** Anthony Scaramucci says Bitcoin could slide into the low 30,000s, but he still won't bet against it. (investingLive)
+- **Ledger bug.** More Bitcoin thefts are being linked to a Ledger wallet signing bug. (PrimeXBT)
+- **The quantum debate.** CoinDesk argues that if Bitcoin's cryptography is at risk, so is your bank's. (CoinDesk)
 
 ---
 
-*Note: the BBC Business feed had no new stories in the last 24 hours (it hasn't updated since mid-November), and CoinDesk's own feed was blocked, so CoinDesk stories came via Google News.*
+*Note: the BBC Business feed had no new stories in the last 24 hours (it hasn't updated since mid-November), and CoinDesk's own feed was rate-limited, so crypto stories came from a Google News search.*
