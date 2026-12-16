@@ -1,58 +1,60 @@
-# News Digest — Tuesday, December 15, 2026
+# News Digest — Wednesday, December 16, 2026
 
 Good morning. Here's your news from the last 24 hours.
 
 ## Top 10
 
-1. **Lithuania and Orlen strike a windfall-tax deal.** Orlen Lietuva has agreed to pay Lithuania about 150 million euros under a windfall tax deal. The government gave up on taxing 2026 oil profits, and the Seimas budget committee now backs starting the tax in 2027. Reports put the rate at 33 percent, and Orlen's refinery upgrade is expected to go ahead. *(15min, LRT, TVP World)*
-2. **AI worries drag global stocks lower.** Wall Street's main indexes fell about 1 percent, and Asian shares are near a three-week low. Oracle's results did little to ease fears about the AI trade, and the uncertainty around Nvidia isn't helping. *(Reuters)*
-3. **The dollar hits a one-year high.** Traders are bracing for a busy week of central bank decisions. The Bank of England is widely expected to raise rates again because of inflation risks from the Iran war. *(Reuters)*
-4. **Bitcoin slips below 47,000 dollars.** It's down sharply from its peak of around 126,000. One analyst who called the crash says the forced selling is now over. *(CoinDesk, Reuters)*
-5. **Trump signs a trade deal with India at the G20.** The tariff details are still to come. Trump and Xi also split on tariffs ahead of their trade talks at the summit in Florida. *(Reuters)*
-6. **Putin's G20 speech causes a stir.** Russia says it will observe a Christmas ceasefire in Ukraine on December 24 and 25. Kyiv called Putin's speech a stream of lies. Macron, Merz and Meloni all pressed Moscow to end the war. *(Reuters, Delfi, 15min)*
-7. **Lithuania rejects talk of 40,000 Russian troops in Kaliningrad.** The army says there are more Russian troops in the region, but nowhere near that number and no greater threat. Separately, Vilnius is considering limiting Kaliningrad transit to two routes and 24 hours. *(LRT, 15min)*
-8. **Lithuania's Artea Bank reports a data leak.** Data on almost 25,000 customers was copied, and an investigation is under way. *(LRT, Delfi)*
-9. **The PM urges caution on a Palantir military AI deal.** He questioned the rush to buy the system for the armed forces. *(LRT, Anadolu)*
-10. **Twenty-four US states sue to block a new federal rule on prediction markets.** Separately, Massachusetts' top court barred Kalshi from offering sports bets. *(Reuters, CoinDesk)*
+1. **Zelenskiy says he'd step down if Russia ends the war.** He told Reuters he'd be willing to resign and not run in an election if that's the price of peace. He also says Russia didn't manage a single successful offensive on the front this year. *(Reuters, Delfi, 15min)*
+2. **US stocks keep sliding.** The S&P 500 had its lowest close since April, with energy shares leading the drop, even though Oracle jumped on strong cloud growth. J.P. Morgan and Jefferies both cut their S&P 500 targets. *(Reuters)*
+3. **The Fed is still talking about hiking.** New York Fed chief John Williams says some further tightening is likely in 2027. US producer prices eased a little in November, but the underlying trend is firmer. *(Reuters)*
+4. **Nvidia halts some China chip shipments.** Sources say it has stopped shipping several AI chips to China, even ones that meet US export rules. Trump says he spoke to Xi about Nvidia's boss, Jensen Huang. *(Reuters)*
+5. **Bitcoin slips below 44,000 dollars.** The strong dollar is weighing on it, and Michael Saylor's Strategy admits it over-issued its STRC preferred shares and has slowed its bitcoin buying to a trickle. *(CoinDesk)*
+6. **Lithuania plays down Kyiv's Kaliningrad warning.** President Nausėda and the army say claims of 40,000 Russian troops gathering in Kaliningrad are exaggerated, and a buildup there is unlikely soon. *(LRT, Defense Post)*
+7. **A puzzle over Belarus potash talks.** Nausėda confirmed potash transit came up when Lithuanian and Belarusian diplomats met, while the foreign ministry says there are no negotiations. Vilnius rules out easing sanctions. *(LRT, Belsat)*
+8. **G20 ends with rifts.** World leaders openly split with Trump in Miami, the US blocked a mention of the Ukraine war in the declaration, and Reuters calls the summit a win for Russia. *(Reuters, 15min)*
+9. **Oil falls to a four-month low, then steadies.** Demand worries outweighed shipping threats, though a US inventory draw lifted prices a bit overnight. Gold is slipping on Fed hike bets. *(Reuters)*
+10. **Lithuania gets EU defence money.** Lithuania, Latvia and Romania received over 2.1 billion euros under the EU's SAFE defence loan scheme. *(European Commission)*
 
 ## Lithuania
 
-- **Snowstorm aftermath.** Weekend snow caused power cuts for about 100,000 users, and the grid operator ESO says new faults keep appearing. A warm front is on the way, so expect slippery roads, and forecasters say a white Christmas looks unlikely. *(LRT, Delfi)*
-- **Taiwan and China ties.** Twenty-eight Lithuanian MPs say that restoring relations with China shouldn't come at the expense of ties with Taiwan. The Diplomat looks at how this could shape the new government's foreign policy. *(Rti, The Diplomat)*
-- **EU budget.** Lithuania says it will be a challenge to secure a deal on the next EU budget. *(Politico Europe)*
-- **106 million euros for security and justice.** The Finance Ministry announced more than 106 million euros of investment in civil security and a more effective justice system. *(Finance Ministry, Lrytas)*
-- **Navy contract.** Lithuania signed a contract worth over 33 million euros to modernise a navy vessel, and it's bringing a stalled minehunter refit back home. *(UK Defence Journal, Sea News)*
-- **The army's division is short of almost everything.** That's according to Giedrimas Jeglinskas, who says this isn't news. EU Commissioner Kubilius says Russia has the capability to start a military crisis, but there's no sign it has decided to attack a neighbour. *(LRT, 15min)*
-- **Gambling tax.** Lithuania approved progressive taxation for gambling operators. *(SoloAzar)*
-- **Sugary drinks.** The Seimas is making a fourth attempt to double the excise duty on drinks with added sugar. *(15min)*
-- **Leadership change at Lithuanian Airports.** The airport operator's head of safety has left. *(Delfi)*
-- **Revolut accounts move to France.** Revolut is moving customer accounts from its Lithuanian entity to France. *(Connexion France)*
-- **New jobs, new links.** Guidehouse is opening an office in Kaunas, and a new direct train now runs from Vilnius to Daugavpils in Latvia. *(Antara, LRT)*
-- **Business rankings.** Vinted rose the most in Coface's list of the top 50 Baltic companies, while Circle K fell. *(LRT)*
-- **Courts.** Closing arguments have begun in the Snoras bank case. Separately, corruption allegations against a well-known prosecutor came up in the Dargis trial. *(15min)*
-- **The stork goes on the euro.** The new euro banknote designs feature birds and rivers, and Lithuania's national bird, the white stork, will appear on the 50-euro note. *(Delfi, Reuters)*
+- **Kaliningrad transit vote.** Parliament rejected a proposal to limit Russian transit through Lithuania to five hours. *(LRT)*
+- **Drones for the German brigade.** German firm Helsing has started delivering thousands of kamikaze drones to the German brigade stationed in Lithuania. *(LRT, Defence Blog)*
+- **Party ratings.** A new poll shows the Social Democrats in the lead, with the Conservatives and Nemuno Aušra close behind. *(LRT)*
+- **EU presidency and the budget.** Nausėda says it would be "bitterly ironic" if Lithuania took over the EU presidency without an EU budget deal. *(LRT)*
+- **China ties.** Nausėda says Lithuania can restore relations with China without hurting its ties with Taiwan, but it needs understanding on both sides. *(Delfi)*
+- **More EIB money.** Lithuania received another 300 million euros from a European Investment Bank loan. *(LRT)*
+- **Nuclear plans.** Lithuania is looking at Rolls-Royce small modular reactors, and Energy Minister Lukas Savickas discussed nuclear cooperation in London. *(CEEnergynews, Government)*
+- **Power and storage.** A 168-megawatt-hour battery in Raseiniai is now on the grid. Litgrid and Sweden's Svenska kraftnät have also started joint power-market hedging auctions. *(ESS News, LRT)*
+- **Fixed electricity prices go up.** The energy regulator says every supplier has adjusted its fixed-price plans. *(LRT)*
+- **Romanian election link.** A Lithuanian company helped promote a pro-Russian candidate in Romania's election, LRT reports. *(LRT)*
+- **Sugary drinks tax delayed.** Parliament will vote later on a bigger tax on sweetened drinks. *(LRT)*
+- **Shorter doctor queues.** Health Minister Kukuraitis set out a plan with telemedicine and fast-track "green corridors," though critics warn some waits could get longer. *(LRT, Delfi)*
+- **Warsaw flights.** The transport minister will discuss new LOT flights from Vilnius and Kaunas. Meanwhile, an MP has asked the ethics watchdog to look into the minister's missed-flight story. *(Delfi, LRT)*
+- **Business bits.** Panattoni is building its first project in Lithuania, and staff at the Mere discount chain say they're not getting paid. *(EurobuildCEE, Delfi)*
+- **Weather.** Fallen trees have left thousands without power, and forecasters warn of freezing rain and black ice tonight. *(LRT)*
 
 ## Markets & Economy
 
-- **Oil near four-month lows.** Forecasts of a supply glut are weighing on prices, even though Saudi Arabia cut output sharply in November. Gulf exports have also stalled as Iran extends the range of its tanker strikes. *(Reuters)*
-- **Gold slips.** A stronger dollar and bets on a more hawkish Fed pushed it lower. In a rare move, Australia's central bank sold 36 tonnes of its gold reserves. *(Reuters)*
-- **Europe.** European shares edged lower as miners and defence stocks fell, and Puma tumbled. The euro weakened further, and Germany's Ifo institute cut its growth forecasts because of inflation. *(Reuters)*
-- **An upbeat outlook for 2027.** HSBC and Oppenheimer expect the S&P 500 to gain about 20 percent by the end of 2027, thanks to strong earnings. *(Reuters)*
-- **Anthropic.** Its shares rose as bullish analyst calls offset worries about a lockup expiry. Macquarie Technology signed a 709-million-dollar data-centre lease with the company. *(Reuters)*
-- **Inflation and loans.** Canada's inflation dropped to 2.4 percent, and India's wholesale prices rose almost 12 percent. Chinese new yuan loans rebounded more than expected. *(Reuters)*
-- **Big deals.** BP is selling UK North Sea fields to Serica for up to 3.6 billion dollars. Baker Hughes is selling its subsea unit to Expro for 3.5 billion, and Rio Tinto is planning a 4-billion-dollar push into copper. *(Reuters)*
-- **Regulators.** Britain's competition watchdog blocked Nexfibre's takeover of Netomnia and ordered Meta to let rival AI agents work on WhatsApp. A global watchdog called for closer oversight of hedge funds. *(Reuters)*
-- **Fintech.** Monzo was valued at 9.4 billion dollars in its latest fundraising, while UK investment platform AJ Bell was hit by a customer data breach. *(Reuters)*
+- **Europe lags.** The STOXX 600 fell more than 1 percent on bank losses, and German investor morale dropped to a six-month low. *(Reuters)*
+- **Dollar near one-year high.** Traders are waiting on central bank meetings, with UK jobs data softening ahead of the Bank of England decision. *(Reuters)*
+- **India–US trade deal.** The two countries have finalised an interim trade deal, and the rupee and Indian exporters rose. *(Reuters)*
+- **Nvidia's financing ties.** Nvidia is giving Amazon up to a year to pay for AI chips, and reportedly provided Oracle's 15.7 billion dollar equipment financing. *(Reuters, CoinDesk)*
+- **Fines for Meta.** France fined Meta 275 million euros over online ads, and Britain ordered it to let rival AI agents onto WhatsApp. *(Reuters)*
+- **Tesla wins in Europe.** Tesla got EU approval for its assisted driving system. *(Reuters)*
+- **Deals.** Imperial Brands rejected a takeover approach from Altria and Japan Tobacco, Volvo Cars is talking to Geely about two plants, and Pfizer warned of a weak 2027. *(Reuters)*
+- **Bank of Canada warning.** It says weak spots in AI financing could make a market correction worse. *(Reuters)*
+- **New ECB chief.** The European Parliament backed Pablo Hernández de Cos to lead the European Central Bank. *(LRT)*
 
 ## Crypto
 
-- **Prices.** Bitcoin fell below 47,000 dollars as AI chip debt climbed to 232 billion. The bond market is flashing warnings for risky assets. *(CoinDesk)*
-- **Stablecoin licences in the US.** The application window for stablecoin issuers is now open, and the OCC is urging banks to move quickly. *(CoinDesk)*
-- **Russia and Tether.** A7, a company backed by the Kremlin, took in 10.4 billion dollars in Tether's USDT to pay for Russian imports. *(CoinDesk)*
-- **BitMart.** A court in the Cayman Islands stripped BitMart's board of control and handed the exchange to provisional liquidators. *(CoinDesk)*
-- **Quantum security.** Bybit plans to upgrade its security against future quantum attacks by September 2027. *(CoinDesk)*
-- **Deals.** Advisory firm Houlihan Lokey expects more crypto firms to sell themselves rather than go public in 2027. *(CoinDesk)*
-- **The week ahead.** The ECB, the Bank of England and the Bank of Japan all announce rate decisions this week, and Ethereum runs its Glamsterdam test. *(CoinDesk)*
+- **Bitcoin under pressure.** It's below 44,000 dollars as the dollar rallies, and Strategy says the bitcoin price at which its debt would be fully covered is now about 16,000 dollars. *(CoinDesk)*
+- **Tokenized ETFs.** WisdomTree got SEC relief that could open the 16 trillion dollar ETF market to tokenization. *(CoinDesk)*
+- **Gemini under strain.** Gemini says it may sell bitcoin to meet withdrawals on a new yield product, and its shares hit a record low near one dollar. *(CoinDesk)*
+- **Coinbase goes after exchanges.** It launched perpetual futures on US stocks. *(Reuters)*
+- **24/7 trading.** The CFTC is looking at round-the-clock derivatives trading. *(CoinDesk)*
+- **Kraken exits SPAC.** Kraken pulled its backing from a 345 million dollar SPAC. *(CoinDesk)*
+- **Prediction markets.** Kalshi asked the US Supreme Court to step in on its state disputes. *(Reuters)*
+- **Warren vs. World Liberty.** Senator Warren grilled the US banking regulator over a charter for Trump's crypto firm. *(CoinDesk)*
 
 ---
-*Note: The BBC Business feed hasn't been updated since mid-November, so none of its stories made the last 24 hours. CoinDesk's own feed was blocked, so its stories came through Google News instead.*
+*Note: the BBC Business feed had no items from the last 24 hours (its newest story is from November 13), so nothing from BBC is included today.*
