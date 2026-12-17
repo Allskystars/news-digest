@@ -1,60 +1,59 @@
-# News Digest — Wednesday, December 16, 2026
+# News Digest — Thursday, December 17, 2026
 
 Good morning. Here's your news from the last 24 hours.
 
 ## Top 10
 
-1. **Zelenskiy says he'd step down if Russia ends the war.** He told Reuters he'd be willing to resign and not run in an election if that's the price of peace. He also says Russia didn't manage a single successful offensive on the front this year. *(Reuters, Delfi, 15min)*
-2. **US stocks keep sliding.** The S&P 500 had its lowest close since April, with energy shares leading the drop, even though Oracle jumped on strong cloud growth. J.P. Morgan and Jefferies both cut their S&P 500 targets. *(Reuters)*
-3. **The Fed is still talking about hiking.** New York Fed chief John Williams says some further tightening is likely in 2027. US producer prices eased a little in November, but the underlying trend is firmer. *(Reuters)*
-4. **Nvidia halts some China chip shipments.** Sources say it has stopped shipping several AI chips to China, even ones that meet US export rules. Trump says he spoke to Xi about Nvidia's boss, Jensen Huang. *(Reuters)*
-5. **Bitcoin slips below 44,000 dollars.** The strong dollar is weighing on it, and Michael Saylor's Strategy admits it over-issued its STRC preferred shares and has slowed its bitcoin buying to a trickle. *(CoinDesk)*
-6. **Lithuania plays down Kyiv's Kaliningrad warning.** President Nausėda and the army say claims of 40,000 Russian troops gathering in Kaliningrad are exaggerated, and a buildup there is unlikely soon. *(LRT, Defense Post)*
-7. **A puzzle over Belarus potash talks.** Nausėda confirmed potash transit came up when Lithuanian and Belarusian diplomats met, while the foreign ministry says there are no negotiations. Vilnius rules out easing sanctions. *(LRT, Belsat)*
-8. **G20 ends with rifts.** World leaders openly split with Trump in Miami, the US blocked a mention of the Ukraine war in the declaration, and Reuters calls the summit a win for Russia. *(Reuters, 15min)*
-9. **Oil falls to a four-month low, then steadies.** Demand worries outweighed shipping threats, though a US inventory draw lifted prices a bit overnight. Gold is slipping on Fed hike bets. *(Reuters)*
-10. **Lithuania gets EU defence money.** Lithuania, Latvia and Romania received over 2.1 billion euros under the EU's SAFE defence loan scheme. *(European Commission)*
+1. **The dollar keeps climbing.** It hit new highs after the Fed signalled it could raise rates again, and Goldman Sachs now expects a hike as soon as January. Gold dropped to a two-week low. *(Reuters)*
+2. **A big week for central banks.** The ECB is expected to raise rates again today, and the Bank of England is expected to follow, even though UK inflation is stuck at 3.6 percent. EU leaders have also formally appointed Pablo Hernández de Cos as the next ECB president. *(Reuters)*
+3. **Lithuania says Russia planned false-flag attacks from Kaliningrad.** The foreign minister says Russian intelligence prepared provocations against neighbours, meant to be blamed on Ukraine. The security chief also warns that saboteurs are being recruited through Telegram. *(LRT, 15min, Anadolu)*
+4. **Lithuania's foreign minister went to Zaporizhzhia to make a point.** He filmed a video at the city sign to rebut Moscow's claim that Russian troops are two kilometres away, and said Lithuania wants Ukraine in the EU by 2030. *(Kyiv Post, Delfi, Ukrinform)*
+5. **Stocks bounce back.** Wall Street rallied on tech shares after the S&P 500's lowest close since April, and Asia is following this morning. *(Reuters)*
+6. **The G20 ends on a sour note.** Leaders split from Trump, the US was the only country not to sign the declaration, and Trump attacked Zelenskiy and told him to hold elections. *(Reuters, LRT, Delfi)*
+7. **A large prisoner swap.** More than a thousand prisoners of war are being exchanged between Russia and Ukraine in Belarus, with US envoys watching. *(Reuters, LRT, 15min)*
+8. **Lithuania signs a 130 million euro AI deal.** The money will build a national AI facility, and the government expects around 250 million euros in economic benefits. *(LRT, Delfi, IntelliNews)*
+9. **The EU and India sign a free trade deal.** Reuters calls it a historic policy shift for India, which is now opening to free trade with the developed world. *(Reuters)*
+10. **Bitcoin is falling harder than other coins.** That's the first time in three years, and Ether's slump means the stablecoin Tether now has crypto's second-largest market value. *(CoinDesk)*
 
 ## Lithuania
 
-- **Kaliningrad transit vote.** Parliament rejected a proposal to limit Russian transit through Lithuania to five hours. *(LRT)*
-- **Drones for the German brigade.** German firm Helsing has started delivering thousands of kamikaze drones to the German brigade stationed in Lithuania. *(LRT, Defence Blog)*
-- **Party ratings.** A new poll shows the Social Democrats in the lead, with the Conservatives and Nemuno Aušra close behind. *(LRT)*
-- **EU presidency and the budget.** Nausėda says it would be "bitterly ironic" if Lithuania took over the EU presidency without an EU budget deal. *(LRT)*
-- **China ties.** Nausėda says Lithuania can restore relations with China without hurting its ties with Taiwan, but it needs understanding on both sides. *(Delfi)*
-- **More EIB money.** Lithuania received another 300 million euros from a European Investment Bank loan. *(LRT)*
-- **Nuclear plans.** Lithuania is looking at Rolls-Royce small modular reactors, and Energy Minister Lukas Savickas discussed nuclear cooperation in London. *(CEEnergynews, Government)*
-- **Power and storage.** A 168-megawatt-hour battery in Raseiniai is now on the grid. Litgrid and Sweden's Svenska kraftnät have also started joint power-market hedging auctions. *(ESS News, LRT)*
-- **Fixed electricity prices go up.** The energy regulator says every supplier has adjusted its fixed-price plans. *(LRT)*
-- **Romanian election link.** A Lithuanian company helped promote a pro-Russian candidate in Romania's election, LRT reports. *(LRT)*
-- **Sugary drinks tax delayed.** Parliament will vote later on a bigger tax on sweetened drinks. *(LRT)*
-- **Shorter doctor queues.** Health Minister Kukuraitis set out a plan with telemedicine and fast-track "green corridors," though critics warn some waits could get longer. *(LRT, Delfi)*
-- **Warsaw flights.** The transport minister will discuss new LOT flights from Vilnius and Kaunas. Meanwhile, an MP has asked the ethics watchdog to look into the minister's missed-flight story. *(Delfi, LRT)*
-- **Business bits.** Panattoni is building its first project in Lithuania, and staff at the Mere discount chain say they're not getting paid. *(EurobuildCEE, Delfi)*
-- **Weather.** Fallen trees have left thousands without power, and forecasters warn of freezing rain and black ice tonight. *(LRT)*
+- **Windfall tax on oil companies.** A parliamentary committee backed a 36 percent windfall tax on oil companies for 2027, after a separate payment deal with Orlen Lietuva. *(IntelliNews, 15min, LRT)*
+- **Cheaper gas.** Energy Minister Savickas says lower gas tariffs will save households about 8 million euros over six months. He also discussed nuclear cooperation in London. *(LRT, Delfi)*
+- **Belarus and migrants.** The state security chief says Belarus is now using migrants to put pressure on Latvia. Defence Minister Olekas says Lithuania may need to talk to Minsk from time to time, while others warn the Lukashenko regime isn't changing. *(Delfi, Belsat, LRT)*
+- **Kaliningrad threat.** Olekas says some Russian units have returned to Kaliningrad, but the threat level isn't rising. NATO aircraft were also seen circling near the region. *(LRT, Delfi)*
+- **More defence projects.** Lithuania is joining three European defence projects, and Finland's Patria has picked 16 possible Lithuanian partners. The defence ministry says there is no full replacement yet for the Palantir system. *(Delfi, LRT, 15min)*
+- **EU money.** Lithuania received its first payment under the EU's SAFE defence loans and another 300 million euros from a European Investment Bank loan. The EIB is also lending 95 million euros for a large wind and solar project. *(Government, Renewables Now)*
+- **Battery storage.** Litgrid has added two battery parks with 543 megawatt-hours of capacity to the grid. *(Solarbytes)*
+- **Russian-language schools.** Rights groups are urging Lithuania not to phase out education in Russian. *(LRT)*
+- **Air-raid shelters.** From January, shelters will open automatically whenever an air-raid alert sounds. *(Delfi, 15min)*
+- **Disposable vapes.** The government backed a proposal to ban disposable e-cigarettes. *(Delfi)*
+- **Ethics and party cases.** The ethics watchdog will look at whether MP Anušauskas should have stepped aside in debates about ScaleWolf. A court also upheld a ruling that the Party of Regions seriously broke the law. *(LRT, 15min)*
+- **Business bits.** Simonavičius is leaving Swedbank, the laser industry's turnover rose 21.5 percent to 345 million euros, and Finnair will fly Helsinki to Palanga from April. *(Delfi, Travel World Online)*
+- **Ukrainian refugees.** Vilnius extended free public transport for Ukrainian refugees for another year. *(15min, Kyiv Post)*
+- **Power cuts.** After the snow, several thousand households are still without electricity. *(LRT)*
 
 ## Markets & Economy
 
-- **Europe lags.** The STOXX 600 fell more than 1 percent on bank losses, and German investor morale dropped to a six-month low. *(Reuters)*
-- **Dollar near one-year high.** Traders are waiting on central bank meetings, with UK jobs data softening ahead of the Bank of England decision. *(Reuters)*
-- **India–US trade deal.** The two countries have finalised an interim trade deal, and the rupee and Indian exporters rose. *(Reuters)*
-- **Nvidia's financing ties.** Nvidia is giving Amazon up to a year to pay for AI chips, and reportedly provided Oracle's 15.7 billion dollar equipment financing. *(Reuters, CoinDesk)*
-- **Fines for Meta.** France fined Meta 275 million euros over online ads, and Britain ordered it to let rival AI agents onto WhatsApp. *(Reuters)*
-- **Tesla wins in Europe.** Tesla got EU approval for its assisted driving system. *(Reuters)*
-- **Deals.** Imperial Brands rejected a takeover approach from Altria and Japan Tobacco, Volvo Cars is talking to Geely about two plants, and Pfizer warned of a weak 2027. *(Reuters)*
-- **Bank of Canada warning.** It says weak spots in AI financing could make a market correction worse. *(Reuters)*
-- **New ECB chief.** The European Parliament backed Pablo Hernández de Cos to lead the European Central Bank. *(LRT)*
+- **Europe is weaker.** European shares hit a three-week low after soft business activity data. Euro zone growth slowed to a six-month low, and luxury stocks fell to four-year lows. *(Reuters)*
+- **UK.** The FTSE 100 fell 1 percent ahead of the Bank of England decision, and sterling slipped on weak data. *(Reuters)*
+- **US data is mixed.** Retail sales were held back by cheaper gasoline, manufacturing output fell, and homebuilder confidence hit a 15-year low. *(Reuters)*
+- **Oil jumps 3 percent.** A surprise drop in US crude stocks and tanker attacks in the Middle East pushed prices up. *(Reuters)*
+- **Junk bond worries.** The riskiest US junk bonds are showing more distress, which adds to wider credit fears. *(Reuters)*
+- **AI money keeps flowing.** Anthropic is in talks for 17 billion dollars of financing to buy Nvidia chips, Databricks is now valued at 236 billion dollars, and OpenAI is reportedly facing pushback from banks on more credit. *(Reuters)*
+- **Car makers.** Stellantis is reportedly delaying payments to suppliers, and Volkswagen cleared the way for Audi's first US plant. *(Reuters)*
+- **Deals.** Altria and Japan Tobacco raised their bid for Imperial Brands to 36.4 billion dollars after two rejections, and Armani agreed to sell stakes to L'Oréal and EssilorLuxottica. *(Reuters)*
+- **Big tech.** Google will pay 1 billion dollars to settle with the FTC, and TSMC confirmed a new 22.6 billion dollar factory in Texas. *(Reuters)*
+- **Asia.** Indonesia surprised markets with a rate hike to defend the rupiah, and South Korea's president will meet Trump at Mar-a-Lago on Friday. *(Reuters)*
 
 ## Crypto
 
-- **Bitcoin under pressure.** It's below 44,000 dollars as the dollar rallies, and Strategy says the bitcoin price at which its debt would be fully covered is now about 16,000 dollars. *(CoinDesk)*
-- **Tokenized ETFs.** WisdomTree got SEC relief that could open the 16 trillion dollar ETF market to tokenization. *(CoinDesk)*
-- **Gemini under strain.** Gemini says it may sell bitcoin to meet withdrawals on a new yield product, and its shares hit a record low near one dollar. *(CoinDesk)*
-- **Coinbase goes after exchanges.** It launched perpetual futures on US stocks. *(Reuters)*
-- **24/7 trading.** The CFTC is looking at round-the-clock derivatives trading. *(CoinDesk)*
-- **Kraken exits SPAC.** Kraken pulled its backing from a 345 million dollar SPAC. *(CoinDesk)*
-- **Prediction markets.** Kalshi asked the US Supreme Court to step in on its state disputes. *(Reuters)*
-- **Warren vs. World Liberty.** Senator Warren grilled the US banking regulator over a charter for Trump's crypto firm. *(CoinDesk)*
+- **Bitcoin's bad year.** CoinDesk's 2026 review calls it a year of an AI boom and bust, a bitcoin collapse and a dollar comeback. *(CoinDesk)*
+- **Strategy's safety margin.** After buying back STRC shares, Strategy says bitcoin would have to fall to about 16,000 dollars before its debt stops being fully covered. *(CoinDesk)*
+- **Coinbase adds BlackRock ETFs.** Crypto investors on Coinbase can now buy BlackRock's iShares funds. *(CoinDesk)*
+- **Hacks.** CertiK says Web3 hacks and scams cost 9.6 billion dollars in 2026 across 850 incidents. *(CoinDesk)*
+- **Washington.** Senator Sherrod Brown will lead the Senate panel that oversees the CFTC, and Senator Warren accused a regulator of corruption over a charter for Trump's crypto bank. *(CoinDesk)*
+- **Ukraine sells seized crypto.** Its first sale raised 7.7 million dollars for the war effort. *(CoinDesk)*
+- **Turkey cracks down.** Turkey made its first known arrests for promoting crypto prediction markets. *(CoinDesk)*
 
 ---
-*Note: the BBC Business feed had no items from the last 24 hours (its newest story is from November 13), so nothing from BBC is included today.*
+*Note: the BBC Business feed had no items from the last 24 hours (its newest story is from mid-November). CoinDesk's own feed was rate-limited, so CoinDesk stories came through Google News.*
