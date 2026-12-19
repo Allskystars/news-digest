@@ -1,57 +1,54 @@
-# News Digest — Friday, December 18, 2026
+# News Digest — Saturday, December 19, 2026
 
 Good morning. Here's your news from the last 24 hours.
 
 ## Top 10
 
-1. **Orlen's petrol stations in Lithuania were shut by a cyberattack.** Poland's biggest energy company says it was hit by a major attack "from the east", and every Orlen station in Lithuania stopped working on Thursday. Its gas trading and Czech operations were also hit. *(LRT, Delfi, 15min, TVP World)*
-2. **The ECB raised rates, and the Bank of England surprised everyone by holding.** The ECB lifted its key rate to 2.75 percent, its third hike this year, and raised its inflation forecast. The Bank of England kept rates at 4 percent, which knocked the pound lower. *(Reuters, LRT)*
-3. **Japan raised rates to a 31-year high.** The Bank of Japan moved this morning and signalled more hikes to come, right after figures showed core inflation jumping in November. *(Reuters)*
-4. **Wall Street had a huge day.** The Nasdaq jumped more than 4 percent and the S&P 500 rose about 3 percent, led by AI and tech shares. Bitcoin climbed back to around 46,000 dollars. *(Reuters, CoinDesk)*
-5. **Lithuania warns Russia may move troops to Kaliningrad.** The prime minister says some forces could come back from Africa, though he urged people not to take everything Putin says at face value. Foreign Minister Budrys says Lithuania could restrict Kaliningrad transit if needed. *(LRT, 15min, Anadolu)*
-6. **Oil jumped 4 percent.** Attacks on tankers in the Middle East revived fears about supply. *(Reuters)*
-7. **US bank stocks had their worst rout in decades.** Reuters says the problems facing lenders keep piling up. *(Reuters)*
-8. **Poland is unhappy with Lithuania's oil profits tax.** Lithuania's plan to tax oil profits to pay for defence has angered Warsaw, because Orlen owns the country's only refinery. *(AFP)*
-9. **Block will pay a billion dollars to settle money-laundering charges.** The US Justice Department says the Cash App company didn't run a proper anti-money-laundering program. *(CoinDesk)*
-10. **Congress voted to ban Chinese cars.** The House approved the ban and sent it to President Trump to sign. *(Reuters)*
+1. **A wave of cyberattacks hit Lithuania.** Fifteen organisations were hit by incidents linked to a Microsoft vulnerability. They include the defence system, the Centras and Karoliniškės clinics, and the retailers Topo Centras and Novaturas. The Registers Centre has temporarily cut nine institutions off from state registers and e-health data. *(LRT, Delfi, 15min)*
+2. **Wall Street closed higher for a third straight day.** A slide in Micron took some of the shine off the chip rally. *(Reuters)*
+3. **Lithuania's budget is back on the table on Monday.** The ruling coalition council will discuss next year's budget. Central bank chief Gediminas Šimkus says he's worried about rising debt. *(LRT)*
+4. **Iran is hitting oil tankers again.** Gulf stocks fell as Iran struck tankers and denied it was in serious talks with the US. Washington answered with new sanctions on Iranian petroleum and petrochemical trade. *(Reuters)*
+5. **Lithuania will build a national AI factory.** It signed a 130-million-euro deal, and Vilnius University will lead the project. *(The Baltic Review, HPCwire)*
+6. **Central banks are still in tightening mode.** A Fed official, John Williams, says demand-driven inflation calls for tighter policy. Gold is heading for a second weekly fall, and ECB policymakers reportedly argued over higher inflation forecasts. *(Reuters)*
+7. **Orlen is getting back on its feet in Lithuania.** Most of its petrol stations are open again after the cyberattack, though a few are still closed. *(LRT, 15min)*
+8. **A US soldier was convicted over Polymarket bets.** The Army sergeant made about 400,000 dollars betting on Nicolás Maduro's ouster and was found guilty of wire fraud. *(CoinDesk, Reuters)*
+9. **Nike is cutting costs as sales plunge.** It will limit hiring and travel. *(Reuters)*
+10. **Lithuania says Russia may move forces to Kaliningrad.** The prime minister says Russia may move some forces from Africa to Kaliningrad. Foreign Minister Budrys warns that Russia's hybrid operations make a military clash more likely. *(LRT, Lrytas, 15min)*
 
 ## Lithuania
 
-- **More on Orlen.** The prime minister says the government's agreement with Orlen Lietuva is legal and good for the country. Sinkevičius says talks about 54 million euros in state support for the company will wait until next year. *(LRT)*
-- **Cheaper electricity for business.** Parliament passed President Nausėda's proposal that lets the government temporarily lower electricity prices for companies. *(LRT)*
-- **High inflation and fast-rising wages.** Eurostat says Lithuania and Bulgaria have the highest annual inflation in the eurozone, while the average across the bloc fell to 3.7 percent. Lithuania's hourly labour costs are also growing among the fastest in the EU. *(Novinite, ANSA, LRT)*
-- **Fuel got pricier.** The energy agency says every type of fuel went up in price on Thursday. *(LRT)*
-- **EU climate money.** Lithuania will get 148 million euros from the EU Modernisation Fund for clean energy projects. *(Delfi)*
-- **EU budget talks.** The Baltic states are asking the EU to fund the eastern border, Rail Baltica and farmers in the next long-term budget. *(15min)*
-- **A new broker in Vilnius.** Polish investment platform XTB has won a Lithuanian licence and plans to open a Vilnius office in 2027. *(LRT, Baltic Times)*
-- **airBaltic rescue.** Latvia's parliament speaker is urging Lithuania to invest in airBaltic as part of a 175 million euro rescue. *(IntelliNews)*
-- **Vilnius budget gap.** Mayor Benkunskas says the government should cover the income tax Vilnius failed to collect this year. *(LRT)*
-- **Home-made ground drones.** The army has received its first ground drones built in Lithuania. *(Defence Blog)*
-- **Talking to Minsk.** The foreign minister says Lithuania must keep diplomatic contacts with Belarus, but insists these are not negotiations. *(LRT)*
-- **Party breach.** The election commission found that the Aušra party broke the rules in the Matjošaitytė case, and the party's leader is deciding whether to appeal. *(LRT, 15min)*
-- **Investment life insurance.** The Bank of Lithuania says insurers keep selling expensive investment life policies, and it's waiting for politicians to act. *(LRT)*
-- **Fraud probe.** Lithuanian company Kilo is under investigation for ads that used about 90 fake doctors. *(PPC Land)*
-- **Weather trouble.** Heavy snow followed by a thaw caused injuries and power cuts, fog cancelled some flights, and a white Christmas now looks unlikely. *(LRT, Delfi, 15min)*
+- **Child benefit row in Utena.** Families in Utena were left without child benefit right before Christmas. The mayor blames Prime Minister Ruginienė, saying she went on holiday without signing off. *(15min)*
+- **Local elections are taking shape.** Seventeen parties and forty political committees will run in next year's local elections. *(LRT)*
+- **Lithuania joins a new defence bank.** As a member of the Defence, Security and Resilience Bank, Lithuania would put in 40 million euros. *(LRT)*
+- **Vilnius dominates the economy.** The capital region produced 46.2 percent of the country's GDP last year. *(LRT)*
+- **Disposable e-cigarettes face a ban.** The government approved a proposal to ban them. *(Delfi)*
+- **A gambling spending cap moves forward.** A parliamentary committee backed a 500-euro monthly limit before gamblers have to declare their income. *(European Gaming, iGamingToday)*
+- **New toll rules from January.** A distance-based road toll for transport operators starts on January 1st. *(The Baltic Times, 15min)*
+- **Rail Baltica tries again on trains.** A new tender to buy trains for Rail Baltica has been announced. *(15min)*
+- **Business news.** Polish broker XTB has won a Bank of Lithuania licence and plans a Vilnius office next year. Temu and Lithuania Post signed a logistics deal. Omniva, the Estonian postal company that Lithuania Post is buying, is changing its boss. *(Forextraders, PR Newswire, 15min)*
+- **Travel.** Finnair will fly to Palanga three times a week next summer, and Vilnius Airport is expanding its non-Schengen departure area. *(Indian Aviation News, LRT)*
+- **Neighbours.** Latvia won't get the planned Rheinmetall artillery shell plant. Irregular migration from Belarus is at a three-year high. *(LRT, Pozirk)*
+- **Diplomacy.** Lithuania says it aims for consensus on unblocking Kosovo's EU application. *(Pamfleti, cna.al)*
+- **Tragedy in Vilnius.** Former Belarusian political prisoner Alena Maushuk died by suicide in Vilnius. *(15min, Belsat)*
+- **Scam warnings.** Swedbank warns about a fake banking app. A woman lost almost 20,000 euros through a fake Ignitis website. *(15min, LRT)*
 
 ## Markets & Economy
 
-- **Fed pressure.** Trump says he's "disappointed so far" with Fed chair Warsh and wants rate cuts to help pay down the debt. Fed officials, meanwhile, are united on fighting inflation. *(Reuters)*
-- **US data.** Weekly jobless claims fell to their lowest in more than 57 years, but single-family housing starts hit a six-and-a-half-year low and import prices rose unexpectedly. *(Reuters)*
-- **More rate hikes elsewhere.** Taiwan raised rates for the first time in three years, while Mexico held at 6.25 percent. *(Reuters)*
-- **Gold heads for a second weekly loss.** Worries about Fed rate hikes are weighing on it. *(Reuters)*
-- **China pushes the yuan.** Beijing announced new steps to promote global use of its currency. *(Reuters)*
-- **Company news.** Nike missed sales forecasts on a record slump in China, Micron warned about export controls and weak Chinese demand, and Accenture's outlook fell short. *(Reuters)*
-- **Novo wins a key approval.** The US cleared Novo Nordisk's next-generation obesity drug, in its race against Eli Lilly. *(Reuters)*
-- **Stellantis worries.** Cash burn at the Jeep maker has investors fearing it may need to raise money, and Italy will hold talks over possible job cuts. *(Reuters)*
-- **Airlines under strain.** Canada's Transat has doubts about its survival, and WestJet is cutting flights over fuel costs. *(Reuters)*
-- **Debt warning.** S&P says ageing populations could push three-quarters of the world's governments into junk credit ratings. *(Reuters)*
-- **Coal record.** The IEA says the Middle East conflict will push global coal demand to a new record this year. *(Reuters)*
+- **Japan.** The Bank of Japan's hike to a 31-year high strengthened the yen briefly. The dollar is still on its best run since 2023. *(Reuters, CoinDesk)*
+- **Holiday week ahead.** US inflation data will lead a shortened holiday week, with investors hoping for a Santa rally. US consumer sentiment improved in December, though people are still worried about inflation. *(Reuters)*
+- **Europe.** France passed its 2027 budget, the last one under Macron. The Bank of France cut its growth outlook. Germans are holding back on Christmas spending. *(Reuters)*
+- **Britain.** Wall Street brokers now expect the Bank of England to hike in February. UK dealmaking is at its highest since 2021. *(Reuters)*
+- **Deals.** Progressive is buying pet insurer Fetch for 1.2 billion dollars. CVC is in talks to take over security group Verisure. Yellow Cake and Sprott's uranium trust are discussing a 10-billion-dollar uranium fund. *(Reuters)*
+- **Tech.** Huawei is targeting more than 2 million AI chips next year, but a memory shortage could get in the way. Nvidia's board consulted US security officials before Jensen Huang's return. *(Reuters)*
+- **Trade.** Canada put a tariff on some imports that contain Russian steel and aluminium. *(Reuters)*
+- **Retail.** Rimi's owner, Salling Group, will open a toy store chain in Sweden next year. Volvo Cars is selling two factories to Geely. *(LRT, 15min)*
 
 ## Crypto
 
-- **Bitcoin bounces, but it's still a tough quarter.** Bitcoin is down about 45 percent this quarter, but futures positions are still near record highs. *(CoinDesk)*
-- **Trump-linked firms hurt.** The crypto crash is punishing Trump-backed companies that bet heavily on bitcoin. *(Reuters)*
-- **UBS enters the stablecoin race.** Its asset management arm launched a fund for stablecoin reserves and plans tokenized shares in 2027, ahead of the GENIUS Act taking effect in January. *(CoinDesk)*
-- **EU targets Kyrgyzstan's crypto sector.** The EU's latest Russia sanctions cut off the country's whole crypto industry, and exchange KuCoin says it will challenge the decision. *(CoinDesk)*
-- **Kraken's owner goes after private markets.** Payward's new xPO platform will help private companies raise money through tokens, with three firms aiming to raise a billion dollars. *(CoinDesk)*
-- **Preparing for quantum computers.** Coinbase's Base network brought in Aave, Uniswap and over 30 others to prepare for quantum threats, and Zcash switched on quantum protection for public wallets. *(CoinDesk)*
+- **Bitcoin is set for a quiet 2027.** Reuters says bitcoin will likely stay subdued after a painful 2026. Citi warns crypto funds could struggle to attract money because of encryption risks. *(Reuters)*
+- **Coinbase shake-up.** Former Deribit CEO Luuk Strijers will run Coinbase's exchange business and report straight to Brian Armstrong. Two senior executives have left. *(CoinDesk)*
+- **Tokenised shares.** Bullish and Equiniti plan a "Digital Share Bridge" in early 2027 so investors can turn regular shares into blockchain shares within seconds. *(CoinDesk)*
+- **Quantum defence.** Bitcoin developers proposed "Waystone", a plan to protect signatures from future quantum computers. Microsoft is also speeding up its own post-quantum overhaul. *(CoinDesk, Reuters)*
+
+---
+*Note: the BBC Business feed hasn't updated since mid-November, so it had nothing from the last 24 hours.*
