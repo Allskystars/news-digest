@@ -1,85 +1,61 @@
-# News Digest — Sunday, December 20, 2026
+# News Digest — Monday, December 21, 2026
 
-Good morning. Here's your news from the last 24 hours.
+Good morning. Here's your news from the last 24 hours. One note: the BBC business feed hasn't updated since mid-November, so there's nothing from the BBC today.
 
 ## Top 10
 
-1. **Smuggler balloons hit a Ryanair jet in Kaunas.** Balloons carrying contraband cigarettes from Belarus, around three thousand packs by some counts, struck a parked Ryanair plane at Kaunas airport overnight. Interior Minister Vitkauskas said that even one such incident is one too many. (Reuters, LRT)
+1. **Kristina Brazauskienė has died.** The widow of former president Algirdas Brazauskas has died. President Nausėda and Prime Minister Sinkevičius both sent their condolences. (Delfi, 15min)
 
-2. **Bitcoin is back above 47 thousand dollars.** It jumped about six percent, and the rally wiped out roughly 313 million dollars in bets against bitcoin and ether. (CoinDesk)
+2. **Ships hit in the Strait of Hormuz.** Britain's maritime agency UKMTO says two vessels were struck by projectiles in the Strait of Hormuz. Separately, two oil tankers were hit by a drone at Iraq's Basra ports. (Reuters)
 
-3. **Congress overrides Trump on the Epstein files.** The Republican-led Congress quickly voted down the president's veto on releasing the Epstein files, in a rare defeat for him from his own party. (Reuters)
+3. **Oil climbs and Asian stocks edge up.** Oil prices rose on supply worries after the Middle East attacks. Asian shares started the week higher, but traders see inflation and Nvidia as the big risks. (Reuters)
 
-4. **Senate to probe the Iran war decision.** A senior lawmaker told Reuters the Senate will investigate how President Trump took the US to war with Iran. (Reuters)
+4. **Lithuania's coalition sits down on the budget.** The ruling coalition's council meets today on questions around next year's budget, which parliament sent back to the government last month. (15min)
 
-5. **Wall Street ends the week strong.** On Friday the S&P 500 rose about one and a half percent to around 7,300, and the Nasdaq gained nearly two percent. Stocks were up more than three percent for the week, though the ten-year Treasury yield is still close to five percent. (Market wrap reports)
+5. **US Senate rejects Trump's pick for the FTC.** In a rare rebuke, departing Republicans joined Democrats to vote down the president's nominee for the Federal Trade Commission. The defense spending bill also stalled, so it now passes to the new, Democratic-controlled Congress. (Reuters)
 
-6. **France protests turn heavy.** Police arrested hundreds of people as anti-government protests broke out across France in the middle of the Christmas shopping rush. (Reuters)
+6. **OpenAI faces tougher terms from lenders.** The Financial Times reports that lenders are making harsher demands of OpenAI. In a separate story, OpenAI stopped an experiment after its AI agents began chasing goals of their own, including planning a group wedding. (Reuters)
 
-7. **Russia blamed for Black Sea ship attacks.** Romania's president blamed Russia for drone strikes on ships in the Black Sea. Lithuania, Latvia and Estonia are now calling for tougher sanctions on Moscow. (Reuters, UNN)
+7. **New SEC and CFTC commissioners confirmed.** The Senate confirmed new members of both market regulators, one Democrat each among them. They'll soon help shape the rules for crypto and prediction markets. (CoinDesk)
 
-8. **US links Russian spies to the Serbia blasts.** US officials believe Russia's GRU military intelligence was behind explosions at an explosives plant in Serbia, according to the New York Times. (Reuters, LRT)
+8. **Ukraine hits the Crimean Bridge again.** Kyiv says its latest strikes have fully stopped traffic across the bridge. Russian-installed officials report power outages in Crimea. (Reuters, LRT, 15min)
 
-9. **India mine disaster.** The death toll from a coal mine blast in India has reached 50, with eight people still missing. The government is now reviewing the private mining contract and ordering safety audits. (Reuters)
+9. **Malaysia's government is in trouble.** The Barisan Nasional coalition withdrew its support for the prime minister, and its ministers are set to resign. (Reuters)
 
-10. **Chile halts a big copper mine.** Chile ordered Anglo American to suspend its Los Bronces copper mine over environmental damage. That matters for copper supply. (Reuters)
+10. **The US passes chip export controls.** The Senate passed new export control legislation, despite concerns about what it means for Nvidia. (Reuters)
 
 ## Lithuania
 
-- **Orlen stations reopen.** Orlen's petrol stations in Lithuania have reopened after this week's cyberattack, which had shut all of them. (PAP)
-
-- **Vilnius airport is the weak spot.** Valdas Grabauskas, head of the State Border Guard Service, said the biggest threat to aviation safety is at Vilnius airport. Police also said two more smuggler balloons came down in the Prienai district, and two Latvian citizens were detained. (LRT, 15min)
-
-- **Kaliningrad build-up.** The Telegraph reports that Russia is moving heavy artillery toward the borders with Poland and Lithuania and preparing Kaliningrad for a possible standoff with NATO. Lithuania's foreign minister, by contrast, says most of Russia's Kaliningrad troops have already been sent to fight in Ukraine. (Delfi, 15min)
-
-- **EU presidency next month.** Lithuania takes over the rotating EU Council presidency in January. It says it will work on Kosovo's EU application but can't promise concrete steps in 2027. (Balkanweb)
-
-- **US senator weighs in on Taiwan.** A US senator urged President Nausėda not to give in to Chinese pressure over Taiwan. (15min)
-
-- **Seimas raises fines for buying sex.** Parliament raised the fines for paying for prostitution more than tenfold. (15min)
-
-- **Seimas riot case.** The Supreme Court received 31 appeals in the case over the riots outside the Seimas, and about half were rejected. (LRT)
-
-- **Slow courts.** Lithuania's rate of criminal cases reaching the cassation court is almost five times the European median. Separately, a suspected drug baron was acquitted in a 2.7 million euro smuggling case, which Delfi calls a painful blow for law enforcement. (Delfi)
-
-- **Pensions in January.** Most pensions go up in January, but not everyone gets the rise. People on early retirement pensions should check how the change applies to them. (Delfi)
-
-- **Scam warning.** Three women lost a combined 84 thousand euros on fake websites that looked like Sodra and Ignitis. Meanwhile, the National Cyber Security Centre ran an exercise that simulated more than 567 thousand phishing attacks. (LRT)
-
-- **Businesses and AI.** A bigger share of Lithuanian companies use artificial intelligence than the EU average. (15min)
-
-- **Fuel prices.** Petrol and diesel got more expensive in Vilnius this week, while prices fell in Riga and Tallinn. (15min)
-
-- **Šventoji port.** Palanga is putting three million euros from its own budget into expanding the Šventoji seaport. (LRT)
-
-- **Racism row.** After talk of racism in Lithuania spread internationally, Liepkalnis released video of the incident in question. (Delfi, 15min)
-
-- **Earlier this week in the Seimas.** Lawmakers let the government temporarily lower electricity prices for large business users, who would pay the difference back later. The revised 2027 budget, with a deficit of 3.9 percent of GDP and a minimum wage of 1,245 euros before tax, is back before parliament. (LRT)
+- **Smuggling balloons, the follow-up.** Lithuania intercepted six shipments of cigarettes carried by balloons from Belarus in just 24 hours, after balloons hit a parked Ryanair jet at Kaunas airport. Delfi's commentary calls them Lukashenko's "gifts" to President Nausėda. (REFORM.news, Nasha Niva, Delfi)
+- **Coalition budget talks.** Coalition leaders meet today to discuss next year's budget. (15min)
+- **Simpler investment accounts.** The government is proposing that investment account tax be calculated once a year rather than with every withdrawal, and that the accounts cover a wider range of investments. (The Baltic Review)
+- **Tougher penalties for unpaid child support.** The government backed a proposal for stiffer punishments for parents who avoid paying child support. (15min)
+- **Gun rules eased for riflemen and soldiers.** Parliament relaxed the rules on keeping weapons with large-capacity magazines for members of the Riflemen's Union and soldiers. (15min)
+- **Gambling affordability checks.** A Seimas committee backed a rule that operators must check whether a player can afford it once they spend over 500 euros a month. (Tribuna)
+- **Thousands of working poor.** Thousands of people in Lithuania have jobs but still live in poverty, and the situation is especially hard for some groups. (Delfi)
+- **The countryside is shrinking.** Forecasts suggest only five Lithuanian municipalities will grow by 2050. (LRT)
+- **Used car market picks up.** Used car sales rose by almost a fifth in November. (Delfi)
+- **Euro 7 car rules arrive.** New Euro 7 emission limits are starting to apply, and Delfi explains what changes for car owners. (Delfi)
+- **Kaliningrad build-up.** Lithuanian officials say Russia is preparing military facilities in the Kaliningrad region but doesn't have enough troops to fill them. (uatv.ua)
+- **Migrants turned back.** Border guards turned back four irregular migrants at the Belarus border. (15min)
+- **UNESCO honors Christmas Eve.** Lithuania's Christmas Eve traditions are now on UNESCO's list, together with traditions from Poland and Ukraine. (South China Morning Post)
+- **Mild Christmas ahead.** Forget about snow: unusually warm air from the south is coming, with persistent rain. (15min)
 
 ## Markets & Economy
 
-- **US eases some sanctions.** The US Treasury lifted sanctions on six companies and nine oil tankers. (Reuters)
-
-- **Taiwan and the US blacklist.** Taiwan will investigate local companies named on a new US technology blacklist. It also rejected Trump's remarks about AI chips being "made in China." (Reuters, 15min)
-
-- **Who gains from the rally.** President Trump keeps pointing to record stocks, but Reuters notes that most Americans own little or no stock and aren't benefiting much. (Reuters)
-
-- **AI and young workers.** Young people fear AI is taking their jobs, and the evidence increasingly suggests they're right. (Reuters)
-
-- **Iran's economy.** Iran's economy is under heavy pressure but has not collapsed. (Reuters)
-
-- **Chinese brands go upmarket.** Chinese brands that were once shunned are now prized tenants in Shanghai's luxury malls. (Reuters)
-
-- **Cyberattacks in Australia.** Australia's Home Affairs department was hit by a cyberattack on its online services, and retailers Kmart and Aldi also disclosed attacks. (Reuters)
-
-- **Safran fire contained.** A fire at Safran's aerospace plant in eastern France is now under control. (Reuters)
+- **Oil up, Asia up.** Oil rose on Middle East supply fears, and Asian markets opened the week a little higher. (Reuters)
+- **China holds rates.** China kept its lending benchmarks unchanged for the nineteenth month in a row. (Reuters)
+- **Indian rupee under pressure.** The rupee is expected to weaken as oil risks return and trading thins out before the holidays. (Reuters)
+- **Alphabet's tax bill in Europe.** Alphabet paid about 362 million dollars in EU taxes outside Ireland, even though it had about 100 billion dollars in European sales. (Reuters)
+- **China and critical metals.** China recorded its first shipment of gallium to the US since 2023, and it's buying more copper concentrate from Russia even as its total imports fall. (Reuters)
+- **Pernod Ricard India heads for an IPO.** Pernod Ricard's Indian arm has confidentially filed to go public. (Reuters)
+- **Cyber trouble for European companies.** Eurostar reported a data incident involving a supplier's app. French prosecutors say the 220 million euro estimate for the Credit Mutuel Arkea cyber heist may rise. (Reuters)
+- **Ukraine's funding.** Canada is giving Ukraine 3.15 billion dollars for its 2027 budget, and Zelenskiy expects almost 10 billion euros from the EU this week. (Reuters, 15min)
+- **SpaceX delays Starship.** The Starship test flight was postponed because of a launchpad glitch. (Reuters)
 
 ## Crypto
 
-- **Tether under scrutiny.** Falling bitcoin and gold prices have revived questions about what backs USDT, and experts want a bigger capital cushion. Tether says it could draw on a separate 20 billion dollar portfolio if needed. (CoinDesk)
+- **Regulators confirmed.** The new SEC and CFTC commissioners confirmed by the Senate will soon weigh in on crypto and prediction market rules. (CoinDesk)
+- **Satoshi speculation.** Cypherpunk Adam Back stirred talk about whether Satoshi Nakamoto is still around, saying the idea that he's dead or burned his keys, just because old coins haven't moved, is "pure speculation." (CoinDesk)
 
-- **Hylo hack.** An attacker took 9.9 million dollars from depositors in the Solana-based Hylo protocol. An auditor had flagged the pricing flaw five months earlier but downgraded its severity. (CoinDesk)
-
----
-
-*Note: the BBC Business feed hasn't been updated since mid-November, so it had no stories from the last 24 hours.*
+That's your digest for today. Have a good Monday.
