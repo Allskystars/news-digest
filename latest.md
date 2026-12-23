@@ -1,66 +1,67 @@
-# News Digest — Tuesday, December 22, 2026
+# News Digest — Wednesday, December 23, 2026
 
-Good morning. Here's your news from the last 24 hours. One note: the BBC business feed still hasn't updated since mid-November, so there's nothing from the BBC today.
+Good morning. Here's your news from the last 24 hours. One note: the BBC business feed still hasn't updated since November, so there's nothing from the BBC today.
 
 ## Top 10
 
-1. **Budget day in Lithuania.** Parliament is due to vote today on the 2027 state budget. The coalition agreed yesterday to back it, but couldn't agree on where to find money for bigger pay rises for police and other officers, who are protesting today. (15min, BNS, LRT)
+1. **Lithuania has a budget for 2027.** Parliament passed it yesterday with 77 votes for, 30 against and 19 abstentions. The deficit is set at 3.9 percent of the economy, and defense gets a record 4.8 billion euros. (LRT, 15min)
 
-2. **Iran says it hit a US air defense system in Kuwait.** Iran's Revolutionary Guards say they struck a Patriot missile system at an airbase in Kuwait. The claimed damage hasn't been independently confirmed. (Reuters)
+2. **Russia strikes Ukraine just before a truce.** Missiles hit Kyiv, killing at least one person, and strikes on Zaporizhzhia killed at least six. The first of three short holiday ceasefires is due to begin late tonight. (Reuters, Al Jazeera)
 
-3. **Big patient data leak in Vilnius.** The Centro clinic says the data of about 120 thousand patients leaked in a cyberattack, and prosecutors have opened an investigation. President Nausėda is a patient there too, but the clinic says his data was encrypted. (15min, LRT, TV3)
+3. **Hackers got into Lithuania's military email.** Defense Minister Robertas Kaunas confirmed a breach of email servers at the ministry and the armed forces. He says no classified information was compromised, but experts are still checking what was taken. (15min, Delfi)
 
-4. **Lithuania's prime minister wants action on smuggling balloons.** After balloons carrying cigarettes from Belarus reportedly hit a parked Ryanair jet in Kaunas, Prime Minister Sinkevičius is demanding better results from law enforcement. The interior minister, Katelynas, defended the work done so far. (LRT, REFORM.news)
+4. **Wall Street's winning streak ends.** The S&P 500 and the Nasdaq fell after the US House passed tougher limits on chip exports. Nvidia dropped more than four percent, and S&P also cut its credit rating by one notch. (Reuters)
 
-5. **Wall Street rises for a fourth day.** US stocks closed higher, led by Alphabet and Meta. Anthropic went the other way, falling about four percent on its first day in the Nasdaq 100. (Reuters)
+5. **Clint Eastwood has died.** The Hollywood actor and Oscar-winning director was 96. (Reuters, Delfi)
 
-6. **The UN gets a caretaker leader.** With the big powers deadlocked over a new secretary-general, the Security Council recommended Catherine Pollard of Guyana to fill in for January and February. The General Assembly still has to approve her. (Reuters, The National)
+6. **Tension with Iran pushes oil up.** Iran is promising revenge for an attack that killed Iranians in Iraq, and ships have been hit around the Gulf. Brent crude rose almost four percent, to about 94 dollars a barrel. (Reuters, Iran International)
 
-7. **Citadele bank is being sold.** London-listed Lion Finance Group has agreed to buy up to 90 percent of the Baltic bank for about 580 million euros. Regulators still need to approve the deal. (Delfi, LSM)
+7. **New property limits for Russians and Belarusians.** Lithuania's parliament banned citizens of both countries from buying property near sites important to national security. (LRT)
 
-8. **Europe's industry talks collapse.** EU negotiators failed to agree on the "Made in Europe" rules and on car emission targets. The problem now passes to Lithuania, which takes over the EU presidency in January. (Reuters, Eunews)
+8. **Lithuania approves an oil windfall tax.** The 36 percent tax on oil companies' excess profits will mostly affect Orlen, and the money will help pay for defense. (Bloomberg, LRT)
 
-9. **Bitcoin heads for a historic losing streak.** Bitcoin is on course for its first ever back-to-back yearly loss. It has lost roughly half its value this year. (CoinDesk)
+9. **Serbia blast death toll reaches 20.** The explosion happened at an explosives factory near Belgrade on December 12. US intelligence reportedly suspects Russian involvement, which Moscow denies. (Reuters, UPI)
 
-10. **US moves to ban betting on war.** Congress has passed a ban on prediction markets about death, war, terrorism and assassination. It now goes to President Trump's desk. (Reuters, CoinDesk)
+10. **Bitcoin jumps.** It rose about six percent to around 48 thousand dollars, after Anthropic published research on upgrading Bitcoin's cryptography. (CoinDesk, Reuters)
 
 ## Lithuania
 
-- **What's in the budget.** The revised plan expects about 22 billion euros in revenue and nearly 28 billion in spending, with a deficit of 3.9 percent of the economy. The Farmers and Greens leader, Aurelijus Veryga, warns that some of his party may not vote for it without a solution on officers' pay. (LRT, BNS)
-- **Oil windfall tax.** Parliament also decides today on a one-year tax on oil companies' excess profits. It would mostly affect Orlen Lietuva, and the money would go to defense. (15min)
-- **Gražulis ruling due.** The Supreme Court is set to announce its decision today in the case of politician Petras Gražulis, who was earlier acquitted of demeaning LGBT people. (15min)
-- **Ski resort trial goes global.** The trial of Kamisha Menns, a Jamaican-born woman charged over a dispute at the Liepkalnis ski centre, has become an international row over alleged racism. She denies the charges, and the resort denies racism. (LRT)
-- **Kaliningrad flights up.** An analysis found that military flights between mainland Russia and Kaliningrad rose sharply in December. NATO jets also took off twice to identify Russian reconnaissance aircraft. (15min, LRT)
-- **A new US ambassador.** The US Senate confirmed Keith Noreika as ambassador to Lithuania. (LRT)
-- **Road tolls change in January.** Vehicles that pay the road toll will be charged by the kilometre instead of by time. Hauliers have criticized the new system. (LRT)
-- **An AI factory for Vilnius.** Lithuania is going ahead with a 130 million euro national AI supercomputing centre. (Data Center Dynamics, ArcticStartup)
-- **Fuel up, electricity down.** Petrol got more expensive in Lithuania even as prices fell elsewhere in Europe. Wholesale power was better news, with the price down 14 percent in a week. (15min, LRT)
-- **Temu picks Lithuanian Post.** Lithuanian Post will handle logistics for Temu sellers in the Baltics. (LRT)
-- **Hundreds of drug stashes found.** After a large investigation, officers found almost 400 hidden drug stashes around the country, most of them in Klaipėda. (LRT)
-- **Businessman Vytautas Rickus has died.** He was well known on the Lithuanian coast. (15min, Delfi)
-- **Warm, wet Christmas.** Yesterday came within 0.3 degrees of the record for the date. Expect clouds and rain over the holidays. (15min, Delfi)
+- **More money for officers and culture.** Parliament added about 35 million euros for officers' pay, though it took two votes to get it through. Culture got an extra 8.5 million, against the government's wishes. (LRT, 15min)
+- **A sharp word from the prime minister.** Prime Minister Sinkevičius welcomed the budget, but said that all he saw from the opposition was, in his words, "a middle finger". (15min, Delfi)
+- **Gražulis found guilty.** The Supreme Court restored the conviction of MEP Petras Gražulis for publicly demeaning LGBTQ people. That overturns his earlier acquittal and brings back a 10 thousand euro fine. (LRT, Delfi)
+- **China ties may shift soon.** President Nausėda says any change in relations with China should come in the next few months. Taiwan, meanwhile, is urging Vilnius to move ahead on a double taxation agreement. (LRT, Focus Taiwan)
+- **Hundreds of new armored vehicles.** Lithuania has joined a Finnish-led program and plans to buy 936 Patria vehicles. (The Defense Post)
+- **Arrests over smuggling balloons.** Three people were detained in Vilnius, suspected of using weather balloons to bring in cigarettes from Belarus. (REFORM.news)
+- **A Soviet flag on the border.** Russians raised one on the Kaliningrad side, and locals in Lithuania answered with Ukrainian flags. (LRT)
+- **Tougher on shoplifting.** Parliament approved stricter penalties for people who repeatedly commit small thefts from shops. (LRT, 15min)
+- **Pricier soft drinks.** The tax on lemonades and similar drinks is going up to almost double. (LRT)
+- **New forecasts today.** The Bank of Lithuania is due to present its latest outlook for the economy. (15min)
+- **Closing the income gap.** Lithuania's economic output per person reached 87 percent of the EU average in 2025. (LRT)
+- **Farewell to Kristina Brazauskienė.** Family, friends and politicians gathered in Vilnius to say goodbye to the widow of former President Algirdas Brazauskas. (LRT, Delfi)
+- **Athletes of the year.** Swimmer Tomas Navikonis was named sportsman of the year, ending the run of discus thrower Mykolas Alekna. (Delfi, LRT)
+- **No white Christmas in sight.** Mild weather and rain are set to continue into the holidays. (15min)
 
 ## Markets & Economy
 
-- **Asia drifts, dollar steady.** Asian shares are struggling for direction this morning, as US chip export curbs dampen the mood around AI. Investors are waiting for key US inflation figures. (Reuters)
-- **Oil steady, gold weak.** Oil is holding steady after rising yesterday, with Middle East risks balancing out growing supply. Gold is near a three-week low. (Reuters)
-- **Imperial Brands says no.** The British tobacco company rejected an improved 38 billion dollar offer from Altria and Japan Tobacco. (Reuters)
-- **Pressure on Nvidia.** Senator Elizabeth Warren wants the Justice Department to look into Nvidia's 13 billion dollar purchase of Hugging Face. Some shareholders are also pushing for changes on the board. (Reuters)
-- **More deals.** Trane is buying Baltimore Aircoil for 6.75 billion dollars, betting on demand from AI data centres. Capital One is buying Cars.com for 993 million. (Reuters)
-- **Bank rules on hold.** US regulators have shelved long-awaited liquidity rules for banks, according to Reuters sources. (Reuters)
-- **A flood of debt.** Another record wave of borrowing could shake global markets in 2027. (Reuters)
-- **Luxury's bad year.** European luxury stocks have lost 375 billion dollars in value in 2026. (Reuters)
-- **Ikea data leak.** Ikea reported a cyberattack in which customers' personal data leaked. (15min, Delfi)
-- **New Claude models.** Anthropic launched its Claude 5.6 models, with tighter safeguards. (Reuters)
+- **Will Trump sign the chip bill?** Asked about the new export limits, the president said only, "We'll see." A Chinese industry group is already calling for countermeasures. (Reuters)
+- **Intel gains in China.** Reuters reports that Intel has won major AI chip commitments there as Nvidia struggles. (Reuters)
+- **Europe keeps climbing.** European shares rose for a fourth day, with carmakers making up for weaker tech stocks. (Reuters)
+- **Gold slips again.** It touched its lowest level in more than three weeks, as energy prices revived worries about inflation. (Reuters)
+- **Weaker signs from the US and UK.** American consumer confidence fell in December, and Britain's third-quarter growth was revised down. (Reuters)
+- **Money for Ukraine.** The EU transferred nearly 10 billion euros to Kyiv. The IMF is also providing 1.6 billion dollars, but warns about the country's debt. (Reuters)
+- **Santander must pay Andrea Orcel.** Spain's top court ordered the bank to pay the well-known banker 44 million dollars for breaking a contract. (Reuters)
+- **Big deals to continue.** Bankers expect very large takeovers to keep driving the merger boom into 2027. (Reuters)
+- **Shell sells a solar stake.** Its share of Silicon Ranch is going to Apollo for about 1.5 billion dollars. (Reuters)
+- **Apple security warning.** Apple says a software flaw was used in what it calls an "extremely sophisticated attack", so it's a good time to check for updates. (Reuters)
 
 ## Crypto
 
-- **SEC drops an old trading rule.** The US regulator scrapped a 20-year-old stock trading rule, which could make it easier for blockchain-based markets to compete with traditional exchanges. (CoinDesk)
-- **Bitmine stops buying ether.** Tom Lee says his company is done buying, after 76 weeks and about five percent of all ether. (CoinDesk)
-- **Dogecoin bridge hacked.** An attacker created a huge amount of fake Dogecoin, and the bridge lost about five million dollars. (CoinDesk)
-- **Getting ready for quantum computers.** Bitcoin developers proposed a way to keep quantum-resistant protection in reserve. The amount of bitcoin exposed to such attacks also fell by about 22 percent in a month. (CoinDesk)
-- **Ethereum pauses a penalty.** Developers will temporarily stop punishing validators for conflicting votes, after finding that an attacker could get more than 130 thousand innocent ones penalized at once. (CoinDesk)
-- **Korean stablecoin plan.** Kakao Pay is working with Coinbase on a stablecoin backed by the Korean won. (Reuters)
-- **Binance and Ukraine.** Binance calls Ukraine a key market, but won't confirm when it might launch a local exchange. (CoinDesk)
+- **Circle makes a deal.** The company behind the USDC stablecoin is spending 300 million dollars on Variational, betting on round-the-clock trading linked to stocks and oil. (CoinDesk)
+- **Binance's profit.** The crypto exchange reported a three billion dollar profit for 2025. (Reuters)
+- **BitGo wins in court.** Galaxy Digital has to pay 100 million dollars for walking away from a 1.2 billion dollar takeover in 2022. (CoinDesk)
+- **A fight over prediction markets.** The US derivatives regulator is suing California over the state's legal action against Kalshi. (CoinDesk)
+- **Bitmax gives up on bitcoin.** The Korean company plans to sell all its bitcoin, and its shares jumped 30 percent. (CoinDesk)
+- **A very patient investor.** An early Ethereum buyer who paid about 31 thousand dollars in 2014 has moved coins now worth 155 million. There's no sign of a sale yet. (CoinDesk)
+- **Ponzi scheme sites seized.** US authorities took down 48 web domains tied to a crypto scam. (CoinDesk)
 
-That's your digest for today. Have a good Tuesday.
+That's your digest for today. Have a good Wednesday.
