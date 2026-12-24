@@ -1,67 +1,65 @@
-# News Digest — Wednesday, December 23, 2026
+# News Digest — Thursday, December 24, 2026
 
-Good morning. Here's your news from the last 24 hours. One note: the BBC business feed still hasn't updated since November, so there's nothing from the BBC today.
+Good morning, and happy Christmas Eve. Here's your news from the last 24 hours. One note: the BBC business feed still hasn't updated since November, so there's nothing from the BBC today.
 
 ## Top 10
 
-1. **Lithuania has a budget for 2027.** Parliament passed it yesterday with 77 votes for, 30 against and 19 abstentions. The deficit is set at 3.9 percent of the economy, and defense gets a record 4.8 billion euros. (LRT, 15min)
+1. **Russia hits Ukraine hours before the Christmas truce.** Missiles and drones struck Kyiv and other big cities, killing at least 20 people. The ceasefire has now begun, and President Zelenskyy says Ukraine is ready to extend it past the holidays. (Reuters, LRT)
 
-2. **Russia strikes Ukraine just before a truce.** Missiles hit Kyiv, killing at least one person, and strikes on Zaporizhzhia killed at least six. The first of three short holiday ceasefires is due to begin late tonight. (Reuters, Al Jazeera)
+2. **The US and China extend their trade truce.** The deal that limits tariffs between them now runs for another six months, until July 10. (Reuters)
 
-3. **Hackers got into Lithuania's military email.** Defense Minister Robertas Kaunas confirmed a breach of email servers at the ministry and the armed forces. He says no classified information was compromised, but experts are still checking what was taken. (15min, Delfi)
+3. **But a fight over chips is still brewing.** Congress has passed tougher limits on AI chip exports, and Trump hinted he might veto them, warning of a large trade war. Reuters reports that China is considering wider limits on rare earth exports in response. (Reuters, Axios)
 
-4. **Wall Street's winning streak ends.** The S&P 500 and the Nasdaq fell after the US House passed tougher limits on chip exports. Nvidia dropped more than four percent, and S&P also cut its credit rating by one notch. (Reuters)
+4. **Lithuania's economy is set to slow.** The Bank of Lithuania cut its growth forecast for 2027 to 2.2 percent. It expects prices to rise 3.9 percent next year, after about 5 percent this year. (LRT, Delfi)
 
-5. **Clint Eastwood has died.** The Hollywood actor and Oscar-winning director was 96. (Reuters, Delfi)
+5. **Three oil tankers attacked near Iraq.** Drones targeted them off the port of Basra. Reports conflict on whether Iraq's oil exports stopped, and nobody has claimed the attack. (Reuters, Al Jazeera)
 
-6. **Tension with Iran pushes oil up.** Iran is promising revenge for an attack that killed Iranians in Iraq, and ships have been hit around the Gulf. Brent crude rose almost four percent, to about 94 dollars a barrel. (Reuters, Iran International)
+6. **Oil falls anyway.** Trump said he has no immediate plans for military action against Iran, and Brent crude slipped to around 90 dollars a barrel. (Reuters, Arab News)
 
-7. **New property limits for Russians and Belarusians.** Lithuania's parliament banned citizens of both countries from buying property near sites important to national security. (LRT)
+7. **US inflation stays stubborn.** Prices were up 3.8 percent in November from a year earlier. That keeps the Federal Reserve on track to raise interest rates, possibly as soon as January. (Reuters, Morningstar)
 
-8. **Lithuania approves an oil windfall tax.** The 36 percent tax on oil companies' excess profits will mostly affect Orlen, and the money will help pay for defense. (Bloomberg, LRT)
+8. **Lithuania protests to Russia.** The foreign ministry summoned Russia's representative after the latest strikes on Ukraine, which also damaged the Lithuanian embassy in Kyiv. (Delfi, TV3)
 
-9. **Serbia blast death toll reaches 20.** The explosion happened at an explosives factory near Belgrade on December 12. US intelligence reportedly suspects Russian involvement, which Moscow denies. (Reuters, UPI)
+9. **A court win for same-sex couples in Lithuania.** The Supreme Administrative Court said authorities can't refuse to register marriages performed abroad just because the spouses are the same sex. (LRT)
 
-10. **Bitcoin jumps.** It rose about six percent to around 48 thousand dollars, after Anthropic published research on upgrading Bitcoin's cryptography. (CoinDesk, Reuters)
+10. **The head of LRT may lose her job.** A member of the public broadcaster's council says it plans to dismiss Monika Garbačiauskaitė-Budrienė before New Year. The council's chairman disputes that, and a closed meeting is set for December 30. (15min, BNS)
 
 ## Lithuania
 
-- **More money for officers and culture.** Parliament added about 35 million euros for officers' pay, though it took two votes to get it through. Culture got an extra 8.5 million, against the government's wishes. (LRT, 15min)
-- **A sharp word from the prime minister.** Prime Minister Sinkevičius welcomed the budget, but said that all he saw from the opposition was, in his words, "a middle finger". (15min, Delfi)
-- **Gražulis found guilty.** The Supreme Court restored the conviction of MEP Petras Gražulis for publicly demeaning LGBTQ people. That overturns his earlier acquittal and brings back a 10 thousand euro fine. (LRT, Delfi)
-- **China ties may shift soon.** President Nausėda says any change in relations with China should come in the next few months. Taiwan, meanwhile, is urging Vilnius to move ahead on a double taxation agreement. (LRT, Focus Taiwan)
-- **Hundreds of new armored vehicles.** Lithuania has joined a Finnish-led program and plans to buy 936 Patria vehicles. (The Defense Post)
-- **Arrests over smuggling balloons.** Three people were detained in Vilnius, suspected of using weather balloons to bring in cigarettes from Belarus. (REFORM.news)
-- **A Soviet flag on the border.** Russians raised one on the Kaliningrad side, and locals in Lithuania answered with Ukrainian flags. (LRT)
-- **Tougher on shoplifting.** Parliament approved stricter penalties for people who repeatedly commit small thefts from shops. (LRT, 15min)
-- **Pricier soft drinks.** The tax on lemonades and similar drinks is going up to almost double. (LRT)
-- **New forecasts today.** The Bank of Lithuania is due to present its latest outlook for the economy. (15min)
-- **Closing the income gap.** Lithuania's economic output per person reached 87 percent of the EU average in 2025. (LRT)
-- **Farewell to Kristina Brazauskienė.** Family, friends and politicians gathered in Vilnius to say goodbye to the widow of former President Algirdas Brazauskas. (LRT, Delfi)
-- **Athletes of the year.** Swimmer Tomas Navikonis was named sportsman of the year, ending the run of discus thrower Mykolas Alekna. (Delfi, LRT)
-- **No white Christmas in sight.** Mild weather and rain are set to continue into the holidays. (15min)
+- **A written stand against the war.** From January, Russians and Belarusians will have to sign a declaration condemning the war in Ukraine before taking part in public events. Parliament backed the rule with no votes against. (LRT, Ukrainska Pravda)
+- **More on the military email breach.** The hack of defense ministry and armed forces servers has been linked to a flaw in Microsoft software. (LRT)
+- **Lukashenko reaches out.** The Belarusian leader is trying to mend ties with Lithuania, with fertilizers, grain and political prisoners all in play. Analysts doubt he's ready to give up much. (LRT)
+- **A trial draws world attention.** Kamisha Menns, a Jamaican-born woman living in Lithuania, is on trial for inciting hatred after a dispute at a Vilnius ski park. She says she was the one mistreated, the resort denies racism, and Rihanna has shared her story. (LRT, Delfi)
+- **Foreign investment drops.** About 1.4 billion euros came in during the third quarter, roughly a quarter less than a year earlier. (LRT)
+- **Budget income is up.** National budget revenue grew 9 percent this year, to 19.9 billion euros. (LRT)
+- **More pension withdrawals ahead.** Central bank chief Gediminas Šimkus expects another wave of people leaving the second-tier pension system next year. (LRT)
+- **Fewer bankruptcies.** The number is down 7 percent from last year, according to Creditreform. (LRT)
+- **Money for artificial intelligence.** Lithuania is putting 65 million euros into a national AI facility. (W.Media)
+- **Hospital chief under pressure.** The health ministry wants to remove Audrius Šimaitis as head of Klaipėda University Hospital, which is deep in debt. (15min, Delfi)
+- **A flu death.** A patient under 50, with no chronic illness, has died of the flu. (Delfi)
+- **The holiday weather.** Expect grey skies, with no sunshine for Christmas Eve. (Delfi, 15min)
 
 ## Markets & Economy
 
-- **Will Trump sign the chip bill?** Asked about the new export limits, the president said only, "We'll see." A Chinese industry group is already calling for countermeasures. (Reuters)
-- **Intel gains in China.** Reuters reports that Intel has won major AI chip commitments there as Nvidia struggles. (Reuters)
-- **Europe keeps climbing.** European shares rose for a fourth day, with carmakers making up for weaker tech stocks. (Reuters)
-- **Gold slips again.** It touched its lowest level in more than three weeks, as energy prices revived worries about inflation. (Reuters)
-- **Weaker signs from the US and UK.** American consumer confidence fell in December, and Britain's third-quarter growth was revised down. (Reuters)
-- **Money for Ukraine.** The EU transferred nearly 10 billion euros to Kyiv. The IMF is also providing 1.6 billion dollars, but warns about the country's debt. (Reuters)
-- **Santander must pay Andrea Orcel.** Spain's top court ordered the bank to pay the well-known banker 44 million dollars for breaking a contract. (Reuters)
-- **Big deals to continue.** Bankers expect very large takeovers to keep driving the merger boom into 2027. (Reuters)
-- **Shell sells a solar stake.** Its share of Silicon Ranch is going to Apollo for about 1.5 billion dollars. (Reuters)
-- **Apple security warning.** Apple says a software flaw was used in what it calls an "extremely sophisticated attack", so it's a good time to check for updates. (Reuters)
+- **Wall Street bounces back.** The S&P 500 rose 0.8 percent and the Nasdaq 1.1 percent. Nvidia gained more than four percent, making up for the previous day's drop. (Reuters, Yahoo Finance)
+- **Europe rises again.** Defense companies led European shares higher, and banks lifted the UK market. (Reuters)
+- **Gold near a one-month low.** The prospect of higher US interest rates is weighing on it. (Reuters)
+- **US economy still strong, housing less so.** Third-quarter growth was confirmed at 4.3 percent, but new home sales fell to their lowest in more than four years. (Reuters)
+- **A final offer for Imperial Brands.** Altria and Japan Tobacco raised their joint bid for the British tobacco company to about 38 billion dollars. (Reuters)
+- **Toyota and Nissan are talking.** A source says the two carmakers may work together on engines. Toyota also plans to build 10 million vehicles in 2027. (Reuters)
+- **SK Hynix spends big.** The Korean chipmaker will invest 10 billion dollars in AI and semiconductors. (Reuters)
+- **Russia's oil income shrinks.** Its oil and gas revenue is heading for a six-year low, even though prices have surged. (Reuters)
+- **Gucci's owner struggles.** Shares in Kering touched their lowest level in 10 years. (Reuters)
+- **Trump signs a farm bill.** It's the first one since 2018, and it comes as American farmers struggle with high costs. (Reuters)
 
 ## Crypto
 
-- **Circle makes a deal.** The company behind the USDC stablecoin is spending 300 million dollars on Variational, betting on round-the-clock trading linked to stocks and oil. (CoinDesk)
-- **Binance's profit.** The crypto exchange reported a three billion dollar profit for 2025. (Reuters)
-- **BitGo wins in court.** Galaxy Digital has to pay 100 million dollars for walking away from a 1.2 billion dollar takeover in 2022. (CoinDesk)
-- **A fight over prediction markets.** The US derivatives regulator is suing California over the state's legal action against Kalshi. (CoinDesk)
-- **Bitmax gives up on bitcoin.** The Korean company plans to sell all its bitcoin, and its shares jumped 30 percent. (CoinDesk)
-- **A very patient investor.** An early Ethereum buyer who paid about 31 thousand dollars in 2014 has moved coins now worth 155 million. There's no sign of a sale yet. (CoinDesk)
-- **Ponzi scheme sites seized.** US authorities took down 48 web domains tied to a crypto scam. (CoinDesk)
+- **Bitcoin gives back some gains.** It slipped to around 47 thousand dollars after the US inflation report. (CoinDesk)
+- **Traders stay nervous.** Many are holding protection against a fall as far as 35 thousand dollars, with 10.6 billion dollars in options about to expire. (CoinDesk)
+- **Bitcoin's quantum defenses have gaps.** A review by Anthropic's Claude found that wallets could sidestep the proposed protection. It also warned that one badly designed change could make blocks take ten times longer to check. (CoinDesk)
+- **Ethereum prepares for quantum computers too.** Developers agreed on a plan that would give the final say on transactions to a group of up to about six thousand large validators. (CoinDesk)
+- **XRP slides.** It has lost 19 percent in a month and now trades at about 75 cents. (CoinDesk)
+- **Zcash stands out.** It beat bitcoin in the latest bounce, but new bets on it could make its price swings rougher. (CoinDesk)
+- **Less crypto for sanctioned groups.** Flows to them fell by about a third this year, to nearly 60 billion dollars, according to TRM Labs. (The Block)
 
-That's your digest for today. Have a good Wednesday.
+That's your digest for today. Have a peaceful Christmas Eve.
