@@ -1,66 +1,68 @@
-# News Digest — Tuesday, December 29, 2026
+# News Digest — Wednesday, December 30, 2026
 
-Good morning. Here's your news from the last 24 hours. Two notes: the BBC business feed still hasn't updated since November, so there's nothing from it today. CoinDesk's feed also refused our requests, so the crypto news comes from web searches. Many of today's stories are based on headlines and search summaries, not the full articles.
+Good morning. Here's your news from the last 24 hours. Two notes: the BBC business feed still hasn't updated since mid-November, so there's nothing from it today. And many of these stories are based on headlines and search summaries, not the full articles.
 
 ## Top 10
 
-1. **The United States strikes Cuba.** American forces hit military sites in Havana on Monday, and President Trump says the goal was to destroy Cuba's drone and missile program. Cuba's president says one person was wounded, and Cuba is breaking off diplomatic relations with Washington. (Reuters, ABC News, LRT)
+1. **The Cuba strike lands at the United Nations.** The Security Council held an emergency meeting on Tuesday. Most members criticized the American attack on Havana, but the council took no action. Washington says it was protecting the homeland, while Britain says it can't support the strike. (NPR, AP, ABC News)
 
-2. **Trump says he may not be finished.** He says Secretary of State Marco Rubio will talk with Cuba's leaders, and that more could follow if those talks go badly. The European Union is urging calm, France calls the strikes a violation of international law, and Cuba wants an emergency UN Security Council meeting. (NPR, Reuters, 15min)
+2. **Washington and Havana are still talking.** President Trump says Secretary of State Marco Rubio is having very good talks with Cuban leaders. Meanwhile, Cuba has detained several opposition figures, and airlines have suspended flights. (Al Jazeera, 15min, Reuters)
 
-3. **Lithuania's prime minister hints at tax changes.** Mindaugas Sinkevičius says some tax breaks could go this spring, but he promises no big shock and won't yet say which ones. (15min, TV3)
+3. **Lithuania's head of VIP security is suspended.** Prime Minister Mindaugas Sinkevičius has removed Rymantas Mockevičius from his duties while State Security reviews his clearance. Anti-corruption investigators have a separate case open. Paulius Nemira is in charge for now. (15min, LRT)
 
-4. **Two tankers hit near the Strait of Hormuz.** Unknown projectiles struck the ships off Oman on Monday, and one crew member was hurt. Iran says it won't talk to Washington until sanctions are lifted and the naval blockade ends. (Reuters, Arab News)
+4. **Five people held in a Russia sanctions case.** Lithuanian investigators suspect three Russians and two Lithuanians of helping Russia act against Lithuania and dodging sanctions, reportedly to supply its military. Officers seized more than 100,000 euros in cash, plus gold. (LRT, Reuters)
 
-5. **Ukraine still expects a massive Russian attack.** President Zelenskyy says Moscow is preparing new strikes on infrastructure. Russian drones killed one person in Kyiv and six elsewhere, and Russia's foreign minister again ruled out a permanent ceasefire. (Reuters)
+5. **Decision day at Lithuania's public broadcaster.** The LRT council is due to consider firing director general Monika Garbačiauskaitė-Budrienė today. The ethics commission's office says three council members should sit out the vote, and she says she'd fight a dismissal in court. (LRT, 15min, TV3)
 
-6. **The fight over Lithuania's public broadcaster heats up.** LRT staff want council chairman Mindaugas Jurkynas to resign and to cancel Wednesday's meeting on firing director general Monika Garbačiauskaitė-Budrienė. She refuses to leave by mutual agreement. (LRT, 15min)
+6. **A big prisoner swap in the war in Ukraine.** Russia and Ukraine are due to exchange 1,400 prisoners in total, today and tomorrow. But the attacks go on: at least five people were killed in the Zaporizhzhia region, and buildings were hit in Kyiv overnight. (Reuters, ABC News)
 
-7. **New limits on AI chips for China.** Trump says he'll let a bill restricting sales of advanced chips become law without signing it. China is promising countermeasures. (Reuters)
+7. **A rare apology from Putin.** Finland's president says Vladimir Putin apologized for a Russian cruise missile that entered Finnish airspace last week, blaming a technical fault. Finland will consult its allies on what to do next. (CBC, Stars and Stripes, Delfi)
 
-8. **Serbia's student movement wins the presidency.** Chemistry professor Radomir Saicic took about 85 percent of the vote in preliminary results. Turnout was only about a third, and the main opposition party didn't run. (Reuters, France 24)
+8. **The conflict around Saudi Arabia is heating up.** Yemen's Houthis say they attacked Saudi energy sites and an airport, but the Saudis haven't confirmed that. The Houthis also say a Saudi airstrike killed 37 people in the port of Mocha. (Reuters, Daily Sabah)
 
-9. **America's trade gap in goods hits a record.** It reached almost 163 billion dollars in November, driven by a surge in imports of AI equipment. (Reuters)
+9. **Borrowing costs are climbing.** The US ten-year yield hit about 5.1 percent on Tuesday. It's on track to finish a year above 5 percent for the first time since 2001. (CoinDesk, Reuters)
 
-10. **Mt. Gox bitcoin is on the move.** Wallets tied to the collapsed exchange moved about 1.7 billion dollars' worth of coins, the first transfer since June. Nobody has explained why, and there's no sign of a sale so far. (CoinDesk, The Block, Decrypt)
+10. **A judge blocks a new kind of stock bet.** A federal court in New York has paused US approval of so-called perpetual contracts on single stocks at Kalshi, Coinbase and Bitnomial. The judge said the regulator had probably overstepped its authority. (Reuters, CoinDesk)
 
 ## Lithuania
 
-- **Talking to Russia, eventually.** The prime minister says that if negotiations bring results, Europe will sooner or later have to talk with Moscow. (LRT)
-- **Pushing for Rail Baltica money.** Lithuania is preparing to press European leaders to protect funding for the railway as the next EU budget gets squeezed. (Politico, upday)
-- **China and Taiwan.** President Nausėda says talks on normalizing relations are continuing with both. (Delfi)
-- **A home-made attack drone.** Lithuanian company AForce has tested a drone modeled on the Iranian Shahed. It claims a range of up to 1,500 kilometers, but the tests so far were short launch flights. (Defence Blog, Militarnyi)
-- **Girteka closes a truck service center.** The transport group is shutting its workshop in Šiauliai, which affects 123 workers. It says it's offering them other jobs. (LRT, Delfi)
-- **Gas will cost less than planned, but more than now.** Ignitis wants to trim its January price by 6 cents per cubic meter. For the smallest users that would mean 1.23 euros, still well above the current 93 cents. (LRT, Ignitis)
-- **Cheaper wholesale electricity.** The average market price fell 37 percent over the holiday week. (LRT)
-- **Prices are rising faster, but food is a bright spot.** Inflation has been speeding up on expensive energy, while the basic food basket is getting cheaper. (Delfi)
-- **A wider Vilnius to Kaunas highway.** The transport ministry is planning six lanes, at a cost of up to one billion euros. Building wouldn't start until 2032 or 2033. (LRT)
-- **Who pays best?** Apple's Lithuanian company had the highest average salary in November, at 18,800 euros. That covers just 16 people. (15min)
-- **More health insurance for the self-employed.** Minimum monthly health contributions rise in January, so remember to change your payment amount. (Delfi)
-- **NATO jets scrambled.** Fighters took off three times to identify Russian aircraft. (LRT, 15min)
-- **Double killing in the Molėtai district.** A man is accused of stabbing two people to death, reportedly his mother and stepfather, and wounding his sister. Prosecutors say he doesn't deny it. (LRT, 15min)
-- **New flights to Geneva.** Direct flights from Vilnius start in January. (LRT, Delfi)
-- **Today in Vilnius.** The Constitutional Court is due to rule on parliament's refusal to give Jehovah's Witnesses state recognition. The president is also meeting Linas Kukuraitis about hospital funding and shorter queues. (15min)
-- **Weather.** Forecasters are warning of strong winds. Expect mild, wet days with rain and some sleet through the end of the year. (Delfi, LRT)
+- **A state defense holding company.** The government is due to discuss the plan today. It would put about 200 million euros of state and private money into military and dual-use production over three years. (15min)
+- **Small-drone defense moves ahead.** The defense ministry has signed three contracts for the first stage of a national system. The winners are IT Logika, Blue Bridge MPS and the Baltic Institute of Advanced Technology. (LRT, 15min)
+- **A win for Jehovah's Witnesses.** The Constitutional Court ruled that parliament's refusal to give them state recognition was unconstitutional. (LRT)
+- **Another price shock in January?** An economist is warning that Lithuania faces one. Alcohol and tobacco are also set to get more expensive after New Year. (LRT, Delfi)
+- **Taxes are still a mystery.** The president's office says he hasn't been told about any possible government decisions on taxes. (LRT)
+- **More stable money for regional hospitals.** The president signed a law that gives hospitals a basic level of funding from 2027, not just payment for each service. (Alkas, Delfi)
+- **Trouble at the Klaipėda University Hospital.** Health Minister Linas Kukuraitis says the only answer to its financial problems is new management. The hospital's head says he isn't stepping down. (LRT, Delfi)
+- **Akola leaves Belarus.** The farming and food group has sold its last stake in a loss-making Belarusian company for a symbolic two euros. It says the deal has no real financial impact. (LRT, Akola)
+- **Ryanair drops a Vilnius route.** Flights between Vilnius and Oslo's Gardermoen airport end in March. The airline blames higher airport charges in Norway. (Delfi, Gazette)
+- **Paysera loses in court.** The payments company has been told to pay Lithuanian Post a penalty of at least 40,000 euros. (LRT)
+- **A suspected murder in Panevėžys.** Police are investigating the death of Artūras Ruzas, the 45-year-old head of the company Skonio Klasika. A suspect shot himself as officers tried to detain him, and he's in critical condition. (Delfi, 15min, LRT)
+- **Farewell to a partisan.** Jonas Kadžionis, the resistance fighter known as Bėda, has died. (Delfi, 15min)
+- **New Year's Eve in Vilnius.** Expect some street closures, and free public transport during the night. (LRT)
+- **On the road.** The highway between Vilnius and Klaipėda is due to close temporarily near Ariogala for repairs, so check before you travel. (LRT, Delfi)
+- **Weather.** The last days of the year look windy, with gusts of up to 17 meters per second. Some snow clouds are on the way too. (Delfi)
 
 ## Markets & Economy
 
-- **Wall Street slips, but only a little.** The S&P 500 lost 0.2 percent on Monday, and the Nasdaq fell 0.4 percent. Investors seem to be betting that the Cuba conflict stays contained. (Reuters)
-- **Asia is calmer.** Shares rose early on Tuesday, with Japan's Nikkei up 0.8 percent. (Reuters)
-- **Oil is around 90 dollars.** Brent closed slightly lower on Monday at 90 dollars and 15 cents, then oil edged up this morning because of the tanker attacks. (CNBC, Reuters)
-- **Gold and the dollar.** Gold is a touch higher, at around 3,600 dollars an ounce. The dollar is strong as people look for safety. (Reuters)
-- **America's emergency oil is running low.** The strategic reserve has dropped to about 256 million barrels, the lowest on record. (Reuters)
-- **A Chinese chipmaker gets a break.** The Pentagon is removing memory maker CXMT from its list of Chinese military companies. Shares of rival Micron fell. (Reuters, Seeking Alpha)
-- **Vodafone was hacked.** The telecom company says it was hit by a cyberattack before Christmas. (Reuters)
-- **Lufthansa's labor trouble continues.** Cabin crew have rejected a proposed deal, according to their union. (Reuters)
-- **Coming up.** The minutes of the Federal Reserve's last meeting are due on Wednesday. (Reuters)
+- **Wall Street slips again.** The S&P 500 lost 0.3 percent on Tuesday and the Nasdaq fell 0.6 percent, as big technology shares pulled back. (AP)
+- **Europe holds up better.** The main European index closed flat, but that still stretched its longest winning streak in 19 months. (Reuters)
+- **Asia is lower this morning.** South Korea's market was down more than 1 percent in early trading, and Japan's slipped slightly. Alphabet shares also fell after Google said a hacker had stolen code from two of its Gemini AI models. (Reuters)
+- **Fed minutes come out tonight.** They cover the December meeting, when the US central bank raised rates by a quarter point. Markets expect at least two more increases next year. (Reuters, Benzinga)
+- **The dollar is strong and gold is weak.** The dollar is close to a 22-month high, while gold is near its lowest in more than a month. (Reuters)
+- **Oil dips below 90 dollars.** Brent settled at 89 dollars and 37 cents, even after new tanker attacks near Hormuz and off Iraq. (The Nation, Reuters)
+- **European gas gets cheaper.** Prices fell noticeably on Tuesday. (LRT, Delfi)
+- **Russian oil is under 50 dollars a barrel.** And Russian liquefied gas is flooding into Europe before an import ban takes effect. (Delfi)
+- **China is buying American soybeans.** It's close to its target of 25 million tons. (Reuters)
+- **Hyundai and Kia settle.** They'll pay 80 million dollars to a group of US states over engine fires. (Reuters)
 
 ## Crypto
 
-- **Bitcoin slides back.** It traded between about 48 and 49 thousand dollars on Monday, after briefly topping 50 thousand over Christmas. The Cuba strikes and the chip limits both hurt the mood. (CoinDesk, Fortune)
-- **Investors are nervous.** A popular sentiment index is at 13 out of 100, which counts as extreme fear. Investors have pulled a net 1.7 billion dollars from US bitcoin funds this month. (Gate)
-- **Suspicious bets on Cuba?** A report says wagers on US strikes were placed on the prediction site Polymarket before they happened. (Reuters)
-- **Mining gets a bit easier.** Bitcoin's mining difficulty dropped by almost 6 percent on Sunday. (Mempool)
-- **Big buyers take different paths.** Strive bought another 94 bitcoin, while Strategy paused its purchases. (The Crypto Basic)
+- **Bitcoin gives up its bounce.** It climbed above 49,000 dollars early on Tuesday, then slipped back to around 48,000. Ether was down about 2.5 percent. (CoinDesk, Benzinga)
+- **A warning sign for bitcoin.** The stablecoin Tether has held more than 9 percent of the whole crypto market for 27 days in a row. That suggests investors are staying cautious. (CoinDesk)
+- **North Korea's huge crypto theft.** South Korea says the North stole virtual assets worth 6.9 billion dollars in 2026. (Reuters)
+- **Kazakhstan saves its own bitcoin.** The state has started adding locally mined coins to its reserve. Miners get long-term electricity deals and hand over 10 percent of what's left after power costs. (CoinDesk)
+- **India isn't ready.** A parliamentary panel says the country isn't prepared to regulate cryptocurrencies yet. (Reuters)
+- **Watch out for fake downloads.** A crypto-mining scam network is now using fake sites to steal logins for the AI coding tools Claude Code and Cursor. (CoinDesk)
+- **Zcash plans an upgrade.** Developers want to protect private payments from future quantum computers, and they're aiming for January. (CoinDesk)
 
-That's your news for today. Have a good Tuesday.
+That's your news for today. Have a good Wednesday.
