@@ -1,71 +1,67 @@
-# News Digest — Thursday, December 31, 2026
+# News Digest — Friday, January 1, 2027
 
-Good morning, and happy New Year's Eve. Here's your news from the last 24 hours. Two notes: the BBC business feed came through empty today, so there's nothing from it. And many of these stories are based on headlines and search summaries, not the full articles.
+Good morning, and happy New Year. Here's your news from the last 24 hours. Two notes: the BBC business feed is stuck on stories from mid-November, so there's nothing from it. And many of these stories are based on headlines and search summaries, not the full articles.
 
 ## Top 10
 
-1. **Lithuania's public broadcaster fires its boss.** The LRT council voted on Wednesday to dismiss director general Monika Garbačiauskaitė-Budrienė, citing a lack of confidence. Eight of the 12 members backed it, and the other four didn't take part. She's going to court, and Rūta Putnikienė is in charge for now. (LRT, Reuters, 15min)
+1. **Lithuania now leads the EU Council.** It took over the rotating presidency from Ireland today, and holds it for six months. Defense, support for Ukraine and EU enlargement are at the top of the agenda. (15min, LRT, Anadolu)
 
-2. **A New Year truce begins in Ukraine.** The ceasefire started overnight and is meant to last through January 2. Another 700 prisoners from each side are due to be swapped today. (15min, Axios, ABC News)
+2. **Hackers break into two Lithuanian state systems.** About 5,550 personal accounts were accessed at Sodra, the social insurance fund, and some data leaked. Then, on Thursday, the E-Government Gateway was breached too, and names, contact details and personal codes may have been reached. (LRT, 15min, Respublika)
 
-3. **Trump and Putin talk again.** They spoke by phone on Wednesday about the truce, the prisoner swap and Cuba. The Kremlin says Washington is working on a new round of peace talks in January. (Reuters, The Moscow Times)
+3. **Trump weighs new strikes on Iran.** He's reported to be considering fresh attacks, just days after the American strikes on Cuba. Oil jumped about 7 percent on Thursday. (Reuters, LRT, CoinDesk)
 
-4. **Deadly attacks came right before the truce.** Zelenskiy said Russia launched around 55 missiles and 350 drones at Ukraine. In Russia's Kursk region, the governor says a Ukrainian drone attack killed 18 people. (Reuters)
+4. **The Ukraine truce is shaky, but mostly holding.** Each side accuses the other of violations. In Kharkiv, the mayor says a Russian drone hit a car and killed a child. Still, the prisoner swap went ahead. (Reuters, France 24, Euromaidan Press)
 
-5. **Lithuania takes over the EU presidency.** It starts tomorrow, January 1, when Ireland hands over the role. Foreign Minister Kęstutis Budrys says Ukraine will stay at the center of the agenda. (The Journal, Lithuanian Foreign Ministry)
+5. **Zelenskiy dismisses Zaluzhnyi.** The former top commander is out as ambassador to Britain, after asking to leave the post earlier in December. He's seen as a possible political rival to the president. (Reuters, Liga)
 
-6. **Cuba says it won't kneel.** President Miguel Díaz-Canel rejected American pressure after the strike on Havana. Trump says there are good talks, but Cuba denies negotiating. Some flights are returning. (ABC News, CNN, Reuters)
+6. **One of the Lithuanian women held in Iran is coming home.** Prime Minister Mindaugas Sinkevičius announced it on Thursday. Talks continue to free the second woman. (LRT, Delfi)
 
-7. **Houthi attacks reach toward Riyadh.** Saudi Arabia says it shot down a missile heading for the capital region. The Houthis say they attacked four Saudi sites, and a tanker was hit at an Aramco refinery. (Reuters, The National)
+7. **Wall Street ends the year on a low note.** American shares fell for a fourth day in a row. Even so, the S&P 500 finished 2026 up about 6 percent. (Reuters, TechFlow)
 
-8. **The Fed is leaning toward more rate hikes.** Minutes from the December meeting show that almost all participants think further increases would be appropriate. They're also more worried about inflation. (Reuters, CoinDesk)
+8. **Danger grows for shipping in the Middle East.** Iran says seven tankers caught fire after hitting naval mines in the Strait of Hormuz. The Saudi-led coalition says the Houthis are now laying mines in the southern Red Sea. (Reuters)
 
-9. **A new American tariff on copper.** Trump has put a 15 percent duty on refined copper imports, starting tomorrow. It's set to rise to 30 percent a year later. (Reuters)
+9. **Europe shuts the door on Russian liquefied gas.** The EU is banning imports of it, and Moscow calls that "energy suicide". (15min)
 
-10. **Cyberattacks are hitting banks and companies.** France's prime minister says the wave is unprecedented. Belgian and Dutch banks are still limiting some services, and the Australian retailer Woolworths says it lost 647 million dollars in sales. (Reuters)
+10. **Xi strikes a softer tone on Taiwan.** In his New Year message, China's leader called for peaceful ties, after remarks by Trump stirred concern. Xi also expects China's economy to have grown by about 4.6 percent in 2026. (Reuters)
 
 ## Lithuania
 
-- **Reaction to the LRT firing.** The European Broadcasting Union says it's concerned. Liberal leader Viktorija Čmilytė-Nielsen says the decision has damaged trust in the broadcaster, and staff protested before the meeting. (LRT)
-- **The 2027 budget is signed.** President Gitanas Nausėda approved a plan with 22.2 billion euros in revenue and 27.9 billion in spending. The deficit is forecast at 3.9 percent of GDP. (LRT)
-- **Gas gets more expensive tomorrow.** Household prices go up by 32 to 38 percent. If you use gas at home, declare your meter reading by the end of today. (Expro, Regionų žinios, Kaipkada)
-- **The defense holding company moves ahead.** The government has backed the idea in principle. The company would invest about 200 million euros over three years in military and dual-use production. (LRT)
-- **Sea drones for the Baltic.** Lithuania plans to buy a trial batch of ten Magura naval drones, a type developed in Ukraine. (LRT, TV3)
-- **Polish air defense arrives early.** The first Piorun systems have reached Lithuania ahead of schedule. The contract is worth more than 120 million euros. (TVP World, 15min)
-- **More on the VIP security case.** Saulius Skvernelis denies that the suspension of security chief Rymantas Mockevičius has anything to do with him. He calls the claims absurd. (LRT)
-- **Two Lithuanian women held in Iran.** Budrys has discussed their case by phone with Iran's foreign minister. The ministry says it's taking all possible diplomatic steps, but it won't share details. (LRT, Anadolu)
-- **A Russian diplomat is summoned again.** It's the 39th time this year. This time it's over attacks on Ukraine during the Christmas truce. (AzerNews, Demócrata)
-- **No Vienna concert on LRT.** The broadcaster won't show the New Year's concert, because a Russian conductor is leading it. Latvia, Estonia and Ukraine aren't showing it either. (LRT, Eurovoix)
-- **Big layoffs in Šiauliai.** Mireli, the truck repair company owned by Girteka, plans to cut 85 percent of its staff. That's 123 people. (LRT, 15min)
-- **Tech jobs go too.** Devbridge is laying off almost a tenth of its workers as it's merged into Cognizant. The games developer MA Lithuania is closing and letting everyone go. (LRT)
-- **A data leak at Makalius.** The travel agency was hit by a cyberattack, and customer data got out. If you've booked with them, watch for suspicious messages. (LRT)
-- **SEB had problems on Wednesday.** Customers complained that they couldn't log in. (Delfi, 15min)
-- **An expenses case is dropped.** The pre-trial investigation into Margelis, part of the so-called "receipts" affair, has been ended. (LRT)
-- **State property sales jump.** Turto bankas sold real estate worth 47 million euros this year, 64 percent more than last year. (LRT)
-- **Tonight's weather.** Expect rain for the New Year, with a warning out for the coast. (Delfi, 15min)
+- **What the hacks mean for you.** Sodra says it'll contact the people affected individually. The agency behind the E-Government Gateway says you don't need to do anything, and that the data can't be used to get into bank accounts. It's still wise to be careful with unexpected calls and messages. (LRT, Respublika)
+- **Pressure on Sodra's boss.** Social Security Minister Inga Ruginienė called the leak intolerable, and has summoned the head of the fund to explain. (15min, Respublika)
+- **Other agencies take precautions.** The Centre of Registers suspended some access, and the Geological Survey shut down its information systems after a cyber incident. Banks are tightening their defenses as well. (15min, LRT)
+- **The fired LRT chief goes to court.** Monika Garbačiauskaitė-Budrienė has filed her challenge. Reporters Without Borders condemned the dismissal, and LRT journalists are considering new protests. (15min, LRT)
+- **Tax changes are coming.** The prime minister says his plan to bring the deficit under control will include both tax changes and spending cuts. It's expected in the spring. (LRT, Mezha)
+- **Doubts over Palantir.** Sinkevičius is still hesitant about a proposed 200 million euro purchase of the American company's AI software. (LRT)
+- **Diesel gets more expensive.** Fuel duty went up today, and the increase could add up to 9 cents a liter. The prime minister wants to freeze the carbon part of the duty from February. (LRT, Kaipkada)
+- **New rules on the road.** From today, the limit can go up to 140 kilometers an hour on modernized motorway stretches, but only when the electronic signs say so. Cyclists and scooter riders also get new rules on overtaking each other. (TV3, 15min)
+- **Cheap train tickets end.** The 50 percent discount has expired, after 1.3 million passengers used it. (LRT)
+- **Easier access to shelters.** The rules for opening them are changing, so it should be simpler to get in. (LRT)
+- **Money for the defense industry.** Lithuania has approved an investment plan worth about 212 million dollars. (Army Technology)
+- **Closer ties with Israel.** Sinkevičius told Israel's prime minister that he wants stronger defense and economic links. (LRT, 15min)
+- **The housing boom cools.** Experts say the excitement in the property market is fading as the new year begins. (15min)
+- **A weaker year for Vilniaus baldai.** The furniture maker's profit was hit by energy costs, a bigger team and new products. (15min)
+- **Snow is on the way.** Forecasters expect heavy snow this weekend, so take care if you're driving. (Delfi)
 
 ## Markets & Economy
 
-- **Wall Street falls for a third day.** The S&P 500 and the Nasdaq each lost about 0.8 percent on Wednesday, and the Dow dropped about 1 percent. Worries about AI and higher rates weighed on shares. Today is the last trading day of the year. (CNBC, Reuters)
-- **Asia finishes a strong year.** Japan's Nikkei rose half a percent on its final day, and is up about 21 percent for 2026. South Korea's Kospi slipped just over 1 percent, but still gained almost 23 percent this year. (Longbridge, MLQ)
-- **European shares look strong.** On Wednesday they were on course for their best month since April. (Reuters)
-- **Oil swings back up.** Prices fell about 3 percent on Wednesday as American stockpiles grew. This morning, Brent is up more than 2 percent, at around 86 dollars, after the Houthi attacks. (Reuters)
-- **Gold is at a five-week low.** The strong dollar and the prospect of higher rates are holding it down. (Reuters)
-- **Snap settles.** It'll pay up to 500 million dollars and overhaul its platform to settle US claims about teen addiction. (Reuters)
-- **SK Hynix goes shopping.** The South Korean chipmaker is buying 6.9 billion dollars' worth of equipment from ASML. (Reuters)
-- **A record deal in India.** Japan's SMBC plans to invest up to 5.7 billion dollars in Yes Bank. (Reuters)
-- **British house prices fall.** It's their first annual drop since 2024, according to the lender Nationwide. (Reuters)
-- **Hungary and the euro.** The finance minister says a timetable for joining will be set in 2027. (Reuters)
+- **Bonds take a beating.** The yield on 10-year American government debt ended the year at its highest year-end level since 1999. Traders now expect three Fed rate hikes by June. (TechFlow, Reuters)
+- **The dollar shines.** It had its best year in a decade. China's yuan was also heading for its strongest year since 2020. (Reuters)
+- **Oil wins, precious metals lose.** Oil was the top gainer among commodities in 2026, while precious metals took a beating. Prices are expected to ease in 2027 as supply grows. (Reuters)
+- **Europe has another good year.** European shares rose for a fourth year running. London's FTSE 100 gained more than 10 percent, and is on its longest winning streak in 37 years. (Reuters)
+- **India's long run ends.** Its shares posted their first annual loss since 2015, hurt by the Iran war and money leaving the country. (Reuters)
+- **South Korea rides the AI boom.** Its exports had their best year in more than half a century. (Reuters)
+- **Copper jumps on the new tariff.** The 15 percent American duty on refined copper pushed up both the metal and mining shares. (Reuters)
+- **A big recall in China.** BMW, Toyota and Mercedes-Benz are set to recall more than 900,000 vehicles over safety risks. (Reuters)
+- **More cyber trouble.** France has suspended its ID agency's online services until Monday after a data breach. The Italian fashion house Brunello Cucinelli says its data was stolen, and that it's received a demand for payment. (Reuters)
+- **A reprieve at the US consumer watchdog.** The new head of the Consumer Financial Protection Bureau has scrapped a plan to cut staff. (Reuters)
 
 ## Crypto
 
-- **Bitcoin jumps above 51,000 dollars.** It rose more than 5 percent overnight, as traders betting against it were forced to buy back in. It's still down more than 40 percent this year. (FX Leaders, Cryptoticker)
-- **Coinbase explains its hack.** It says a bug in Solana deposits led to the theft of 87.5 million dollars of company money. Customer funds weren't touched. (CoinDesk)
-- **European users, check your account.** Exchanges including Bitvavo and Bybit EU may block trading or withdrawals if you haven't given them your tax details. (CoinDesk)
-- **South Korea blocks a giant deal.** Regulators stopped Naver's 11.3 billion dollar takeover of the company behind the Upbit exchange. (CoinDesk, Reuters)
-- **India investigates CoinSwitch.** The exchange is named in a five billion dollar probe into possible breaches of foreign exchange rules. (CoinDesk)
-- **Another hack, and a promise.** The founder of Bittensor says he'll repay users after a reported 36 million dollar theft. (CoinDesk)
-- **21Shares cuts its US funds.** It's closing its dogecoin, ether and Solana funds. (CoinDesk)
-- **Bitcoin's quantum defense.** Developers have updated their plan to protect the network from future quantum computers, and they seem close to agreement. (CoinDesk)
+- **A bad year for Bitcoin.** It ended 2026 at around 49,300 dollars, down almost 44 percent. It's the first time Bitcoin has lost ground two years in a row. (Phemex, TokenPost)
+- **The rally didn't last.** Bitcoin climbed above 51,000 dollars early on Thursday, then slipped as bonds sold off and worries about Iran grew. Zcash and Dash had led the earlier gains. (CoinDesk)
+- **An arrest in Cambodia.** Police there have detained a North Korean on charges linked to a 1.2 billion dollar crypto fraud. (Reuters)
+- **A warning about quantum computers.** American agencies led by the NSA want older encryption replaced urgently. That includes a method used on many major blockchains. (CoinDesk)
+- **Crypto moves to New York.** Companies are shifting closer to Wall Street, as everyday investors lose interest and big institutions step in. (CoinDesk)
+- **Kalshi in trouble.** The prediction market was held in contempt for breaking a court order under Washington state's gambling laws. (Reuters)
 
-That's your news for today. Have a good New Year's Eve.
+That's your news for today. Have a great start to 2027.
